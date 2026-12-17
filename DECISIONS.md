@@ -190,3 +190,12 @@ Détail et sources dans `fournisseurs.md`.
   - c. revendeur agréé d'une marque (remise inconnue) ;
   - d. revoir le modèle.
 - Semrush : ≈ 4 100 u ce tour ; **solde 33 320 u**.
+
+---
+
+## D-16 · Élargissement (2026-12-17)
+- Angle mort corrigé : 46 exclusions venaient de mes filtres « volumineux / installation ». Réévalués.
+- Nouveau lot Semrush de 100 mots-clés (1 000 u). **Solde 32 320 u.**
+- Tapis de marche, chaise gaming, banc de musculation et poulailler sont **NON**, même avec un multiplicateur de coût optimiste. Rameur et table de massage : prix usine inconnu.
+- Loi observée : prix générique FR ≈ 1,5–2,5 × prix usine ; il faudrait ≥ 3 ×. **Toujours 0 GO.** Confiance haute sur le motif, moyenne sur l'exhaustivité (pas d'accès direct à Google Shopping).
+- Prochain filtre proposé : chercher les produits où prix FR ≥ 3 × prix usine (marque agréée, certification, bundle/personnalisation, pièces de niche).

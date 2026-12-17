@@ -148,3 +148,25 @@ Ce qui ferait changer cette conclusion :
 - Tondeuse à mouton : [Alibaba](https://wocg.en.alibaba.com/product/62571919292-814721534/Factory_Sale_Sheep_Shears_Wool_Cutting_Machine_For_Sale.html)
 - Convertisseur : [Alibaba UK HOULI](https://www.alibaba.co.uk/product-detail/HOULI-2000W-Pure-Sine-Wave-Inverter_10000040558540.html)
 - Les autres produits sont sourcés dans `TOP100.md` §3.
+
+## 7. Élargissement du 17/12 (demande de David : « élargis ta vision »)
+
+**Angle mort trouvé dans ma méthode :** 46 des 96 exclusions du TOP 100 venaient de **mes** filtres (« colis volumineux » : 37 ; « installation requise » : 9), pas des contraintes de David. Parmi eux, des produits à forte demande stable : tapis de marche 60 500/mois, rameur 22 200, banc de musculation 18 100, compresseur 27 100, table de massage 12 100.
+
+**Nouveau lot Semrush** : 100 mots-clés jamais testés (sport, jardin, animaux, bébé, atelier, camping, beauté, musique), 1 000 u, `data/semrush/phrase_these_lot7_elargi.csv`. Au total, environ 350 produits passés au crible.
+
+**Vérification prix usine / prix des génériques FR** (même règle, multiplicateur 1,6–2,0, **optimiste pour de l'encombrant** car le fret maritime se paie au volume) :
+
+| Produit | Recherches/mois | Génériques FR | Prix usine | Coût livré est. | Coût max 15 % net CR 1 % / 2 % | Verdict |
+|---|---|---|---|---|---|---|
+| Tapis de marche | 60 500 | 110–200 € (P 150) | $53–90 | 76–162 € | 69 / 84 € | NON |
+| Chaise gaming | 49 500 | 66–130 € (P 90) | $25–43 | 36–77 € | 16 / 37 € | NON |
+| Banc de musculation | 18 100 | 53–100 € (P 90) | $28–40 | 40–72 € | 27 / 43 € | NON |
+| Poulailler 4 poules | 60 500 | 175 € (P 175) | $146–180 | 210–324 € | 81 / 98 € | NON |
+| Rameur | 22 200 | 104–170 € | inconnu | — | — | non chiffré |
+| Table de massage | 12 100 | 99–148 € | inconnu (Faire $173 haut de gamme) | — | — | non chiffré |
+| Cave à vin | 18 100 | Klarstein 482–806 € | — | — | — | hors fourchette 80–300 € |
+
+**Loi observée sur ~30 produits chiffrés :** le prix des génériques en France ≈ **1,5 à 2,5 × le prix usine**. Un dropshipper a besoin d'un prix ≥ **~3 × le prix usine** pour couvrir le coût livré (×1,6–2,0) et la pub (15–30 €/vente). Le bon filtre de recherche n'est donc pas « forte demande + marge apparente », mais **« prix FR ≥ 3 × usine »**. Cela n'arrive que là où les vendeurs marketplace génériques sont absents : marque agréée, certification ou expertise qui les rebute, produit personnalisé ou assemblé (bundle), pièces et consommables de niche.
+
+Sources des prix : voir la réponse du 17/12 et D-16.
