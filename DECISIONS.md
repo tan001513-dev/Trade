@@ -1,0 +1,209 @@
+# DÉCISIONS & CHIFFRES
+
+Règle : chaque chiffre cite sa source. Une donnée absente s'écrit « inconnu », avec le moyen de l'obtenir. Les exemples illustratifs sont signalés comme tels : ce ne sont pas des données.
+
+---
+
+## D-01 · Données d'entrée (fournies par David, 2026-12-17)
+Source : Semrush, base FR, moyenne 12 mois, CPC en USD (annonces Search).
+Filtres : volume ≥ 5 000/mois, stabilité (mois min ÷ mois max) ≥ 40 %, CPC ≤ 0,80 $ ; 100 produits sur 11 catégories.
+
+| Produit | Volume/mois | CPC | Stabilité | Statut |
+|---|---|---|---|---|
+| Détecteur de métaux | 18 100 | 0,27 $ | 54 % | candidat |
+| Niveau laser | 22 200 | 0,35 $ | 54 % | candidat |
+| Robot lave-vitre | 18 100 | 0,32 $ | 44 % | candidat |
+| Intercom moto | 14 800 | 0,14 $ | inconnu | réserve |
+| Dashcam | 27 100 | 0,15 $ | inconnu | réserve |
+| Pistolet de massage | 14 800 | 0,65 $ | inconnu | réserve |
+
+Inconnus : concurrence Shopping, CPC Shopping, coût fournisseur, taux de conversion, taux de retour.
+
+## D-02 · Accès aux sources depuis l'environnement
+- Semrush : connecté. Prix lus le 2026-12-17 : `phrase_this`/`phrase_these`/`phrase_organic` 10 u/ligne, `phrase_fullsearch`/`phrase_adwords` 20 u/ligne, `phrase_related` 40 u/ligne, `phrase_kdi` 50 u/ligne.
+- Google Shopping et Google Trends : **inaccessibles** (`www.google.fr` refusé par le réseau de l'environnement, test du 2026-12-17). David fait le relevé manuel (PLAN 1.B et 1.C).
+- Brandsearch : connecté. Ses données portent surtout sur les publicités Meta/TikTok, sans intérêt pour un modèle Google seul ; seule l'estimation de coût fournisseur peut servir.
+
+## D-03 · Modèle économique (formules ; valeurs à remplir en 1.F)
+Notations : P = prix de vente TTC payé par le client · C = coût livré (produit + port France + frais agent).
+
+| Poste | Formule | Hypothèse | Source / confiance |
+|---|---|---|---|
+| Frais de paiement | 1,9 % × P + 0,25 € | Shopify Payments, carte UE | à vérifier sur la page tarifs Shopify (confiance moyenne) |
+| Cotisations micro-entreprise | 12,4 % × P | 12,3 % vente de marchandises + 0,1 % CFP | URSSAF, taux 2025 ; taux 2026 à vérifier (confiance moyenne) |
+| TVA | 0 si franchise en base | seuil et réforme 2025-2026 à vérifier | impots.gouv / service-public (confiance faible sur le seuil en vigueur) |
+| Provision retours/SAV | r × P | r = 5 % par défaut | hypothèse, **inconnu** tant qu'aucune vente n'a eu lieu |
+
+- **Contribution avant pub** : M = P − C − (0,019P + 0,25) − 0,124P − rP
+- **CPA seuil** = M · **ROAS seuil** = P / M
+- Coûts fixes hors calcul unitaire : Shopify, domaine, échantillon.
+
+Exemple **illustratif** (C = 40 € inventé, r = 5 %) :
+| Prix P | Coeff. P/C | M | CPA seuil | ROAS seuil |
+|---|---|---|---|---|
+| 120 € | 3,0 | 56,6 € | 56,6 € | 2,12 |
+| 90 € | 2,25 | 32,4 € | 32,4 € | 2,78 |
+
+À retenir : les cotisations (~12 %) pèsent autant qu'un tiers de la marge dans le second cas. Le brief ne les comptait pas.
+
+## D-04 · Incohérence des règles de marge (proposition, à valider par David)
+- « Prix ≥ 3 × C » ⇔ marge brute ≥ 66,7 %. « Marge ≥ 40 % » ⇔ P ≥ 1,67 × C. Les deux règles ne disent pas la même chose.
+- Proposition : un produit est **GO** si (a) M ≥ 1,5 × CPA estimé, où CPA estimé = CPC Shopping estimé ÷ taux de conversion supposé de 1,5 % (hypothèse, à remplacer par les données réelles), **et** (b) P ≤ 1,15 × prix médian de la 1re page Shopping pour un article comparable. Le coefficient 3× reste un objectif, plus un filtre éliminatoire.
+- Statut : **en attente de validation**.
+
+## D-05 · Capacité statistique du budget
+Avec 400–550 € de pub et un CPA de 30–60 € → 7 à 18 ventes au maximum (calcul : 400/60 ≈ 7 ; 550/30 ≈ 18). Le seuil de ~30 conversions pour Performance Max n'est pas atteignable sur le budget initial. Conséquence pour l'étape 3 : règle d'arrêt fondée sur la dépense (couper un produit sans vente après 2 × CPA seuil dépensé), qui sera chiffrée après 1.F.
+
+## D-06 · GTIN et marque
+Si l'article porte un GTIN fabricant, Merchant Center l'exige. L'offre est alors regroupée avec celles des autres vendeurs (comparaison directe des prix). Déclarer « sans GTIN » ou une marque générique pour un article qui en a un relève de la fausse déclaration (risque de suspension). Il faut demander GTIN et marque à chaque fournisseur.
+
+## D-07 · Prérequis administratifs (action David, gratuits)
+SIRET (micro-entreprise, compatible avec le statut étudiant), adresse de contact affichable, compte bancaire pour les versements, identifiant REP pour la DEEE et les piles (via le fournisseur ou une éco-organisation ; responsabilité exacte d'un revendeur en dropshipping UE → France : **confiance moyenne**, à vérifier).
+
+## D-08 · Catalogue minimal
+Une boutique mono-niche avec 5 à 15 références réduit le risque Merchant Center et augmente le panier moyen. C'est un critère du score (10 %).
+
+---
+
+## D-09 · Résultats Semrush du 2026-12-17 (10 rapports, ~3 400 unités consommées, 45 600 restantes)
+Source : Semrush base FR. `phrase_fullsearch` donne le top 25 par volume pour 6 mots-clés têtes. `phrase_organic` donne le top 10 organique pour 4 mots-clés. Données brutes dans `data/semrush/`. Segmentation produite par `scripts/segmente.py` à partir de règles lexicales explicites, résultat dans `data/segmentation.csv`.
+Limite : les volumes de variantes proches se recoupent en partie. Ce sont des ordres de grandeur, pas des sommes exactes.
+
+### Où va la demande (top 25, hors mot-clé tête)
+| Produit | Tête | Générique hors tête | Marque/enseigne | Avis/tests | Part marque/enseigne hors tête |
+|---|---|---|---|---|---|
+| Dashcam | 27 100 | 30 890 | 6 140 | 1 310 | 15 % |
+| Robot lave-vitre | 18 100 | 13 780 | 6 380 | **19 200** | 16 % |
+| Intercom moto | 14 800 | 8 860 | 1 870 | 1 730 | 15 % |
+| Détecteur de métaux | 18 100 | 8 390 | 1 400 | 580 | 12 % |
+| Niveau laser | 22 200 | 8 070 | **16 020** | 0 | **63 %** |
+| Pistolet de massage | 14 800 | 1 350 | 3 110 | 1 270 | **50 %** |
+
+### Qui occupe le top 10 organique
+- Détecteur de métaux : 6 boutiques spécialisées sur 10 (maisondeladetection, detecteurs.fr, loisirs-detections, hyperprotec, mr-detecteur, inventumdetector), plus Cdiscount et Leroy Merlin. Marché d'experts, déjà tenu par des spécialistes.
+- Niveau laser : Leroy Merlin (×2) et 5 distributeurs d'outillage professionnel (btpmat, maxoutil, legallais, master-outillage, faucheux). Acheteurs fidèles aux marques et aux enseignes.
+- Robot lave-vitre : Boulanger, Ecovacs, 60 Millions (test publié le 2026-09-30) et **2 boutiques mono-niche (v3clean.fr #2, zenvitre.fr #7)**. Le modèle « petite boutique spécialisée » existe et se classe ; il y a donc aussi déjà des concurrents de ce type.
+- Intercom moto : enseignes moto (Dafy, Motoshopping, Motoblouz, Teamaxe, Packmoto, RAD), **une fiche Amazon d'intercom générique en #3**. Le produit sans marque est accepté par l'acheteur.
+
+### Signaux par produit
+- **Niveau laser : éliminé provisoirement.** 63 % de la demande hors tête vise une marque ou une enseigne (Bosch 3 490, Leroy Merlin 3 780, Lidl/Parkside 3 200, Brico Dépôt 2 050). Le top 10 est tenu par des enseignes et des distributeurs pro. Seul segment générique : 360°, rotatif, extérieur (~3 670/mois).
+- **Pistolet de massage : éliminé.** CPC le plus élevé (0,65–0,91 $), demande ancrée sur Decathlon, Action et Lidl (bas prix), peu de longue traîne générique (1 350).
+- **Robot lave-vitre :** prix naturellement dans la fourchette 80–300 € (à confirmer par le relevé Shopping). Un tiers du volume total relevé (19 200) porte sur des avis ou tests (UFC, 60 Millions, « meilleur »). L'acheteur compare avant d'acheter, la preuve de qualité est donc décisive. Segment « sans fil » : 5 200/mois.
+- **Intercom moto :** CPC le plus bas (0,13–0,20 $). Segment « duo » de 1 510/mois : un pack de 2 permet de monter le panier dans la fourchette 80–300 €. Le Code de la route interdit les écouteurs en conduite mais tolère les systèmes intégrés au casque (décret 2015-743 ; confiance moyenne, à vérifier sur Légifrance).
+- **Détecteur de métaux :** demande « prix » d'environ 1 220/mois (intention transactionnelle selon Semrush), segment enfant de 590 avec un pic en décembre. Concurrence d'experts. Mention légale dans la publicité : non confirmée (voir D-10).
+- **Dashcam :** plus gros volume générique (30 890 hors tête) et CPC très bas (0,15 $). Mais le prix courant est probablement < 80 € (**inconnu** : à vérifier par le relevé Shopping). Seuls les segments haut de gamme (360°, avant/arrière, moto 1 900/mois) entrent dans le cahier des charges.
+
+### Classement provisoire (avant relevé Shopping et devis ; confiance **faible à moyenne**)
+1. Robot lave-vitre · 2. Intercom moto (pack duo) · 3. Détecteur de métaux · 4. Dashcam haut de gamme · éliminés : niveau laser, pistolet de massage.
+Ce qui ferait changer le classement : un prix médian Shopping < 80 € ou une majorité d'offres Amazon/enseignes sur la 1re page ; un coût fournisseur UE qui ne laisse pas une contribution ≥ 1,5 × CPA estimé.
+
+### Remarques de méthode
+- L'intention calculée par Semrush classe « niveau laser » et « robot lave vitre » en *informationnel*. C'est un classement automatique : à ne pas prendre au pied de la lettre pour des requêtes de produit.
+- Les codes de fonctionnalités SERP renvoyés (3, 5, 7, 9, 13, 20, 21, 34, 36, 52…) n'ont pas été interprétés, faute de légende fiable. La présence d'un bloc Shopping reste à constater dans le relevé manuel.
+- Les mêmes chiffres d'unités figuraient dans les 6 réponses lancées en parallèle (3 000 consommées, 46 000 restantes). C'était donc le total du lot. Total cumulé : 49 000 → 45 600.
+
+---
+
+## D-10 · Approvisionnement et réglementation (recherche web du 2026-12-17)
+Détail et sources dans `fournisseurs.md`.
+- **Aucun fournisseur trouvé ne publie à la fois stock UE, prix de gros et dropshipping** pour les 3 finalistes. Le coût livré reste **inconnu** pour les 3 produits jusqu'aux devis.
+- BigBuy : abonnement non publié ; montants contradictoires selon des sources tierces (69 à 120 €/mois + 89 à 90 € d'entrée). Exclu sauf accord explicite de David.
+- CJdropshipping : entrepôts UE annoncés, mais le stock UE est à vérifier par SKU ; aucun robot lave-vitre en stock UE confirmé.
+- Signal prix : un intercom Freedconn est vendu 40,10 € au détail (OX.ee, Estonie). Un intercom générique seul ne tiendrait pas le plancher de 80 € : il faut un pack duo ou un modèle haut de gamme. **À confirmer par le relevé Shopping.**
+- Option hybride : quelques unités achetées sur Faire (Eziclean y est), paiement possible à 60 jours selon l'éligibilité du compte, expédition par David. Elle respecte « stock UE, ≤ 5 j » et produit des photos maison ; coût en temps d'environ 15 min/commande.
+
+### Réglementation
+- **GPSR (règlement UE 2023/988, applicable depuis le 13/12/2024)** : la fiche en ligne doit identifier le fabricant et, pour un produit hors UE, une personne responsable établie dans l'UE ; elle doit aussi porter les avertissements de sécurité. Confiance haute sur l'obligation. À exiger du fournisseur (question 4 des messages).
+- **Détecteur de métaux** : utiliser un détecteur pour rechercher des objets archéologiques sans autorisation préfectorale est interdit (Code du patrimoine L542-1, source ministère de la Culture). **Correction :** j'avais affirmé une obligation de mention dans la publicité (L542-2) avec une confiance haute. La recherche ne l'a pas confirmée : confiance abaissée à moyenne, à lire sur Légifrance avant toute fiche produit.
+- **Intercom moto** : le décret 2015-743 (art. R412-6-1 du Code de la route) interdit tout dispositif émettant un son porté à l'oreille. Selon des sources secondaires (LegiPermis), les systèmes intégrés au casque restent autorisés. Confiance moyenne, texte consolidé à lire sur Légifrance. La fiche produit devra le dire sans exagérer.
+- Produits radio (intercom) : la conformité relève de la directive RED en plus du marquage CE.
+
+---
+
+## D-11 · Top 20 élargi (2026-12-17) – détail dans `TOP20.md`
+- Brandsearch : 2 requêtes restantes sur 5 000 ce mois-ci, dépassement désactivé, renouvellement vers le 26/12. **Non utilisé.** Ses données portent surtout sur les pubs Meta/TikTok, à réserver à la vérification des finalistes (prix, saturation, coût fournisseur).
+- Semrush : `phrase_these` sur 100 mots-clés (1 000 u) + `phrase_organic` top 10 sur 25 mots-clés (2 500 u). Restant : 42 100 u. Total de la session ≈ 6 900 u.
+- Score : 6 critères, dont 4 mesurés (demande, CPC, stabilité, boutiques spécialisées en top 10 = 65 % du poids) et 2 estimés (prix naturel, risque = 35 %). Test de sensibilité sur les seuls critères mesurés : noyau stable = détecteur de métaux, extracteur de jus, pressothérapie, intercom moto, babyphone, dashcam.
+- **Correction :** le robot lave-vitre passe du n°1 provisoire (D-09) au rang 13 (16 en mesuré seul).
+- Finalistes à vérifier (relevé Shopping + devis) : extracteur de jus, détecteur de métaux, pressothérapie, intercom moto (pack duo), babyphone.
+- Limite : aucune donnée de marge ; le top 10 organique sert d'indicateur pour Shopping, sans le mesurer.
+
+---
+
+## D-12 · TOP 100 et contrôle des coûts (2026-12-17) – détail dans `TOP100.md`
+- Périmètre : 206 mots-clés produits (Semrush FR `phrase_these`, 5 lots), 96 éliminés (37 volumineux, 24 demande < 1 000, 12 ultra saisonniers, 10 panier < 90 €, 9 installation, 2 panier > 300 €, 1 B2B, 1 intention applications), 110 classés.
+- Nouveau critère « économie » (30 % du score) : coût livré maximal pour garder 15 % net = P × (1 − 19,3 %) − 0,25 − CPA − 15 % × P, avec CPA = CPC / CR (1 %, pessimiste 0,5 %). P est **estimé**.
+- Top 10 du score : détecteur de métaux 88, extracteur de jus 86, dashcam 86, intercom moto 85, jumelles 83, longue vue 81, mini PC 79, micro cravate 79, visiophone 78, babyphone 77.
+- Contrôle des prix usine (annonces publiques, pas des devis ; H5 : coût livré UE = usine × 1,6 à 2,0 ; H6 : 1 $ = 0,90 €, 1 CN¥ = 0,12 €) :
+  - tiennent si le prix Shopping est atteint : détecteur (prix minimal viable 77–115 € à CR 1 %), extracteur (86–170 €), intercom paire (83–173 €), dashcam entrée (94–168 €), jumelles (94–115 €) ;
+  - cassent : longue vue (205–337 €), mini PC (242–506 €), visiophone (212–304 €), babyphone (154–191 €, une seule source).
+- **Corrections :**
+  - les prix de vente estimés pour l'optique générique sont probablement trop hauts d'environ 40 % (détail US $105–122) ; jumelles et longue vue sont surévaluées dans le score ;
+  - la pressothérapie, finaliste en D-11, tombe au rang 54 (score 66) : son CPC (0,77 $) donne un CPA estimé de 77 € à CR 1 %.
+- Décision proposée (en attente de David) : relevé Shopping sur détecteur, extracteur, intercom duo, dashcam, jumelles, puis règle GO si prix médian ≥ prix minimal viable à CR 0,5 %.
+- Semrush : ≈ 4 100 u pour ce tour ; ≈ 39 000 u restantes au dernier relevé. Brandsearch non utilisé (quota épuisé).
+
+---
+
+## D-13 · Concurrence des 5 finalistes (2026-12-17) – détail dans `CONCURRENCE.md`
+- Semrush : `domain_rank` sur 24 concurrents du top 10 organique (≈ 1 850 u), `domain_shopping` sur 10 domaines (≈ 2 760 u ; 7 sans données), `phrase_adwords` sur 5 mots-clés (sans données). Total ≈ 4 600 u. Solde réel relevé ensuite : 38 000 u (mon estimation de 35 000–37 700 était trop basse).
+- Taille des concurrents (trafic organique max / médiane) : détecteur 35,6 k / 6 k (1 seul annonceur Ads, 68 $/mois) ; extracteur 170 k / 45 k (mathon.fr 2 386 $/mois d'Ads) ; intercom 436 k / 42 k (Dafy, Motoblouz) ; dashcam 36,5 k / 5,3 k ; jumelles 140 k / 61 k (knivesandtools 760 $/mois).
+- Critère ajouté, le **parapluie de prix** : prix d'entrée de la marque la moins chère comparé au coût livré du générique.
+  - Détecteur : Nokta Simplex Lite ≈ 248–253 € ; spécialistes en Shopping sur Minelab, XP, Garrett à 398–9 999 €.
+  - Extracteur : Hurom H310A ≈ 299 €.
+  - Intercom : Cardo Spirit Duo 172 € (Dafy), 95,65 € (Kaufland, à vérifier).
+  - Dashcam : 70mai avant + arrière 110–120 €.
+  - Jumelles : marque d'entrée inconnue.
+- **Correction de classement :** l'intercom moto (n°4 du TOP 100) et la dashcam (n°3) sont rétrogradés. Une marque reconnue y est vendue à un prix qui ne laisse pas de marge à un générique (coût livré max à P = 90 € : 39 € à CR 1 %, 19 € à CR 0,5 %, pour un coût estimé de 35–94 €). Les jumelles sont rétrogradées aussi (concurrence forte, marge tendue).
+- Classement après concurrence : 1. détecteur de métaux, 2. extracteur de jus. Confiance moyenne : le relevé Shopping (part d'offres génériques) peut le renverser.
+- Ajouts : 10 % des recherches « détecteur » portent sur la location (à exclure en mots-clés négatifs) ; parts de recherches de marque : détecteur 15 %, intercom 15 %, dashcam 23 %.
+
+---
+
+## D-14 · Recherche « 20 produits GO » (2026-12-17) – détail dans `PRODUITS_VERDICT.md`
+- Semrush : 2 lots de 30 mots-clés de niche + contrôle centrifugeuse (≈ 620 u). Solde : 37 420 u. Recherche web : prix usine et prix FR pour ~25 produits.
+- Règle unique (`scripts/verdict20.py`) : P du générique placé sous la marque d'entrée de gamme relevée ; coût livré = usine × 1,6–2,0 ; GO si le coût livré haut ≤ coût max 15 % net à CR 1 %.
+- **Résultat : 2 GO** (extracteur de jus à vis lente, détecteur de métaux débutant), **4 conditionnels** (jumelles, sécateur électrique pro, poste à souder MMA, intercom duo), 14 NON. Une trentaine de produits éliminés en amont (panier, saisonnalité, encombrement, marque).
+- Je n'ai pas complété artificiellement la liste à 20. Cause de fond : des génériques sont déjà vendus près de leur coût par des vendeurs marketplace ; seuls gagnent les produits avec une marque chère comme ancre et peu de génériques en ligne.
+- Recommandation : un mono-niche de 4–8 références autour d'un GO (détection ou jus), validé par le relevé Shopping et les devis.
+
+---
+
+## D-15 · Correction d'objectivité : 0 GO robuste (2026-12-17) – remplace le résultat de D-14
+- Déclencheur : David signale que je semble « limité à mes recherches précédentes ». Vérification faite : **il avait raison sur un point précis.**
+- **Biais trouvé :** pour les produits éliminés, P = prix des génériques en vente ; pour mes deux favoris, P calé sous la marque (détecteur 130 € vs Nokta ≈ 250 € ; extracteur 180 € vs Hurom ≈ 299 €). La règle n'était pas appliquée de la même façon à tous.
+- **Mesure (recherche web) :** génériques FR en vente :
+  - détecteur 55–65 € (Cdiscount 57,99/64,99 €, Meterk MK-14 55,99 €, Buki ≈ 62 €) ;
+  - extracteur Amzchef 59,99 €, Fretta 79,99 €, Kotezu 86,99 €, Kenwood KAX720 109,90 €.
+  - Sources dans `PRODUITS_VERDICT.md` §5.
+- **Recalcul** (`scripts/verdict20.py`, P détecteur 80 €, P extracteur 90 €) :
+  - détecteur : coût max 25 € à CR 1 % (−2 € à CR 0,5 %) pour un coût livré estimé 23–48 € → CONDITIONNEL ;
+  - extracteur : coût max 36 € (13 €) pour 33–88 € → CONDITIONNEL ;
+  - **Résultat : 0 GO, 6 CONDITIONNELS** (extracteur, détecteur, jumelles, intercom, sécateur pro, poste MMA), 14 NON.
+  - Sur les 6, seuls détecteur et extracteur ont une ancre mesurée sur des génériques FR. Les 4 autres reposent sur un prix de marque ou étranger, donc probablement surévalués.
+- **Sécateur :** CONDITIONNEL seulement au prix pro (150 €). Au prix grand public (80 €), il est NON. Top 10 Google mixte : spécialistes agricoles + Cdiscount/Darty (`phrase_organic`, 100 u).
+- **Contrôle d'exploration sans liste de départ :** `phrase_fullsearch` « meilleur » (120 l.) et « comparatif » (80 l.), ≈ 4 000 u. Les requêtes produit les plus fortes sont aspirateur laveur/robot, aspirateur balai, climatiseur mobile, matelas, air fryer : marques dominantes ou encombrant. Aucun nouveau candidat. Limite : ne couvre que la tête du marché.
+- **Conclusion (confiance moyenne-haute) :** avec la règle appliquée de façon cohérente, le modèle « dropshipping générique + Google Shopping + ~500 € » n'a **aucun GO robuste** sur les données actuelles. Ce qui ferait changer la conclusion : CR réel ≥ 2 %, devis sous le bas des fourchettes, ou relevé Shopping montrant peu de génériques bon marché.
+- **Options à trancher par David :**
+  - a. test de CR court ;
+  - b. petit stock en fret maritime ;
+  - c. revendeur agréé d'une marque (remise inconnue) ;
+  - d. revoir le modèle.
+- Semrush : ≈ 4 100 u ce tour ; **solde 33 320 u**.
+
+---
+
+## D-16 · Élargissement (2026-12-17)
+- Angle mort corrigé : 46 exclusions venaient de mes filtres « volumineux / installation ». Réévalués.
+- Nouveau lot Semrush de 100 mots-clés (1 000 u). **Solde 32 320 u.**
+- Tapis de marche, chaise gaming, banc de musculation et poulailler sont **NON**, même avec un multiplicateur de coût optimiste. Rameur et table de massage : prix usine inconnu.
+- Loi observée : prix générique FR ≈ 1,5–2,5 × prix usine ; il faudrait ≥ 3 ×. **Toujours 0 GO.** Confiance haute sur le motif, moyenne sur l'exhaustivité (pas d'accès direct à Google Shopping).
+- Prochain filtre proposé : chercher les produits où prix FR ≥ 3 × prix usine (marque agréée, certification, bundle/personnalisation, pièces de niche).
+
+---
+
+## D-17 · Recherche ciblée « prix FR ≥ 3 × usine » (2026-12-17)
+- Semrush : 45 niches pro et passionnés (450 u). **Solde 31 870 u.**
+- Équipement snack pro : VEVOR y vend déjà près du coût. Salamandre : hors fourchette de prix. Handpan : génériques présents.
+- Urne funéraire (5 400/mois, très stable) : seule piste où le ratio est plausible. Seuil : coût livré ≤ 40 € à CR 1 %. Prix usine du métal inconnu → devis nécessaire.
+- Toujours 0 GO confirmé : le verdict « oui » dépend désormais d'un devis fournisseur, pas d'une recherche de plus.
