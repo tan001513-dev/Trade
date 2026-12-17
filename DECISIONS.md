@@ -117,3 +117,13 @@ Détail et sources dans `fournisseurs.md`.
 - **Détecteur de métaux** : utiliser un détecteur pour rechercher des objets archéologiques sans autorisation préfectorale est interdit (Code du patrimoine L542-1, source ministère de la Culture). **Correction :** j'avais affirmé une obligation de mention dans la publicité (L542-2) avec une confiance haute. La recherche ne l'a pas confirmée : confiance abaissée à moyenne, à lire sur Légifrance avant toute fiche produit.
 - **Intercom moto** : le décret 2015-743 (art. R412-6-1 du Code de la route) interdit tout dispositif émettant un son porté à l'oreille. Selon des sources secondaires (LegiPermis), les systèmes intégrés au casque restent autorisés. Confiance moyenne, texte consolidé à lire sur Légifrance. La fiche produit devra le dire sans exagérer.
 - Produits radio (intercom) : la conformité relève de la directive RED en plus du marquage CE.
+
+---
+
+## D-11 · Top 20 élargi (2026-12-17) – détail dans `TOP20.md`
+- Brandsearch : 2 requêtes restantes sur 5 000 ce mois-ci, dépassement désactivé, renouvellement vers le 26/12. **Non utilisé.** Ses données portent surtout sur les pubs Meta/TikTok, à réserver à la vérification des finalistes (prix, saturation, coût fournisseur).
+- Semrush : `phrase_these` sur 100 mots-clés (1 000 u) + `phrase_organic` top 10 sur 25 mots-clés (2 500 u). Restant : 42 100 u. Total de la session ≈ 6 900 u.
+- Score : 6 critères, dont 4 mesurés (demande, CPC, stabilité, boutiques spécialisées en top 10 = 65 % du poids) et 2 estimés (prix naturel, risque = 35 %). Test de sensibilité sur les seuls critères mesurés : noyau stable = détecteur de métaux, extracteur de jus, pressothérapie, intercom moto, babyphone, dashcam.
+- **Correction :** le robot lave-vitre passe du n°1 provisoire (D-09) au rang 13 (16 en mesuré seul).
+- Finalistes à vérifier (relevé Shopping + devis) : extracteur de jus, détecteur de métaux, pressothérapie, intercom moto (pack duo), babyphone.
+- Limite : aucune donnée de marge ; le top 10 organique sert d'indicateur pour Shopping, sans le mesurer.
