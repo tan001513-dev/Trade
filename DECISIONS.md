@@ -62,3 +62,42 @@ SIRET (micro-entreprise, compatible avec le statut étudiant), adresse de contac
 
 ## D-08 · Catalogue minimal
 Une boutique mono-niche avec 5 à 15 références réduit le risque Merchant Center et augmente le panier moyen. C'est un critère du score (10 %).
+
+---
+
+## D-09 · Résultats Semrush du 2026-12-17 (10 rapports, ~3 400 unités consommées, 45 600 restantes)
+Source : Semrush base FR. `phrase_fullsearch` donne le top 25 par volume pour 6 mots-clés têtes. `phrase_organic` donne le top 10 organique pour 4 mots-clés. Données brutes dans `data/semrush/`. Segmentation produite par `scripts/segmente.py` à partir de règles lexicales explicites, résultat dans `data/segmentation.csv`.
+Limite : les volumes de variantes proches se recoupent en partie. Ce sont des ordres de grandeur, pas des sommes exactes.
+
+### Où va la demande (top 25, hors mot-clé tête)
+| Produit | Tête | Générique hors tête | Marque/enseigne | Avis/tests | Part marque/enseigne hors tête |
+|---|---|---|---|---|---|
+| Dashcam | 27 100 | 30 890 | 6 140 | 1 310 | 15 % |
+| Robot lave-vitre | 18 100 | 13 780 | 6 380 | **19 200** | 16 % |
+| Intercom moto | 14 800 | 8 860 | 1 870 | 1 730 | 15 % |
+| Détecteur de métaux | 18 100 | 8 390 | 1 400 | 580 | 12 % |
+| Niveau laser | 22 200 | 8 070 | **16 020** | 0 | **63 %** |
+| Pistolet de massage | 14 800 | 1 350 | 3 110 | 1 270 | **50 %** |
+
+### Qui occupe le top 10 organique
+- Détecteur de métaux : 6 boutiques spécialisées sur 10 (maisondeladetection, detecteurs.fr, loisirs-detections, hyperprotec, mr-detecteur, inventumdetector), plus Cdiscount et Leroy Merlin. Marché d'experts, déjà tenu par des spécialistes.
+- Niveau laser : Leroy Merlin (×2) et 5 distributeurs d'outillage professionnel (btpmat, maxoutil, legallais, master-outillage, faucheux). Acheteurs fidèles aux marques et aux enseignes.
+- Robot lave-vitre : Boulanger, Ecovacs, 60 Millions (test publié le 2026-09-30) et **2 boutiques mono-niche (v3clean.fr #2, zenvitre.fr #7)**. Le modèle « petite boutique spécialisée » existe et se classe ; il y a donc aussi déjà des concurrents de ce type.
+- Intercom moto : enseignes moto (Dafy, Motoshopping, Motoblouz, Teamaxe, Packmoto, RAD), **une fiche Amazon d'intercom générique en #3**. Le produit sans marque est accepté par l'acheteur.
+
+### Signaux par produit
+- **Niveau laser : éliminé provisoirement.** 63 % de la demande hors tête vise une marque ou une enseigne (Bosch 3 490, Leroy Merlin 3 780, Lidl/Parkside 3 200, Brico Dépôt 2 050). Le top 10 est tenu par des enseignes et des distributeurs pro. Seul segment générique : 360°, rotatif, extérieur (~3 670/mois).
+- **Pistolet de massage : éliminé.** CPC le plus élevé (0,65–0,91 $), demande ancrée sur Decathlon, Action et Lidl (bas prix), peu de longue traîne générique (1 350).
+- **Robot lave-vitre :** prix naturellement dans la fourchette 80–300 € (à confirmer par le relevé Shopping). Un tiers du volume total relevé (19 200) porte sur des avis ou tests (UFC, 60 Millions, « meilleur »). L'acheteur compare avant d'acheter, la preuve de qualité est donc décisive. Segment « sans fil » : 5 200/mois.
+- **Intercom moto :** CPC le plus bas (0,13–0,20 $). Segment « duo » de 1 510/mois : un pack de 2 permet de monter le panier dans la fourchette 80–300 €. Le Code de la route interdit les écouteurs en conduite mais tolère les systèmes intégrés au casque (décret 2015-743 ; confiance moyenne, à vérifier sur Légifrance).
+- **Détecteur de métaux :** demande « prix » d'environ 1 220/mois (intention transactionnelle selon Semrush), segment enfant de 590 avec un pic en décembre. Concurrence d'experts. Mention légale obligatoire (L542-2).
+- **Dashcam :** plus gros volume générique (30 890 hors tête) et CPC très bas (0,15 $). Mais le prix courant est probablement < 80 € (**inconnu** : à vérifier par le relevé Shopping). Seuls les segments haut de gamme (360°, avant/arrière, moto 1 900/mois) entrent dans le cahier des charges.
+
+### Classement provisoire (avant relevé Shopping et devis ; confiance **faible à moyenne**)
+1. Robot lave-vitre · 2. Intercom moto (pack duo) · 3. Détecteur de métaux · 4. Dashcam haut de gamme · éliminés : niveau laser, pistolet de massage.
+Ce qui ferait changer le classement : un prix médian Shopping < 80 € ou une majorité d'offres Amazon/enseignes sur la 1re page ; un coût fournisseur UE qui ne laisse pas une contribution ≥ 1,5 × CPA estimé.
+
+### Remarques de méthode
+- L'intention calculée par Semrush classe « niveau laser » et « robot lave vitre » en *informationnel*. C'est un classement automatique : à ne pas prendre au pied de la lettre pour des requêtes de produit.
+- Les codes de fonctionnalités SERP renvoyés (3, 5, 7, 9, 13, 20, 21, 34, 36, 52…) n'ont pas été interprétés, faute de légende fiable. La présence d'un bloc Shopping reste à constater dans le relevé manuel.
+- Les mêmes chiffres d'unités figuraient dans les 6 réponses lancées en parallèle (3 000 consommées, 46 000 restantes). C'était donc le total du lot. Total cumulé : 49 000 → 45 600.

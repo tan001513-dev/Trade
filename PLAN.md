@@ -1,6 +1,6 @@
 # PLAN – Boutique Google Shopping (dropshipping middle ticket, stock UE)
 
-Dernière mise à jour : 2026-12-17 · Statut : **Étape 1 – plan soumis, 0 unité Semrush dépensée**
+Dernière mise à jour : 2026-12-17 · Statut : **Étape 1 – Semrush fait (10 rapports, ~3 400 u). En attente : relevé Shopping + Trends (David)**
 
 Légende : ☐ à faire · ◐ en cours · ☑ fait · 🔒 attend David · 💶 coûte des unités/argent
 
@@ -22,7 +22,7 @@ Ces points changent la manière de décider. Détail et chiffres dans `DECISIONS
 
 ## Étape 1 – Valider LE produit
 
-### 1.A Longue traîne et intention (Semrush) 💶 🔒 en attente de ton ok sur les unités
+### 1.A Longue traîne et intention (Semrush) ☑ fait le 2026-12-17, élargi aux 3 réserves (voir D-09)
 
 | # | Rapport Semrush | Paramètres | Calcul | Unités max |
 |---|---|---|---|---|
@@ -42,6 +42,8 @@ Livrable : par produit, les 10 requêtes transactionnelles principales (volume, 
 Google n'est pas accessible depuis mon environnement : `www.google.fr` est refusé par le réseau, test fait le 2026-12-17. Deux options :
 - **Option 1 (recommandée, gratuite)** : tu fais le relevé dans ton navigateur, en navigation privée, localisation France. Tu remplis `data/releve_shopping.csv` (modèle fourni) pour 2 requêtes par produit : le mot-clé tête et la meilleure longue traîne de 1.A. Pour chacune, les 20 premières offres : vendeur, prix, port, marque, note/avis.
 - Option 2 : tu autorises l'hôte `www.google.fr` dans les réglages réseau de l'environnement. C'est peu fiable : Google renvoie souvent un écran de consentement ou un captcha aux robots.
+
+**Mise à jour après Semrush :** relever les 10 premières offres pour ces 5 requêtes (environ 15 min) : `robot lave vitre`, `robot lave vitre sans fil`, `intercom moto duo`, `détecteur de métaux`, `dashcam avant arriere`.
 
 Ce que je calcule ensuite : nombre de vendeurs distincts, prix médian et 1er quartile, part des offres Amazon/enseignes/marques, prix accessible pour une offre sans marque.
 
@@ -102,4 +104,5 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 | Publicité Google Ads | le reste, ~400–550 € | |
 
 ## Journal
+- 2026-12-17 : 10 rapports Semrush (6 longues traînes, 4 top 10 organiques), ~3 400 u. Niveau laser et pistolet de massage éliminés provisoirement. Finalistes : robot lave-vitre, intercom moto, détecteur de métaux (+ dashcam haut de gamme en réserve).
 - 2026-12-17 : dépôt initialisé, catalogue et prix Semrush lus (gratuit). Test d'accès à Google Shopping : bloqué (réseau). PLAN.md et DECISIONS.md créés. 0 unité dépensée.
