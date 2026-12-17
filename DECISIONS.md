@@ -127,3 +127,18 @@ Détail et sources dans `fournisseurs.md`.
 - **Correction :** le robot lave-vitre passe du n°1 provisoire (D-09) au rang 13 (16 en mesuré seul).
 - Finalistes à vérifier (relevé Shopping + devis) : extracteur de jus, détecteur de métaux, pressothérapie, intercom moto (pack duo), babyphone.
 - Limite : aucune donnée de marge ; le top 10 organique sert d'indicateur pour Shopping, sans le mesurer.
+
+---
+
+## D-12 · TOP 100 et contrôle des coûts (2026-12-17) – détail dans `TOP100.md`
+- Périmètre : 206 mots-clés produits (Semrush FR `phrase_these`, 5 lots), 96 éliminés (37 volumineux, 24 demande < 1 000, 12 ultra saisonniers, 10 panier < 90 €, 9 installation, 2 panier > 300 €, 1 B2B, 1 intention applications), 110 classés.
+- Nouveau critère « économie » (30 % du score) : coût livré maximal pour garder 15 % net = P × (1 − 19,3 %) − 0,25 − CPA − 15 % × P, avec CPA = CPC / CR (1 %, pessimiste 0,5 %). P est **estimé**.
+- Top 10 du score : détecteur de métaux 88, extracteur de jus 86, dashcam 86, intercom moto 85, jumelles 83, longue vue 81, mini PC 79, micro cravate 79, visiophone 78, babyphone 77.
+- Contrôle des prix usine (annonces publiques, pas des devis ; H5 : coût livré UE = usine × 1,6 à 2,0 ; H6 : 1 $ = 0,90 €, 1 CN¥ = 0,12 €) :
+  - tiennent si le prix Shopping est atteint : détecteur (prix minimal viable 77–115 € à CR 1 %), extracteur (86–170 €), intercom paire (83–173 €), dashcam entrée (94–168 €), jumelles (94–115 €) ;
+  - cassent : longue vue (205–337 €), mini PC (242–506 €), visiophone (212–304 €), babyphone (154–191 €, une seule source).
+- **Corrections :**
+  - les prix de vente estimés pour l'optique générique sont probablement trop hauts d'environ 40 % (détail US $105–122) ; jumelles et longue vue sont surévaluées dans le score ;
+  - la pressothérapie, finaliste en D-11, tombe au rang 54 (score 66) : son CPC (0,77 $) donne un CPA estimé de 77 € à CR 1 %.
+- Décision proposée (en attente de David) : relevé Shopping sur détecteur, extracteur, intercom duo, dashcam, jumelles, puis règle GO si prix médian ≥ prix minimal viable à CR 0,5 %.
+- Semrush : ≈ 4 100 u pour ce tour ; ≈ 39 000 u restantes au dernier relevé. Brandsearch non utilisé (quota épuisé).

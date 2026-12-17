@@ -43,7 +43,9 @@ Google n'est pas accessible depuis mon environnement : `www.google.fr` est refus
 - **Option 1 (recommandée, gratuite)** : tu fais le relevé dans ton navigateur, en navigation privée, localisation France. Tu remplis `data/releve_shopping.csv` (modèle fourni) pour 2 requêtes par produit : le mot-clé tête et la meilleure longue traîne de 1.A. Pour chacune, les 20 premières offres : vendeur, prix, port, marque, note/avis.
 - Option 2 : tu autorises l'hôte `www.google.fr` dans les réglages réseau de l'environnement. C'est peu fiable : Google renvoie souvent un écran de consentement ou un captcha aux robots.
 
-**Mise à jour après le TOP 20 :** relever les 10 premières offres pour ces 5 requêtes (environ 15 min) : `extracteur de jus`, `détecteur de métaux`, `pressothérapie bottes`, `intercom moto duo`, `babyphone vidéo`.
+~~Mise à jour après le TOP 20~~ (remplacée). ~~relever les 10 premières offres pour ces 5 requêtes (environ 15 min) : `extracteur de jus`, `détecteur de métaux`, `pressothérapie bottes`, `intercom moto duo`, `babyphone vidéo`~~
+
+**Mise à jour après le TOP 100 (D-12) :** relever les 20 premières offres et noter le **prix médian** pour ces 5 requêtes (environ 20 min) : `détecteur de métaux`, `extracteur de jus`, `intercom moto duo`, `dashcam avant arrière`, `jumelles 10x42`. Puis comparer au « prix minimal viable » de `TOP100.md` §3 et appliquer la règle GO / À creuser / NO GO de §6.
 
 Ce que je calcule ensuite : nombre de vendeurs distincts, prix médian et 1er quartile, part des offres Amazon/enseignes/marques, prix accessible pour une offre sans marque.
 
@@ -104,6 +106,7 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 | Publicité Google Ads | le reste, ~400–550 € | |
 
 ## Journal
+- 2026-12-17 : TOP 100 sur 206 produits (Semrush ≈ 4 100 u : 2 lots `phrase_these` + 21 top 10 organiques). 96 éliminés sur critères durs, 110 classés. Contrôle des prix usine sur le top 10 : longue vue, mini PC, visiophone et babyphone cassent ; prix des optiques probablement surestimés. Pressothérapie rétrogradée (CPC 0,77 $). Relevé Shopping recentré sur 5 produits. Voir TOP100.md et D-12.
 - 2026-12-17 : top 20 élargi sur 106 produits (Semrush, 3 500 u ; Brandsearch épuisé). Nouveaux finalistes : extracteur de jus, détecteur de métaux, pressothérapie, intercom moto duo, babyphone. Robot lave-vitre rétrogradé au rang 13. Voir TOP20.md.
 - 2026-12-17 : recherche fournisseurs (web). Aucun fournisseur ne publie à la fois stock UE + prix + dropshipping. 9 pistes, 2 messages types (FR/EN). Option hybride « petit stock via Faire » ajoutée. Correction : la confiance sur L542-2 est abaissée.
 - 2026-12-17 : 10 rapports Semrush (6 longues traînes, 4 top 10 organiques), ~3 400 u. Niveau laser et pistolet de massage éliminés provisoirement. Finalistes : robot lave-vitre, intercom moto, détecteur de métaux (+ dashcam haut de gamme en réserve).
