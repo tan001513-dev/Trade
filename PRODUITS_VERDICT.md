@@ -1,30 +1,42 @@
-# Produits avec verdict — recherche du 17/12/2026
+# Produits avec verdict — recherche du 17/12/2026 (version corrigée)
 
-Mission demandée : « 20 produits où le verdict est bon ». **Résultat honnête : 2 GO, 4 conditionnels, 14 NON** sur les 20 produits dont j'ai pu relever à la fois un prix usine et un prix de vente en France. Une trentaine d'autres ont été éliminés plus tôt : panier trop bas, recherches trop saisonnières, colis encombrant, marque incontournable.
-Je ne gonfle pas la liste à 20. Un « GO » non justifié te ferait perdre ton budget publicitaire.
+Mission demandée : « 20 produits où le verdict est bon ». **Résultat corrigé : 0 GO robuste, 6 conditionnels, 14 NON** sur 20 produits chiffrés (prix usine + prix de vente FR). Une trentaine d'autres ont été éliminés plus tôt : panier trop bas, saisonnalité, encombrement, marque incontournable.
+
+## 0. Correction du 17/12 : biais d'ancrage
+
+La première version annonçait **2 GO** (extracteur de jus, détecteur de métaux). C'était faux, à cause d'un biais de méthode :
+- pour les produits que j'éliminais, je prenais comme prix de vente celui des **génériques** déjà en vente ;
+- pour mes deux favoris, je prenais un prix calé sous la **marque** (Nokta ≈ 250 €, Hurom ≈ 299 €), soit P = 130 € et 180 €.
+
+Relevé web des génériques réellement en vente en France :
+- **Détecteur débutant :** 55–65 € (Cdiscount 57,99 / 64,99 €, Meterk MK-14 55,99 €, Buki ≈ 62 €).
+- **Extracteur vis lente :** Amzchef 59,99 €, Fretta 79,99 €, Kotezu 86,99 €, Kenwood KAX720 109,90 €.
+
+Avec **la même règle pour tous** (P = 80 € pour le détecteur, 90 € pour l'extracteur), les deux passent en **CONDITIONNEL**.
 
 Calcul : `scripts/verdict20.py` → `data/verdict_produits.csv`. Demande et CPC : Semrush FR (lots 0 à 6 dans `data/semrush/`).
 
 ## 1. Règle appliquée (identique pour tous)
 
-- **P** = prix auquel un générique peut se vendre en France : **sous** la marque d'entrée de gamme et **au niveau** des génériques déjà en vente (relevés web, colonne « ancre »).
-- **Coût livré L** = prix usine × 1,6 à 2,0. C'est l'hypothèse H5 : fret, droits, TVA non récupérable, marge de l'entrepôt UE.
+- **P** = prix auquel un générique peut se vendre en France, **au niveau des génériques déjà en vente**. La marque sert seulement de plafond.
+- **Coût livré L** = prix usine × 1,6 à 2,0 (hypothèse H5 : fret, droits, TVA non récupérable, marge de l'entrepôt UE).
 - **Coût max pour 15 % net** = P × 0,657 − 0,25 − CPC ÷ taux de conversion.
 - **Verdicts :**
   - **GO** si même le coût livré le plus haut passe à 1 % de conversion ;
   - **CONDITIONNEL** si seul le coût le plus bas passe ;
   - **NON** sinon.
+- **Qualité de l'ancre :** « mesurée » si j'ai relevé des génériques en vente en France ; « non mesurée » si P repose sur une marque ou un prix étranger. Un CONDITIONNEL à ancre non mesurée est **plus fragile** : son P est probablement trop haut.
 
 ## 2. Résultats
 
-| Verdict | Produit | Recherches/mois | P générique | Ancre de prix relevée | Coût livré est. | Coût max 15 % net (CR 1 % / 0,5 %) | Si CR 2 % |
+| Verdict | Produit | Recherches/mois | P générique | Ancre (qualité) | Coût livré est. | Coût max 15 % net (CR 1 % / 0,5 %) | Si CR 2 % |
 |---|---|---|---|---|---|---|---|
-| ✅ **GO** | **Extracteur de jus (vis lente)** | 49 500 | 180 € | Hurom H310A ≈ 299 € | 33–88 € | 95 / 72 € | GO |
-| ✅ **GO** | **Détecteur de métaux (débutant)** | 18 100 | 130 € | Nokta Simplex Lite ≈ 250 € | 23–48 € | 58 / 31 € | GO |
-| 🟠 Cond. | Jumelles 10x42 | 18 100 | 110 € | génériques $105–120 | 31–44 € | 41 / 10 € | GO |
-| 🟠 Cond. | Sécateur électrique 30 mm (pro) | 8 100 | 150 € | Pellenc M32C 332 € HT | 43–113 € | 73 / 48 € | Cond. |
-| 🟠 Cond. | Poste à souder MMA 200 A | 4 400 | 110 € | Awelco ≈ 139 € | 42–97 € | 42 / 12 € | Cond. |
-| 🟠 Cond. | Intercom moto duo | 14 800 | 90 € | Cardo duo 96–172 € | 35–94 € | 39 / 19 € | Cond. |
+| 🟠 Cond. | Extracteur de jus (vis lente) | 49 500 | 90 € | génériques FR 60–110 € (**mesurée**) | 33–88 € | 36 / 13 € | Cond. |
+| 🟠 Cond. | Détecteur de métaux (débutant) | 18 100 | 80 € | génériques FR 55–65 € (**mesurée**) | 23–48 € | 25 / −2 € | Cond. |
+| 🟠 Cond. | Jumelles 10x42 | 18 100 | 110 € | détail US $105–120 (non mesurée FR) | 31–44 € | 41 / 10 € | GO |
+| 🟠 Cond. | Intercom moto duo | 14 800 | 90 € | Cardo duo 96–172 € (marque) | 35–94 € | 39 / 19 € | Cond. |
+| 🟠 Cond.* | Sécateur électrique 30 mm (pro) | 8 100 | 150 € | Pellenc 332 € HT (marque pro) | 43–113 € | 73 / 48 € | Cond. |
+| 🟠 Cond. | Poste à souder MMA 200 A | 4 400 | 110 € | Awelco ≈ 139 € (marque) | 42–97 € | 42 / 12 € | Cond. |
 | ❌ | Dashcam avant + arrière | 27 100 | 90 € | 70mai kit 109,90 € | 42–90 € | 39 / 19 € | Cond. |
 | ❌ | Caméra de chasse 4G | 4 400 | 110 € | Nedis 89 €, Spypoint 129 € | 53–86 € | 45 / 18 € | Cond. |
 | ❌ | Robot lave-vitre | 18 100 | 110 € | Liectroux 56 €, Hutt 169 € | 58–99 € | 40 / 8 € | NON |
@@ -37,32 +49,59 @@ Calcul : `scripts/verdict20.py` → `data/verdict_produits.csv`. Demande et CPC 
 | ❌ | Écran portable 15,6" | 1 300 | 90 € | Asus MB166C 109,90 € | 62–117 € | 39 / 19 € | NON |
 | ❌ | Longue vue, mini PC, visiophone, babyphone | — | — | voir `TOP100.md` §3 | — | — | NON |
 
-**Éliminés sans calcul, panier < 80 € :**
-- écran CarPlay (29–50 €) ;
-- appareil sous vide (30–70 €) ;
-- hachoir à viande (Moulinex 28–50 €) ;
-- centrifugeuse ;
-- blenders portables.
+\* **Sécateur :** CONDITIONNEL seulement sur le segment pro (viticulture, 30 mm). Au prix grand public (Bosch 75–80 €), P = 80 € donne un coût max de 27 € à CR 1 %, sous le coût livré (43–113 €), donc NON. Le top 10 Google de « sécateur électrique » (Semrush, `data/semrush/organic_secateur_electrique.csv`) mélange spécialistes agricoles (agrifournitures, agrieuro, le-besson, labeche) et généralistes (Cdiscount, Darty). Les acheteurs pros veulent un SAV et une marque : risque élevé pour une boutique inconnue.
+
+**Lecture honnête des 6 conditionnels :**
+- Seuls 2 ont une ancre **mesurée** sur des génériques FR : l'extracteur et le détecteur.
+  - Détecteur : il faut un coût livré ≤ 25 € pour 15 % net à CR 1 %, et c'est négatif à CR 0,5 %. Le bas de la fourchette (23 €) passe tout juste. Il n'y a aucune marge d'erreur sur la conversion.
+  - Extracteur : coût livré ≤ 36 € à CR 1 % ; la fourchette basse (33 €) passe de 3 €.
+- Les 4 autres reposent sur un prix de marque ou étranger. Si des génériques FR moins chers existent (probable, non vérifié), ils tombent en NON.
+
+**Éliminés sans calcul, panier < 80 € :** écran CarPlay (29–50 €), appareil sous vide (30–70 €), hachoir à viande (Moulinex 28–50 €), centrifugeuse, blenders portables.
 
 **Prix usine introuvable (statut inconnu) :** couveuse, poste MIG sans gaz, vision nocturne 4K, nettoyeur à ultrasons.
 
-## 3. Pourquoi si peu de GO (cause de fond)
+## 3. Contrôle « suis-je resté enfermé dans mes recherches ? »
 
-Sur Google Shopping France, les mêmes produits chinois sont déjà vendus par des vendeurs marketplace (Amazon, Cdiscount, Kaufland, VEVOR) **près de leur coût**. Un dropshipper paie en plus la publicité (20–30 €/vente) et un coût livré plus élevé. Il ne gagne que là où **deux conditions** sont réunies :
-1. une **marque reconnue chère** sert d'ancre de prix ;
-2. **peu de génériques bon marché** sont déjà en ligne.
+Pour réduire ce biais, j'ai interrogé Semrush sans liste de départ :
+- `phrase_fullsearch` sur « meilleur » (120 lignes) et « comparatif » (80 lignes), triés par volume, FR. Coût ≈ 4 000 u.
+- Données : `data/semrush/phrase_fullsearch_meilleur.csv`, `data/semrush/phrase_fullsearch_comparatif.csv`.
 
-Seuls le détecteur de métaux et l'extracteur de jus réunissent les deux dans les données.
+Recherches produit les plus fortes, hors finance, sport et loisirs :
+- aspirateur laveur (14 800) et robot aspirateur laveur (9 900) ;
+- aspirateur balai (8 100) ;
+- climatiseur mobile (8 100, et 6 600 « sans évacuation ») ;
+- matelas (6 600, CPC 1,78 $) ;
+- air fryer (5 400) ;
+- parfum homme (5 400) ;
+- voiture électrique (5 400).
 
-## 4. Comment transformer ça en catalogue (sans inventer de gagnants)
+**Tous sont dominés par des marques (Dyson, Dreame, Roborock, Ninja, Philips), encombrants, ou hors dropshipping.** Aucun nouveau candidat n'en sort. La limite : ces requêtes « meilleur/comparatif » ne montrent que la tête du marché. La longue traîne de niche reste couverte par mes lots 0–6, qui partaient de ma liste. Confiance moyenne qu'un candidat GO m'ait échappé : je n'ai pas pu explorer Google Shopping directement (bloqué par le réseau) et Brandsearch est épuisé jusqu'au ~26/12.
 
-Ton budget permet de tester **1 à 2 produits** (D-05) : 20 produits ne serviraient à rien au lancement. La bonne structure est **une niche, 4 à 8 références**, autour du GO choisi :
-- **Niche détection :** détecteur débutant (~130 €) ; détecteur intermédiaire étanche ; pack enfant ; pinpointer et accessoires (pelle, sac, casque) en vente additionnelle. Demande liée mesurée : « détecteur de métaux or » 1 000/mois, « enfant » 590/mois, « pinpointer » 720/mois.
-- **Niche jus :** extracteur vertical ; extracteur horizontal ; modèle grande goulotte ; pièces et accessoires (tamis, joints).
+## 4. Conclusion structurelle (confiance moyenne-haute)
 
-Chaque référence doit repasser la même règle une fois les devis reçus.
+Sur Google Shopping France, les mêmes produits chinois sont déjà vendus par des vendeurs marketplace (Amazon, Cdiscount, Kaufland, VEVOR) **près de leur coût**. Un dropshipper générique paie en plus la publicité (20–30 € par vente à CR 1 %) et un coût livré plus élevé. Avec la règle appliquée de façon cohérente, **aucun produit ne passe en GO robuste** avec le modèle « dropshipping générique + Google Shopping + ~500 € ».
+
+Ce qui ferait changer cette conclusion :
+- un taux de conversion réel ≥ 2 % (inconnu ; à mesurer, voir option a) ;
+- des devis fournisseurs sous le bas de mes fourchettes (inconnu ; demandes M2 et M3) ;
+- un relevé Shopping montrant peu de génériques bon marché sur une requête.
+
+### Options qui changent l'économie
+
+| Option | Ce qui change | Inconnue | Comment la mesurer |
+|---|---|---|---|
+| a. Test de conversion court (≈ 150–200 € d'Ads) sur l'extracteur ou le détecteur | mesure le vrai CR au lieu de l'hypothèse 1 % | CR réel | campagne Shopping limitée, arrêt après X clics (règle à fixer à l'étape 3) |
+| b. Petit stock acheté (fret maritime) | coefficient coût livré 1,6–2,0 → plus bas | coût réel DDP par 10/50 unités | devis M2/M3 en demandant DDP France 1/10/50 unités |
+| c. Revendeur agréé d'une marque (ex. Nokta, Deteknix) | prix de vente à 200–300 € avec une marque connue | remise revendeur (**inconnue**) | demande de conditions revendeur (piste D1 de `fournisseurs.md`) |
+| d. Revoir le modèle (canal ou type de produit) | sortir de la guerre des prix des génériques | — | décision David |
 
 ## 5. Sources des prix de vente FR relevés pendant cette recherche
+
+**Génériques FR relevés pour la correction du 17/12 (détecteur et extracteur) :**
+- Détecteur : [Cdiscount détecteur avec écran](https://www.cdiscount.com/bricolage/r-detecteur+de+metaux+or+avec+ecran.html), [Meterk MK-14 (bons-plans-malins)](https://www.bons-plans-malins.com/pas-cher-detecteur-de-metaux-meterk-mk-14-avec-ecran-lcd-simple-dutilisation/), [Buki (achatmoinscher)](https://www.achatmoinscher.com/comparateur-de-prix-Jeux-electroniques-multimedia/buki-france-detecteur-de-metaux-expert.html), [Denver MET117 (MediaMarkt BE)](https://www.mediamarkt.be/fr/product/_denver-met117-detecteur-de-metaux-159316561.html), [Futura comparatif détecteurs](https://www.futura-sciences.com/maison/comparatifs/meilleur-detecteur-de-metaux-comparatif/)
+- Extracteur : [Futura Amzchef](https://www.futura-sciences.com/conso/bons-plans/guides-maison-bon-plan-extracteur-jus-amzchef-prix-casse-amazon-3980/), [Futura Fretta](https://www.futura-sciences.com/conso/bons-plans/guides-robots-cuisine-black-friday-fait-fondre-prix-extracteur-jus-fretta-50-saisir-urgence-8567/), [Futura extracteurs < 100 €](https://www.futura-sciences.com/conso/guides-achat/guides-robots-cuisine-sont-meilleurs-extracteurs-jus-moins-100-1239/), [Electroguide extracteurs Cdiscount](https://www.electroguide.com/actu/electromenager/bon-plan-les-meilleurs-extracteurs-de-jus-de-la-rentree-chez-cdiscount/), [Conforama Anybear](https://www.conforama.fr/petit-electromenager/petit-dejeuner/centrifugeuse-et-presse-agrume/extracteur-de-jus-lent-anybear-180nm-%E2%80%93-pression-a-froid-fruits-entiers-facile-a-nettoyer/p/D53014692)
+- Sécateur grand public : [Cdiscount sécateur sans fil](https://www.cdiscount.com/jardin/r-secateur+electrique+sans+fil.html), [Futura bon plan sécateur Cdiscount](https://www.futura-sciences.com/conso/bons-plans/guides-jardin-ce-secateur-electrique-enchaine-coupes-broncher-cdiscount-vient-baisser-son-prix-9560/)
 
 **Soudure :**
 - [Auchan Proweltek](https://www.auchan.fr/proweltek-poste-a-souder-a-l-arc-200-a-pw200-inverter-numerique-mallette-luxe-proweltek/pr-e7f908a0-447e-4b29-8347-8f12418de07e)

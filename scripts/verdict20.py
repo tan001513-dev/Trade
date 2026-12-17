@@ -1,12 +1,13 @@
 """Verdict économique homogène sur tous les produits dont on a un prix usine ET un prix de vente FR relevé (recherche web 17/12/2026).
+CORRECTION 17/12 : P du détecteur et de l'extracteur aligné sur les génériques FR (même règle que les autres).
 P = prix réaliste d'un générique en France, sous la marque d'entrée de gamme relevée (HYPOTHÈSE argumentée, colonne 'ancre').
 Coût livré L = prix usine x FX x 1,6 à 2,0 (H5). FX : 1 $ = 0,90 € ; 1 CN¥ = 0,12 €.
 Coût livré max 15 % net C(cr) = P x 0,657 - 0,25 - max(CPC;0,20)/cr.
 GO : L_haut <= C(1 %). CONDITIONNEL : L_bas <= C(1 %) < L_haut. NON : L_bas > C(1 %). Colonne 'si CR 2 %' pour transparence (non retenue pour décider)."""
 import csv
 R = [  # produit, P, usine_bas, usine_haut, devise, cpc, volume, ancre (preuve prix)
-("Détecteur de métaux (débutant)",130,120,200,"CNY",0.27,18100,"Nokta Simplex Lite ≈ 248–253 €"),
-("Extracteur de jus (vis lente)",180,23,49,"USD",0.23,49500,"Hurom H310A ≈ 299 €"),
+("Détecteur de métaux (débutant)",80,120,200,"CNY",0.27,18100,"génériques FR 55–65 € (Cdiscount, Meterk, Buki) ; Nokta ≈ 250 €"),
+("Extracteur de jus (vis lente)",90,23,49,"USD",0.23,49500,"génériques FR Amzchef 59,99 €, Fretta 79,99 €, Kotezu 86,99 €, Kenwood 109,90 € ; Hurom ≈ 299 €"),
 ("Bateau amorceur GPS",200,90,105,"USD",0.18,5400,"génériques 138–189 €, Flytec 309 €, Boatman 550–1 399 €"),
 ("Sécateur électrique 30 mm (pro)",150,30,63,"USD",0.25,8100,"Pellenc M32C 332 € HT ; grand public Bosch 75–80 €"),
 ("Poste à souder MMA 200 A",110,29,54,"USD",0.30,4400,"Awelco 200 A ≈ 139 € TTC"),

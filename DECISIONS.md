@@ -166,3 +166,27 @@ Détail et sources dans `fournisseurs.md`.
 - **Résultat : 2 GO** (extracteur de jus à vis lente, détecteur de métaux débutant), **4 conditionnels** (jumelles, sécateur électrique pro, poste à souder MMA, intercom duo), 14 NON. Une trentaine de produits éliminés en amont (panier, saisonnalité, encombrement, marque).
 - Je n'ai pas complété artificiellement la liste à 20. Cause de fond : des génériques sont déjà vendus près de leur coût par des vendeurs marketplace ; seuls gagnent les produits avec une marque chère comme ancre et peu de génériques en ligne.
 - Recommandation : un mono-niche de 4–8 références autour d'un GO (détection ou jus), validé par le relevé Shopping et les devis.
+
+---
+
+## D-15 · Correction d'objectivité : 0 GO robuste (2026-12-17) – remplace le résultat de D-14
+- Déclencheur : David signale que je semble « limité à mes recherches précédentes ». Vérification faite : **il avait raison sur un point précis.**
+- **Biais trouvé :** pour les produits éliminés, P = prix des génériques en vente ; pour mes deux favoris, P calé sous la marque (détecteur 130 € vs Nokta ≈ 250 € ; extracteur 180 € vs Hurom ≈ 299 €). La règle n'était pas appliquée de la même façon à tous.
+- **Mesure (recherche web) :** génériques FR en vente :
+  - détecteur 55–65 € (Cdiscount 57,99/64,99 €, Meterk MK-14 55,99 €, Buki ≈ 62 €) ;
+  - extracteur Amzchef 59,99 €, Fretta 79,99 €, Kotezu 86,99 €, Kenwood KAX720 109,90 €.
+  - Sources dans `PRODUITS_VERDICT.md` §5.
+- **Recalcul** (`scripts/verdict20.py`, P détecteur 80 €, P extracteur 90 €) :
+  - détecteur : coût max 25 € à CR 1 % (−2 € à CR 0,5 %) pour un coût livré estimé 23–48 € → CONDITIONNEL ;
+  - extracteur : coût max 36 € (13 €) pour 33–88 € → CONDITIONNEL ;
+  - **Résultat : 0 GO, 6 CONDITIONNELS** (extracteur, détecteur, jumelles, intercom, sécateur pro, poste MMA), 14 NON.
+  - Sur les 6, seuls détecteur et extracteur ont une ancre mesurée sur des génériques FR. Les 4 autres reposent sur un prix de marque ou étranger, donc probablement surévalués.
+- **Sécateur :** CONDITIONNEL seulement au prix pro (150 €). Au prix grand public (80 €), il est NON. Top 10 Google mixte : spécialistes agricoles + Cdiscount/Darty (`phrase_organic`, 100 u).
+- **Contrôle d'exploration sans liste de départ :** `phrase_fullsearch` « meilleur » (120 l.) et « comparatif » (80 l.), ≈ 4 000 u. Les requêtes produit les plus fortes sont aspirateur laveur/robot, aspirateur balai, climatiseur mobile, matelas, air fryer : marques dominantes ou encombrant. Aucun nouveau candidat. Limite : ne couvre que la tête du marché.
+- **Conclusion (confiance moyenne-haute) :** avec la règle appliquée de façon cohérente, le modèle « dropshipping générique + Google Shopping + ~500 € » n'a **aucun GO robuste** sur les données actuelles. Ce qui ferait changer la conclusion : CR réel ≥ 2 %, devis sous le bas des fourchettes, ou relevé Shopping montrant peu de génériques bon marché.
+- **Options à trancher par David :**
+  - a. test de CR court ;
+  - b. petit stock en fret maritime ;
+  - c. revendeur agréé d'une marque (remise inconnue) ;
+  - d. revoir le modèle.
+- Semrush : ≈ 4 100 u ce tour ; **solde 33 320 u**.

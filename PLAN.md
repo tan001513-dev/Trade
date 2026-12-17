@@ -106,6 +106,7 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 | Publicité Google Ads | le reste, ~400–550 € | |
 
 ## Journal
+- 2026-12-17 : correction d'objectivité (D-15). Biais d'ancrage trouvé : détecteur et extracteur évalués au prix de la marque, les autres au prix des génériques. Relevé web des génériques FR : détecteur 55–65 €, extracteur 60–110 €. Recalcul : **0 GO, 6 conditionnels**. Contrôle Semrush sans liste de départ (« meilleur », « comparatif », ≈ 4 000 u) : aucun nouveau candidat. Options a–d soumises à David. Solde Semrush 33 320 u.
 - 2026-12-17 : recherche « 20 produits GO » (~25 produits chiffrés, ~60 mots-clés). 2 GO, 4 conditionnels. Voir PRODUITS_VERDICT.md et D-14.
 - 2026-12-17 : analyse de concurrence des 5 finalistes (Semrush ≈ 4 600 u + web). Intercom, dashcam et jumelles rétrogradés : les marques sont vendues trop près du coût du générique. Ordre : détecteur de métaux, extracteur de jus. Voir CONCURRENCE.md et D-13.
 - 2026-12-17 : TOP 100 sur 206 produits (Semrush ≈ 4 100 u : 2 lots `phrase_these` + 21 top 10 organiques). 96 éliminés sur critères durs, 110 classés. Contrôle des prix usine sur le top 10 : longue vue, mini PC, visiophone et babyphone cassent ; prix des optiques probablement surestimés. Pressothérapie rétrogradée (CPC 0,77 $). Relevé Shopping recentré sur 5 produits. Voir TOP100.md et D-12.

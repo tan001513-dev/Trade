@@ -48,6 +48,13 @@ Sur l'intercom, la dashcam et les jumelles, la cause est la même : le produit g
 
 ## 5. Classement après concurrence
 
+> **Correction du 17/12 (D-15).** La colonne « parapluie de prix » ci-dessous compare la **marque** au coût livré du générique. Ce n'est pas le bon comparateur : un générique se vend au prix des autres génériques déjà en ligne. Relevé web :
+> - détecteurs génériques vendus 55–65 € en France ;
+> - extracteurs génériques vendus 60–110 € (Amzchef, Fretta, Kotezu, Kenwood).
+>
+> Le point 1 « ce qui peut renverser » est donc en partie réalisé. Les deux produits passent de GO à **CONDITIONNEL** (`PRODUITS_VERDICT.md` §0). L'ordre relatif (détecteur, extracteur) reste valable, pas le verdict.
+
+
 | Rang | Produit | Concurrence | Parapluie de prix | Points à surveiller |
 |---|---|---|---|---|
 | **1** | **Détecteur de métaux** | 🟢 faible | ✅ large (~250 € de marque vs ~23–48 € livré) | Des acheteurs passionnés qui connaissent les marques. Usage encadré (Code du patrimoine L542-1). Il faut un générique **crédible** (avis, garantie, notice FR) et viser débutants, enfants et plage. |
