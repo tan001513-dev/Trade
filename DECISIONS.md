@@ -142,3 +142,18 @@ Détail et sources dans `fournisseurs.md`.
   - la pressothérapie, finaliste en D-11, tombe au rang 54 (score 66) : son CPC (0,77 $) donne un CPA estimé de 77 € à CR 1 %.
 - Décision proposée (en attente de David) : relevé Shopping sur détecteur, extracteur, intercom duo, dashcam, jumelles, puis règle GO si prix médian ≥ prix minimal viable à CR 0,5 %.
 - Semrush : ≈ 4 100 u pour ce tour ; ≈ 39 000 u restantes au dernier relevé. Brandsearch non utilisé (quota épuisé).
+
+---
+
+## D-13 · Concurrence des 5 finalistes (2026-12-17) – détail dans `CONCURRENCE.md`
+- Semrush : `domain_rank` sur 24 concurrents du top 10 organique (≈ 1 850 u), `domain_shopping` sur 10 domaines (≈ 2 760 u ; 7 sans données), `phrase_adwords` sur 5 mots-clés (sans données). Total ≈ 4 600 u. Solde affiché le plus bas : 37 740 u ; les appels parallèles affichent des soldes décalés, donc solde réel estimé entre ≈ 35 000 et 37 700 u.
+- Taille des concurrents (trafic organique max / médiane) : détecteur 35,6 k / 6 k (1 seul annonceur Ads, 68 $/mois) ; extracteur 170 k / 45 k (mathon.fr 2 386 $/mois d'Ads) ; intercom 436 k / 42 k (Dafy, Motoblouz) ; dashcam 36,5 k / 5,3 k ; jumelles 140 k / 61 k (knivesandtools 760 $/mois).
+- Critère ajouté, le **parapluie de prix** : prix d'entrée de la marque la moins chère comparé au coût livré du générique.
+  - Détecteur : Nokta Simplex Lite ≈ 248–253 € ; spécialistes en Shopping sur Minelab, XP, Garrett à 398–9 999 €.
+  - Extracteur : Hurom H310A ≈ 299 €.
+  - Intercom : Cardo Spirit Duo 172 € (Dafy), 95,65 € (Kaufland, à vérifier).
+  - Dashcam : 70mai avant + arrière 110–120 €.
+  - Jumelles : marque d'entrée inconnue.
+- **Correction de classement :** l'intercom moto (n°4 du TOP 100) et la dashcam (n°3) sont rétrogradés. Une marque reconnue y est vendue à un prix qui ne laisse pas de marge à un générique (coût livré max à P = 90 € : 39 € à CR 1 %, 19 € à CR 0,5 %, pour un coût estimé de 35–94 €). Les jumelles sont rétrogradées aussi (concurrence forte, marge tendue).
+- Classement après concurrence : 1. détecteur de métaux, 2. extracteur de jus. Confiance moyenne : le relevé Shopping (part d'offres génériques) peut le renverser.
+- Ajouts : 10 % des recherches « détecteur » portent sur la location (à exclure en mots-clés négatifs) ; parts de recherches de marque : détecteur 15 %, intercom 15 %, dashcam 23 %.
