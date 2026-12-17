@@ -101,3 +101,26 @@ Règles : ne pas gonfler ta taille ni ton volume. Dire que l'entreprise est en c
 3. D1 Nokta, D2 Deteknix (M2), seulement si le détecteur reste finaliste.
 
 Critère de réussite : au moins 1 devis par produit qui indique coût livré, délai ≤ 5 jours, politique de retours et documents de conformité.
+
+---
+
+## Annonces Alibaba envoyées par David (captures du 17/12/2026, 04:41–04:51)
+
+| # | Annonce | Prix affiché | MOQ | Ce que c'est vraiment | Verdict |
+|---|---|---|---|---|---|
+| A1 | « Extracteur de jus commercial multifonction mécanique 800 W inox » ; Ningbo, Verified ; boutique 4,7 (493) ; badge « DoC CE » | 8,22 $ | 6 | Une **centrifugeuse** (goulotte 65 mm, 800 W, 2 vitesses, filtre-panier). Un extracteur de jus est une machine à vis lente, ~150–250 W. Ce produit n'en est pas un. | ❌ pour le mot-clé « extracteur de jus » : le vendre sous ce nom serait une allégation trompeuse et causerait des retours. Le mot-clé « centrifugeuse » (12 100/mois, Semrush) reste possible si son prix de vente atteint ≥ 80 €, ce qui n'est pas mesuré. Prix de 8,22 $ peu crédible pour un 800 W inox : à confirmer par un devis. |
+| A2 | « Blender-extracteur de jus portable haut de gamme » | 5,45 $ | 30 | Un mini-blender portable à batterie | ❌ Panier hors cible (< 80 €, estimation). Recherche « blender portable » en chute (tendance 1,00 → 0,19 sur 12 mois, Semrush). Batterie lithium : contraintes de transport (UN38.3). |
+| A3 | « Gobelet à jus électrique portable sans fil » | 2,42 $ | 10 | Même catégorie que A2 | ❌ Mêmes raisons |
+
+Rappels :
+- Alibaba expédie depuis la Chine. La règle « livraison ≤ 5 j » impose d'importer un petit stock en France (option hybride).
+- Le badge « DoC CE » d'Alibaba ne suffit pas. Il faut demander la déclaration UE de conformité complète (directives LVD + EMC, RoHS), la prise UE et la personne responsable UE (GPSR).
+
+### Message M3 à envoyer par « Discuter ici » à un fournisseur de **slow juicer** (David l'envoie lui-même)
+> Hello, I am a French retailer. I am looking for a **slow (masticating/cold-press) juicer**, 150–250 W, 40–80 rpm, EU plug 230 V.
+> 1. Unit price for 1 sample, 10 pcs and 50 pcs, **DDP France** (shipping, duties and VAT included)?
+> 2. Lead time and shipping time to France?
+> 3. Please send the full EU Declaration of Conformity (LVD 2014/35/EU, EMC 2014/30/EU, RoHS) and test reports. Who is your EU responsible person (GPSR)?
+> 4. Warranty on the motor, and are spare parts (screw, filter, seals) available?
+> 5. Manual in French? GTIN/EAN barcode?
+> Thank you.

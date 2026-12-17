@@ -146,7 +146,7 @@ Détail et sources dans `fournisseurs.md`.
 ---
 
 ## D-13 · Concurrence des 5 finalistes (2026-12-17) – détail dans `CONCURRENCE.md`
-- Semrush : `domain_rank` sur 24 concurrents du top 10 organique (≈ 1 850 u), `domain_shopping` sur 10 domaines (≈ 2 760 u ; 7 sans données), `phrase_adwords` sur 5 mots-clés (sans données). Total ≈ 4 600 u. Solde affiché le plus bas : 37 740 u ; les appels parallèles affichent des soldes décalés, donc solde réel estimé entre ≈ 35 000 et 37 700 u.
+- Semrush : `domain_rank` sur 24 concurrents du top 10 organique (≈ 1 850 u), `domain_shopping` sur 10 domaines (≈ 2 760 u ; 7 sans données), `phrase_adwords` sur 5 mots-clés (sans données). Total ≈ 4 600 u. Solde réel relevé ensuite : 38 000 u (mon estimation de 35 000–37 700 était trop basse).
 - Taille des concurrents (trafic organique max / médiane) : détecteur 35,6 k / 6 k (1 seul annonceur Ads, 68 $/mois) ; extracteur 170 k / 45 k (mathon.fr 2 386 $/mois d'Ads) ; intercom 436 k / 42 k (Dafy, Motoblouz) ; dashcam 36,5 k / 5,3 k ; jumelles 140 k / 61 k (knivesandtools 760 $/mois).
 - Critère ajouté, le **parapluie de prix** : prix d'entrée de la marque la moins chère comparé au coût livré du générique.
   - Détecteur : Nokta Simplex Lite ≈ 248–253 € ; spécialistes en Shopping sur Minelab, XP, Garrett à 398–9 999 €.
