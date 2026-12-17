@@ -1,0 +1,103 @@
+# Fournisseurs – pistes et messages de demande de devis (Étape 1.E)
+
+Recherche du 2026-12-17, par recherche web uniquement. **Aucun message n'a été envoyé.** Aucun compte n'a été créé.
+Statut des pistes : 🟢 conditions publiques vérifiées · 🟡 piste crédible, conditions inconnues · 🔴 inadaptée.
+
+## Constat de fond
+
+Je n'ai trouvé **aucun fournisseur qui publie à la fois un stock UE, des prix de gros et des conditions de dropshipping** pour ces 3 produits. Trois modèles d'approvisionnement existent. Chacun a un coût caché :
+
+| Modèle | Exemples | Avantage | Coût caché / risque |
+|---|---|---|---|
+| A. Plateforme de dropshipping UE payante | BigBuy | stock UE, connecteur Shopify | abonnement : sources tierces contradictoires, 69 à 120 €/mois + 89 à 90 € de frais d'entrée ; BigBuy ne publie pas ses prix ([dodropshipping](https://dodropshipping.com/bigbuy-pricing-plans/), [minea](https://www.minea.com/fr/fournisseur-dropshipping/meilleurs-fournisseurs-dropshipping/avis-bigbuy), [positioniseverything](https://www.positioniseverything.net/tools/bigbuy/)). Sur 2 mois, cela représente 25 à 50 % de ton budget total. **Interdit sans ton accord.** |
+| B. Produit générique avec entrepôt UE | CJdropshipping (entrepôts DE/FR/ES/IT annoncés), usines chinoises avec stock UE | marge la plus haute, inscription gratuite | stock UE à vérifier **SKU par SKU** ([CJ, guide Allemagne](https://cjdropshipping.com/blogs/supplier-&-sourcing-guides/German-Dropshipping-Suppliers)) ; personne responsable UE exigée par le règlement GPSR ; produit identique moins cher sur Amazon |
+| C. Revendeur officiel d'une marque | Eziclean, Ecovacs, Hobot, Nokta, Quest, Fodsports | confiance, GTIN propre, SAV de la marque | marge revendeur typiquement faible (**inconnue** ici) ; comparaison directe avec Boulanger/Darty sur le même GTIN ; souvent un achat de stock plutôt que du dropshipping |
+
+**Option hybride à considérer : acheter 2 à 3 unités et expédier toi-même depuis la France.** Faire, une plateforme de vente en gros où Eziclean est présent, permet de payer à 60 jours si ton compte est approuvé : ce n'est pas automatique ([Faire, aide](https://www.faire.com/support/articles/4645924980763)). Le minimum de 1re commande est fixé par chaque marque. Avantages : livraison réelle en 2 à 3 jours, photos maison, contrôle de la qualité. Inconvénient : environ 15 min par commande de ton temps.
+
+---
+
+## Robot lave-vitre
+
+| # | Piste | Modèle | Ce qui est vérifié | Inconnu |
+|---|---|---|---|---|
+| R1 | **Eziclean** (marque française, gamme Windobot) | C / hybride | Marque française vendue chez Boulanger et Vente-unique ; prix de gros sur Faire avec compte revendeur ([Faire, Eziclean](https://www.faire.com/brand/b_kwqb8vh6ru), [Boulanger](https://www.boulanger.com/ref/9000936133)) | remise revendeur, dropshipping possible ou non, prix minimum imposé |
+| R2 | **Hobot** (fabricant, exposant à l'IFA) | C | Présent chez de nombreux revendeurs UE (Galaxus, Alza, Euronics) ; un revendeur UE (Tipa) affiche un canal B2B ouvert ([IFA](https://www.ifa-berlin.com/exhibitors/hobot), [Tipa](https://tipa.eu/en/robotic-window-cleaner-hobot-368/d-234445)) | distributeur officiel pour la France, conditions |
+| R3 | **CJdropshipping** (robot générique, entrepôt UE) | B | CJ annonce des entrepôts en Allemagne, en France, en Espagne et en Italie ([CJ](https://www.cjdropshipping.com/blogs/cj-news/CJ-s-Global-Warehouses)) | **existence d'un robot lave-vitre en stock UE**, prix, délai réel |
+| — | Ecovacs Europe GmbH (Düsseldorf) | C | Filiale UE de la marque ([MediaMarkt NL](https://www.mediamarkt.nl/en/product/_ecovacs-winbot-w2-pro-eu-robot-vacuum-cleaner-white-163753420.html)) | peu probable qu'elle traite avec une micro-entreprise ; à garder en réserve |
+
+## Intercom moto
+
+| # | Piste | Modèle | Ce qui est vérifié | Inconnu |
+|---|---|---|---|---|
+| I1 | **Fodsports** (fabricant) | B/C | Page « wholesale » sur le site de la marque, avec un « prix usine » pour les achats en volume ([Fodsports](https://fodsports.com/wholesale/?p=375)) | stock UE, MOQ, dropshipping |
+| I2 | **Freedconn** (fabricant, Shenzhen) | B/C | Fabricant identifié ([Made-in-China](https://fr.made-in-china.com/co_freedconn)) ; produits disponibles chez des revendeurs UE | stock UE, conditions |
+| I3 | **BigBuy** (Freedconn FX Pro V2, Sena SMH5 en pack duo) | A | Références présentes au catalogue ([BigBuy Freedconn](https://bigbuy.eu/en/intercom-freedconn-fx-pro-v2_826046.html), [BigBuy Sena duo](https://bigbuy.eu/en/intercom-sena-smh5-dual-pack_969973.html)) | prix de gros (nécessite un compte), **abonnement payant** |
+| 🔴 | Lemona (LT/LV) | — | Revendeur grand public qui commande lui-même chez un fournisseur (« Product will be ordered from supplier ») : un intermédiaire de plus | — |
+
+⚠️ **Signal prix (à confirmer par le relevé Shopping) :** un Freedconn est affiché à **40,10 €** au détail chez un revendeur estonien ([OX.ee](https://ox.ee/en/product/2941128)). Si l'intercom générique se vend autour de 40 €, seul un **pack duo** ou un modèle haut de gamme (mesh) entre dans la fourchette 80–300 €. Le coefficient de 3 devient alors très difficile.
+
+## Détecteur de métaux
+
+| # | Piste | Modèle | Ce qui est vérifié | Inconnu |
+|---|---|---|---|---|
+| D1 | **Nokta (Nokta Makro)** | C | Lien « Become a dealer » et réseau de distributeurs nationaux en Europe ([Nokta](https://www.noktadetectors.com/?p=59907)) | distributeur France, remise, MOQ |
+| D2 | **Quest / Deteknix** | C | Contact du manuel : info@deteknix.com ([manuel Q20](https://www.lefouilleur.fr/manuels/q20.pdf)) | distributeur UE, conditions |
+| D3 | CJdropshipping (générique) | B | voir R3 | stock UE pour ce produit |
+
+Point faible propre au produit : 6 des 10 premiers résultats Google sont des boutiques spécialisées (D-09). La plupart vendent déjà ces mêmes marques.
+
+---
+
+## Messages prêts à envoyer (après ton accord)
+
+Règles : ne pas gonfler ta taille ni ton volume. Dire que l'entreprise est en cours d'immatriculation si le SIRET n'existe pas encore. Les champs `[…]` sont à remplir.
+
+### M1 – Français (Eziclean, distributeurs français de Nokta)
+
+> Objet : Demande de conditions revendeur – boutique en ligne [catégorie]
+>
+> Bonjour,
+>
+> Je lance une boutique en ligne française spécialisée en [robots lave-vitres / détecteurs de métaux], vendue via Google Shopping. Entreprise : [Nom], micro-entreprise [SIRET : … / en cours d'immatriculation].
+>
+> Je souhaiterais connaître vos conditions revendeur pour [références] :
+> 1. Prix d'achat HT à 1, 5 et 20 unités, et prix public conseillé ou minimum imposé éventuel.
+> 2. Possibilité d'expédition directe au client final (dropshipping) depuis un stock en France ou dans l'UE : frais, délai d'expédition, transporteur, suivi.
+> 3. Retours : traitement de la rétractation de 14 jours et des produits défectueux (garantie, retour à votre adresse ?).
+> 4. Documents : déclaration UE de conformité / CE, fiche de sécurité de la batterie, identifiant unique REP (DEEE, piles), coordonnées du fabricant ou de la personne responsable dans l'UE (règlement GPSR).
+> 5. GTIN/EAN des références, et visuels utilisables commercialement.
+> 6. Minimum de commande et conditions de paiement.
+>
+> Je prévois de démarrer avec un petit volume test ([X] unités sur le premier mois). Je peux commander un échantillon au préalable.
+>
+> Merci d'avance,
+> [Prénom Nom] · [email pro] · [téléphone]
+
+### M2 – Anglais (Fodsports, Freedconn, Hobot, Nokta, Deteknix, CJ)
+
+> Subject: Reseller inquiry – EU-stocked [product] for a French online store
+>
+> Hello,
+>
+> I am launching a French online store focused on [motorcycle intercoms / window cleaning robots / metal detectors], selling through Google Shopping. Company: [Name], French sole proprietorship [SIRET … / registration in progress].
+>
+> Could you please share:
+> 1. Unit price (EUR, excl. VAT) at 1 / 10 / 50 units for [models], including **2-unit packs** if available.
+> 2. Whether you hold **stock inside the EU** (country/warehouse) and can **ship directly to my French customers**: shipping cost to France, handling time, carrier, tracking, delivery time (target ≤ 5 days).
+> 3. Return and defect policy (14-day EU withdrawal returns, warranty claims, return address in the EU?).
+> 4. Compliance documents: EU Declaration of Conformity (CE/RED for radio products), RoHS, battery safety (UN38.3/MSDS), **EU responsible person** under GPSR, French EPR/IDU numbers (WEEE, batteries) if you have them.
+> 5. GTIN/EAN codes and brand name on the product/packaging, and product images I may use.
+> 6. MOQ, payment terms, and sample price.
+>
+> I plan to start with a small test volume and scale if results are good.
+>
+> Thank you,
+> [First Last] · [business email] · [phone]
+
+### Ordre d'envoi proposé (après le relevé Shopping, pour n'écrire qu'aux finalistes retenus)
+1. R1 Eziclean (M1) · R3 CJ, en vérifiant d'abord le stock UE dans le catalogue (gratuit, compte requis : ton action).
+2. I1 Fodsports, I2 Freedconn (M2).
+3. D1 Nokta, D2 Deteknix (M2), seulement si le détecteur reste finaliste.
+
+Critère de réussite : au moins 1 devis par produit qui indique coût livré, délai ≤ 5 jours, politique de retours et documents de conformité.

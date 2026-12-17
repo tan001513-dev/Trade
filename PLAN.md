@@ -55,13 +55,13 @@ Même blocage réseau. Ouvre ces 2 liens et fais une capture d'écran ou un expo
 
 Je lis : la pente sur 5 ans, la saisonnalité (pics Noël/été) et le ratio entre les 3 produits.
 
-### 1.D Contraintes propres à chaque produit ☐ (moi, gratuit)
-- Détecteur de métaux : Code du patrimoine art. L542-1 et L542-2. Toute publicité doit rappeler l'interdiction des fouilles archéologiques sans autorisation et les sanctions. Confiance haute sur l'existence de l'obligation, moyenne sur le libellé exact : à vérifier sur Légifrance.
+### 1.D Contraintes propres à chaque produit ◐ (voir D-10)
+- Détecteur de métaux : Code du patrimoine art. L542-1 et L542-2. L'usage pour la recherche archéologique est soumis à autorisation (L542-1, confirmé par le ministère de la Culture). Une obligation de mention dans la publicité (L542-2) n'a **pas** pu être confirmée par la recherche du 2026-12-17 : confiance abaissée à moyenne, à lire sur Légifrance.
 - Niveau laser : vente au public limitée aux classes ≤ 2 en France (arrêté de 2012, confiance moyenne : à vérifier). Exclure les modèles de classe 3R.
 - Robot lave-vitre : batterie de secours et câble de sécurité ; risque SAV (chutes, aspiration). Taux de retour **inconnu**.
 - Les trois : marquage CE, DEEE, piles/accumulateurs (identifiant unique REP du fournisseur ou à obtenir).
 
-### 1.E Fournisseurs / agents à stock UE ☐ (moi, gratuit : recherche web uniquement)
+### 1.E Fournisseurs / agents à stock UE ◐ pistes et messages prêts dans `fournisseurs.md` (2026-12-17) ; devis = envois à valider
 - 2 à 3 pistes par produit : grossistes UE, marques avec entrepôt UE, agents ayant des entrepôts UE. Je note pour chacun : abonnement payant oui/non, MOQ, délai, retours, eco-participation.
 - Avertissement : beaucoup de catalogues de dropshipping UE sont payants (abonnement). Chacun sera signalé ; aucun ne sera retenu sans ton accord.
 - Option Brandsearch : `get_product_sourcing` donne un coût fournisseur estimé. Coût en crédits à annoncer avant l'appel.
@@ -104,5 +104,6 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 | Publicité Google Ads | le reste, ~400–550 € | |
 
 ## Journal
+- 2026-12-17 : recherche fournisseurs (web). Aucun fournisseur ne publie à la fois stock UE + prix + dropshipping. 9 pistes, 2 messages types (FR/EN). Option hybride « petit stock via Faire » ajoutée. Correction : la confiance sur L542-2 est abaissée.
 - 2026-12-17 : 10 rapports Semrush (6 longues traînes, 4 top 10 organiques), ~3 400 u. Niveau laser et pistolet de massage éliminés provisoirement. Finalistes : robot lave-vitre, intercom moto, détecteur de métaux (+ dashcam haut de gamme en réserve).
 - 2026-12-17 : dépôt initialisé, catalogue et prix Semrush lus (gratuit). Test d'accès à Google Shopping : bloqué (réseau). PLAN.md et DECISIONS.md créés. 0 unité dépensée.

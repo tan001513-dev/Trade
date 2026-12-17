@@ -90,7 +90,7 @@ Limite : les volumes de variantes proches se recoupent en partie. Ce sont des or
 - **Pistolet de massage : éliminé.** CPC le plus élevé (0,65–0,91 $), demande ancrée sur Decathlon, Action et Lidl (bas prix), peu de longue traîne générique (1 350).
 - **Robot lave-vitre :** prix naturellement dans la fourchette 80–300 € (à confirmer par le relevé Shopping). Un tiers du volume total relevé (19 200) porte sur des avis ou tests (UFC, 60 Millions, « meilleur »). L'acheteur compare avant d'acheter, la preuve de qualité est donc décisive. Segment « sans fil » : 5 200/mois.
 - **Intercom moto :** CPC le plus bas (0,13–0,20 $). Segment « duo » de 1 510/mois : un pack de 2 permet de monter le panier dans la fourchette 80–300 €. Le Code de la route interdit les écouteurs en conduite mais tolère les systèmes intégrés au casque (décret 2015-743 ; confiance moyenne, à vérifier sur Légifrance).
-- **Détecteur de métaux :** demande « prix » d'environ 1 220/mois (intention transactionnelle selon Semrush), segment enfant de 590 avec un pic en décembre. Concurrence d'experts. Mention légale obligatoire (L542-2).
+- **Détecteur de métaux :** demande « prix » d'environ 1 220/mois (intention transactionnelle selon Semrush), segment enfant de 590 avec un pic en décembre. Concurrence d'experts. Mention légale dans la publicité : non confirmée (voir D-10).
 - **Dashcam :** plus gros volume générique (30 890 hors tête) et CPC très bas (0,15 $). Mais le prix courant est probablement < 80 € (**inconnu** : à vérifier par le relevé Shopping). Seuls les segments haut de gamme (360°, avant/arrière, moto 1 900/mois) entrent dans le cahier des charges.
 
 ### Classement provisoire (avant relevé Shopping et devis ; confiance **faible à moyenne**)
@@ -101,3 +101,19 @@ Ce qui ferait changer le classement : un prix médian Shopping < 80 € ou une m
 - L'intention calculée par Semrush classe « niveau laser » et « robot lave vitre » en *informationnel*. C'est un classement automatique : à ne pas prendre au pied de la lettre pour des requêtes de produit.
 - Les codes de fonctionnalités SERP renvoyés (3, 5, 7, 9, 13, 20, 21, 34, 36, 52…) n'ont pas été interprétés, faute de légende fiable. La présence d'un bloc Shopping reste à constater dans le relevé manuel.
 - Les mêmes chiffres d'unités figuraient dans les 6 réponses lancées en parallèle (3 000 consommées, 46 000 restantes). C'était donc le total du lot. Total cumulé : 49 000 → 45 600.
+
+---
+
+## D-10 · Approvisionnement et réglementation (recherche web du 2026-12-17)
+Détail et sources dans `fournisseurs.md`.
+- **Aucun fournisseur trouvé ne publie à la fois stock UE, prix de gros et dropshipping** pour les 3 finalistes. Le coût livré reste **inconnu** pour les 3 produits jusqu'aux devis.
+- BigBuy : abonnement non publié ; montants contradictoires selon des sources tierces (69 à 120 €/mois + 89 à 90 € d'entrée). Exclu sauf accord explicite de David.
+- CJdropshipping : entrepôts UE annoncés, mais le stock UE est à vérifier par SKU ; aucun robot lave-vitre en stock UE confirmé.
+- Signal prix : un intercom Freedconn est vendu 40,10 € au détail (OX.ee, Estonie). Un intercom générique seul ne tiendrait pas le plancher de 80 € : il faut un pack duo ou un modèle haut de gamme. **À confirmer par le relevé Shopping.**
+- Option hybride : quelques unités achetées sur Faire (Eziclean y est), paiement possible à 60 jours selon l'éligibilité du compte, expédition par David. Elle respecte « stock UE, ≤ 5 j » et produit des photos maison ; coût en temps d'environ 15 min/commande.
+
+### Réglementation
+- **GPSR (règlement UE 2023/988, applicable depuis le 13/12/2024)** : la fiche en ligne doit identifier le fabricant et, pour un produit hors UE, une personne responsable établie dans l'UE ; elle doit aussi porter les avertissements de sécurité. Confiance haute sur l'obligation. À exiger du fournisseur (question 4 des messages).
+- **Détecteur de métaux** : utiliser un détecteur pour rechercher des objets archéologiques sans autorisation préfectorale est interdit (Code du patrimoine L542-1, source ministère de la Culture). **Correction :** j'avais affirmé une obligation de mention dans la publicité (L542-2) avec une confiance haute. La recherche ne l'a pas confirmée : confiance abaissée à moyenne, à lire sur Légifrance avant toute fiche produit.
+- **Intercom moto** : le décret 2015-743 (art. R412-6-1 du Code de la route) interdit tout dispositif émettant un son porté à l'oreille. Selon des sources secondaires (LegiPermis), les systèmes intégrés au casque restent autorisés. Confiance moyenne, texte consolidé à lire sur Légifrance. La fiche produit devra le dire sans exagérer.
+- Produits radio (intercom) : la conformité relève de la directive RED en plus du marquage CE.
