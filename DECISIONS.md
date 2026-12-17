@@ -199,3 +199,11 @@ Détail et sources dans `fournisseurs.md`.
 - Tapis de marche, chaise gaming, banc de musculation et poulailler sont **NON**, même avec un multiplicateur de coût optimiste. Rameur et table de massage : prix usine inconnu.
 - Loi observée : prix générique FR ≈ 1,5–2,5 × prix usine ; il faudrait ≥ 3 ×. **Toujours 0 GO.** Confiance haute sur le motif, moyenne sur l'exhaustivité (pas d'accès direct à Google Shopping).
 - Prochain filtre proposé : chercher les produits où prix FR ≥ 3 × prix usine (marque agréée, certification, bundle/personnalisation, pièces de niche).
+
+---
+
+## D-17 · Recherche ciblée « prix FR ≥ 3 × usine » (2026-12-17)
+- Semrush : 45 niches pro et passionnés (450 u). **Solde 31 870 u.**
+- Équipement snack pro : VEVOR y vend déjà près du coût. Salamandre : hors fourchette de prix. Handpan : génériques présents.
+- Urne funéraire (5 400/mois, très stable) : seule piste où le ratio est plausible. Seuil : coût livré ≤ 40 € à CR 1 %. Prix usine du métal inconnu → devis nécessaire.
+- Toujours 0 GO confirmé : le verdict « oui » dépend désormais d'un devis fournisseur, pas d'une recherche de plus.

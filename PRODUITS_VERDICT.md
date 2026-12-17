@@ -170,3 +170,16 @@ Ce qui ferait changer cette conclusion :
 **Loi observée sur ~30 produits chiffrés :** le prix des génériques en France ≈ **1,5 à 2,5 × le prix usine**. Un dropshipper a besoin d'un prix ≥ **~3 × le prix usine** pour couvrir le coût livré (×1,6–2,0) et la pub (15–30 €/vente). Le bon filtre de recherche n'est donc pas « forte demande + marge apparente », mais **« prix FR ≥ 3 × usine »**. Cela n'arrive que là où les vendeurs marketplace génériques sont absents : marque agréée, certification ou expertise qui les rebute, produit personnalisé ou assemblé (bundle), pièces et consommables de niche.
 
 Sources des prix : voir la réponse du 17/12 et D-16.
+
+## 8. Recherche « prix FR ≥ 3 × usine » (17/12)
+
+Lot Semrush de 45 niches pro et passionnés (450 u, `data/semrush/phrase_these_lot8_niches_pro.csv`). 8 retenues (demande ≥ 1 000/mois, stabilité ≥ 0,4 ou forte demande) puis vérifiées sur le web :
+
+| Niche | Recherches/mois | Prix FR relevé | Prix usine | Constat |
+|---|---|---|---|---|
+| Équipement snack pro (gaufrier, bain-marie, hot dog) | 1 300–5 400 | VEVOR gaufrier double 132,90 €, bubble 74,90 € ; MPM 51–69 € | $25–50 (ordre de grandeur, non relevé) | VEVOR vend déjà près du coût → même piège que les génériques |
+| Salamandre pro | 4 400 | 374–1 520 € HT (marques pro) | $79–285 | Ratio ≥ 4×, mais hors fourchette 80–300 € et produit 400 V pro (SAV, installation) |
+| Handpan | 18 100 | génériques VEVOR/SucceBuy 162–368 € ; marques 459–1 099 € | inconnu | Génériques déjà présents ; prix usine à obtenir |
+| Urne funéraire | 5 400 (stabilité 0,66) | métal 99–130 € (Kaufland), 129–218 € (eBay) | métal inconnu (résine $2–6, non comparable) | **Seule piste où le ratio ≥ 3× est plausible** ; achat urgent → avantage au stock UE ; à confirmer par devis |
+
+**Toujours 0 GO confirmé.** Pour l'urne funéraire (P ≈ 110 €, CPC 0,32 $), il faut un coût livré ≤ **40 €** à CR 1 % (≤ 56 € à CR 2 %).
