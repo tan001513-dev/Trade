@@ -1,0 +1,21 @@
+produit;volume;P_generique;ancre_prix;cout_livre_est;cmax_cr1;cmax_cr05;verdict_cr1;si_cr2
+Extracteur de jus (vis lente);49500;180;Hurom H310A ≈ 299 €;33-88;95;72;GO;GO
+Détecteur de métaux (débutant);18100;130;Nokta Simplex Lite ≈ 248–253 €;23-48;58;31;GO;GO
+Jumelles 10x42;18100;110;génériques $105–120 au détail;31-44;41;10;CONDITIONNEL;GO
+Intercom moto duo;14800;90;Cardo Spirit Duo 95,65–172 €;35-94;39;19;CONDITIONNEL;CONDITIONNEL
+Sécateur électrique 30 mm (pro);8100;150;"Pellenc M32C 332 € HT ; grand public Bosch 75–80 €";43-113;73;48;CONDITIONNEL;CONDITIONNEL
+Poste à souder MMA 200 A;4400;110;Awelco 200 A ≈ 139 € TTC;42-97;42;12;CONDITIONNEL;CONDITIONNEL
+Dashcam avant + arrière;27100;90;70mai A500s + arrière 109,90 €;42-90;39;19;NON;CONDITIONNEL
+Robot lave-vitre;18100;110;Liectroux 56 €, Hutt 169 €, Winbot Mini 145–249 €;58-99;40;8;NON;NON
+Mini PC N100;18100;200;marché banalisé;124-297;96;61;NON;NON
+"Babyphone vidéo 5""";14800;110;—;80-104;51;30;NON;NON
+"Visiophone 7""";9900;120;—;114-175;54;29;NON;NON
+Polisseuse double action;6600;100;"Carpoint 650 W 139,99 € ; entrée 30–60 €";65-126;37;9;NON;NON
+Longue vue 20-60x80;6600;120;détail ~$122;106-192;50;21;NON;NON
+Bateau amorceur GPS;5400;200;génériques 138–189 €, Flytec 309 €, Boatman 550–1 399 €;130-189;111;91;NON;NON
+Caméra de chasse 4G;4400;110;Nedis 4G 89 €, Spypoint Flex-M 129 €;53-86;45;18;NON;CONDITIONNEL
+Convertisseur pur sinus 2000 W;4400;120;génériques Cdiscount 110–125 €;84-205;56;33;NON;NON
+Panneau solaire pliable 200 W;3600;140;DUOKU 136 €, ECO-WORTHY 140 €;86-216;71;50;NON;NON
+Déshydrateur 10 plateaux inox;3600;180;détail US $130–195;108-234;96;74;NON;NON
+Tondeuse à mouton;1600;90;génériques 30–100 €, Heiniger 264 €;55-69;39;19;NON;NON
+"Écran portable 15,6""";1300;90;Asus MB166C 109,90 €;62-117;39;19;NON;NON

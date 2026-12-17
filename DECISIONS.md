@@ -157,3 +157,12 @@ Détail et sources dans `fournisseurs.md`.
 - **Correction de classement :** l'intercom moto (n°4 du TOP 100) et la dashcam (n°3) sont rétrogradés. Une marque reconnue y est vendue à un prix qui ne laisse pas de marge à un générique (coût livré max à P = 90 € : 39 € à CR 1 %, 19 € à CR 0,5 %, pour un coût estimé de 35–94 €). Les jumelles sont rétrogradées aussi (concurrence forte, marge tendue).
 - Classement après concurrence : 1. détecteur de métaux, 2. extracteur de jus. Confiance moyenne : le relevé Shopping (part d'offres génériques) peut le renverser.
 - Ajouts : 10 % des recherches « détecteur » portent sur la location (à exclure en mots-clés négatifs) ; parts de recherches de marque : détecteur 15 %, intercom 15 %, dashcam 23 %.
+
+---
+
+## D-14 · Recherche « 20 produits GO » (2026-12-17) – détail dans `PRODUITS_VERDICT.md`
+- Semrush : 2 lots de 30 mots-clés de niche + contrôle centrifugeuse (≈ 620 u). Solde : 37 420 u. Recherche web : prix usine et prix FR pour ~25 produits.
+- Règle unique (`scripts/verdict20.py`) : P du générique placé sous la marque d'entrée de gamme relevée ; coût livré = usine × 1,6–2,0 ; GO si le coût livré haut ≤ coût max 15 % net à CR 1 %.
+- **Résultat : 2 GO** (extracteur de jus à vis lente, détecteur de métaux débutant), **4 conditionnels** (jumelles, sécateur électrique pro, poste à souder MMA, intercom duo), 14 NON. Une trentaine de produits éliminés en amont (panier, saisonnalité, encombrement, marque).
+- Je n'ai pas complété artificiellement la liste à 20. Cause de fond : des génériques sont déjà vendus près de leur coût par des vendeurs marketplace ; seuls gagnent les produits avec une marque chère comme ancre et peu de génériques en ligne.
+- Recommandation : un mono-niche de 4–8 références autour d'un GO (détection ou jus), validé par le relevé Shopping et les devis.
