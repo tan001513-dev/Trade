@@ -598,3 +598,11 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 - Ventes sur deux saisons, une seule cible, un seul fournisseur textile possible.
 
 **Calendrier si GO :** devis + échantillons fév.–mars, boutique avril, Shopping mi-mai.
+
+## D-42 — Gamme de mai validée (2026-12-20)
+- **Retenus :** tapis rafraîchissant (S–XXL), gilet rafraîchissant, kit fraîcheur, piscine pliable XL, bandana, gourde, jouet à congeler.
+- **Élargissement aux chats :** oui.
+- **Refusés :** lit surélevé, protège-coussinets, abri d'ombre.
+- **Conséquences :**
+  - nom de boutique « animal » (chien + chat) ;
+  - M8 à recentrer sur l'été (sans manteau) et à étendre à la piscine XL, au bandana, à la gourde, au jouet à congeler.

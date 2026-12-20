@@ -59,3 +59,21 @@ bandana rafraichissant chien, tapis rafraichissant chien grande taille, lit sur�
 - **Compléments :** bandana rafraîchissant, gourde de balade, jouet à congeler, protège-coussinets bitume chaud, abri d'ombre.
 - **Option à mesurer :** chats (« tapis rafraichissant chat »), même produit, public élargi.
 - **Mots-clés à mesurer :** bandana rafraichissant chien, tapis rafraichissant chien grande taille, tapis rafraichissant chat, lit surélevé chien, gourde chien, jouet glacé chien, protège coussinet chien, chien chaleur, coup de chaleur chien, piscine chien grande taille.
+
+## Gamme validée par David (2026-12-20)
+**Phares :**
+- [x] Tapis rafraîchissant (S–XXL)
+- [x] Gilet rafraîchissant
+- [x] Kit fraîcheur (tapis + gilet + bandana)
+- [ ] Lit surélevé respirant (refusé)
+
+**Saisonnier / compléments :**
+- [x] Piscine pliable XL
+- [x] Bandana rafraîchissant
+- [x] Gourde de balade
+- [x] Jouet à congeler
+
+**Options :**
+- [ ] Protège-coussinets (refusé)
+- [ ] Abri d'ombre (refusé)
+- [x] Élargir aux chats → nom de boutique orienté « animal », mesurer « tapis rafraichissant chat »
