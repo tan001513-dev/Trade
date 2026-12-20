@@ -220,3 +220,10 @@ Détail et sources dans `fournisseurs.md`.
   - langue principale de la boutique en anglais (boutons « Add to cart », « Products ») : à passer en français dans l'admin après la sauvegarde ;
   - aucun compte Google Ads ni Merchant Center créé ;
   - rien payé, rien publié.
+
+## D-19 · Détecteur « expert » : pas maintenant (2026-12-20, proposition, en attente de David)
+- Demande (Semrush, fichiers data/semrush) : « détecteur de métaux professionnel » 1 000/mois (CPC 0,45 $), « professionnels » 480, « détecteurs … professionnel » 390, « garrett » 260, « profondeur 10m » 320.
+- Offre : les vrais modèles experts sont des marques (Minelab Vanquish 398–628 €, XP, Garrett ; Semrush `domain_shopping`). Ils sortent de la fourchette 80–300 € et exigent le statut de revendeur. Seul modèle de marque dans la fourchette : Nokta Simplex Lite ≈ 248–253 € (CONCURRENCE.md).
+- Calcul à P = 249 €, CPC 0,41 €, CR 1 % : coût livré max **≈ 123 €** (≈ 49 % du prix public). Remise revendeur : **inconnue**. Il faut demander les conditions revendeur à Nokta / Deteknix (piste D1).
+- Vendre un générique sous le nom « expert » ou « profondeur 10 m » : refusé (allégation trompeuse, règle de David).
+- Règle : on ajoute le modèle seulement si coût livré ≤ 123 €, en dropshipping ou sans minimum de commande qui mangerait le budget.
