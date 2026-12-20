@@ -76,3 +76,11 @@ Confiance : **moyenne**. Trois choses peuvent renverser ce classement :
 | Annonces Shopping de mathon.fr, Dafy, Motoblouz sur nos mots-clés | Semrush `no_data` | Relevé manuel |
 | Pubs Meta/TikTok des concurrents (saturation par les dropshippers) | Brandsearch épuisé | Après le ~26/12 : `discover_meta_ads` sur « détecteur de métaux » et « extracteur de jus » |
 | Avis clients des génériques concurrents | inconnu | Relevé Shopping : colonnes `note_avis` et `nb_avis` |
+
+## Observation de David – Google Shopping mobile, requête « détecteur de métaux » (capture du 2026-12-20)
+- Annonces Shopping visibles :
+  - Nokta Legend Propack 699 € (La Boutique du Fouilleur, livraison gratuite, 162 avis, note boutique 4,7/5) ;
+  - Minelab Equinox 700 + pinpointer 749 € (Detecteurs.fr, livraison gratuite, cadeau offert, 6 avis).
+- Annonce texte : Maison de la Détection, « Haut de gamme : XP, Minelab, Nokta, Garrett, Quest ».
+- Conclusion : en tête des résultats, les spécialistes vendent **des marques en packs à 600–750 €**, pas du générique chinois. Le générique chinois se trouve sur les marketplaces (Cdiscount, Amazon, Shein) à 55–65 € (D-15).
+- Conséquence : le pack à 109 € sera affiché à côté de packs à 700 €, avec beaucoup d'avis. L'écart de prix attire le débutant ; l'absence d'avis le freine.
