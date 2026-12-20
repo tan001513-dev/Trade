@@ -562,3 +562,39 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 2. **Harnais anti-traction** : 22 200 recherches, toute l'année, Harnéo prouve un modèle à 40–54 €. CPC à mesurer.
 
 **À mesurer dans Semrush :** harnais anti traction chien, harnais chien qui tire, harnais chien grande taille, manteau chien grande taille, manteau chien imperméable, manteau chien hiver.
+
+## D-41 — Idée « Home Air Fresh » : fraîcheur d'été, humains + chiens, lancement mai (2026-12-20)
+**Côté humains :**
+- **Climatiseur mobile : NON.** 25–35 kg, gaz réfrigérant (transport, SAV), marques et grandes surfaces, retours coûteux.
+- **« Mini clim » / rafraîchisseur d'air évaporatif : NON.** Les vendre comme « clim » est une allégation trompeuse ; règle de David : pas d'allégations trompeuses.
+- **Ventilateurs : NON probable** (saturé ; non mesuré).
+- **Literie rafraîchissante** (oreiller, drap, surmatelas) : À MESURER.
+
+**Côté chiens (Semrush D-38, CPC) :**
+- tapis rafraichissant 14 800 (0,27) ;
+- piscine pour chien 9 900 (0,11) ;
+- gilet rafraichissant 1 300 (0,22).
+- Vendeurs indépendants peu nombreux (D-40 : 3–4 pour le tapis, Patoulina 39,99–59,99 € avec 213 avis).
+
+**Coût livré max (CR 1 % / 2 %) :**
+
+| Produit | P | CPC | CR 1 % | CR 2 % |
+|---|---|---|---|---|
+| tapis | 39,99 € | 0,27 | −1,0 | 12,5 |
+| tapis | 49 € | 0,27 | 4,9 | 18,4 |
+| gilet | 49 € | 0,22 | 9,9 | 20,9 |
+| kit tapis + gilet | 69 € | 0,25 supposé | 20,1 | 32,6 |
+| kit tapis + gilet | 79 € | 0,25 supposé | 26,7 | 39,2 |
+
+**Risques :**
+- saison courte (mai–août) ;
+- dépendance à la météo (un été frais tue la demande) ;
+- volumes Semrush = moyennes annuelles, pic d'été inconnu (voir la courbe de tendance) ;
+- deux publics (humains, chiens) sous un nom « Home Air » qui évoque plutôt le purificateur ou le désodorisant.
+
+**Contre-proposition :** une boutique « confort du chien selon la météo » :
+- été : tapis, gilet, kit fraîcheur ;
+- hiver : manteaux (D-40).
+- Ventes sur deux saisons, une seule cible, un seul fournisseur textile possible.
+
+**Calendrier si GO :** devis + échantillons fév.–mars, boutique avril, Shopping mi-mai.
