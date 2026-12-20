@@ -522,3 +522,9 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 - **Gilet rafraîchissant : NON probable.** Prix non trouvé ; saison d'été ; même famille que le tapis.
 - **Longe, parc chiot, brosse à dents, lit de camp : NON** (petit panier ou encombrant).
 - **Bilan :** ~90 sous-niches chien mesurées ou relevées sur deux vagues. Aucune ne combine demande ≥ 1 000, absence de générique moins cher et marge D-34. L'urne, seule à passer, est refusée par David (D-37). **Recommandation : sortir de la niche chien.**
+
+## D-39 — Nouveau critère de David : au moins 10 concurrents qui marchent (2026-12-20)
+- **Autocritique :** le filtre « un générique Amazon moins cher existe, donc NON » était trop strict. Il supposait que l'acheteur Google Shopping choisit sur le prix seul. Or des boutiques indépendantes vendent 2–3 × plus cher qu'Amazon et tiennent dans la durée (présentation, confiance, livraison). Je ne l'ai pas mesuré ; c'est une hypothèse à tester, pas un fait.
+- **Nouvelle règle (empirique)** : un produit est validé côté demande et prix si, sur Google Shopping FR, on compte au moins 10 vendeurs hors Amazon / Cdiscount au prix visé P ou plus, avec des signes qu'ils vendent : avis, note, présence durable.
+- **Ensuite seulement :** coût livré ≤ coût max D-34 (CPC Semrush du mot-clé).
+- **Candidats à recompter** (volume Semrush ≥ 2 400) : harnais chien 22 200, panier chien 14 800, tapis rafraîchissant 14 800, piscine chien 9 900, laisse 5 400, manteau chien 4 400 (CPC 0,18, saison en cours), gamelle 4 400, jouet 3 600, collier personnalisé 3 600, collier dressage 2 400, tapis de fouille 2 400, parc chiot 2 400.
