@@ -196,3 +196,20 @@ Les pages Alibaba ne sont pas joignables depuis cet environnement (DNS refusé).
 - tapis gel Alibaba (All for Paws, ≤ 61 × 41 cm) : 3,99 $ (6–101 pcs) → 2,80 $ (≥ 10 002 pcs) ; grands formats : prix inconnu.
 - gilets rafraîchissants, gros pour revendeurs Faire (marques) : ~8–28 $ ; prix usine inconnu.
 - gilets d'hiver non rafraîchissants (catalogue type 1688) : ~3–7,5 $ ; source peu fiable.
+
+**M9 — gamme été validée (remplace M8 pour mai) — NE PAS ENVOYER sans accord de David**
+> Hello, French online shop specialised in summer cooling for dogs and cats, launching mid-May. Products:
+> (A) pet cooling mat, gel or non-gel cooling fabric, sizes S to XXL (up to ~90 x 70 cm), suitable for dogs and cats;
+> (B) dog evaporative cooling vest, sizes XS–XXL;
+> (C) cooling bandana;
+> (D) foldable dog pool, large sizes (120 cm and 160 cm diameter), anti-slip PVC with drain valve;
+> (E) portable dog water bottle for walks;
+> (F) freezable dog chew toy.
+> Please send for each:
+> (1) unit price for 1, 10, 50, 200 pcs per size;
+> (2) safety documents (gel MSDS / non-toxicity, REACH, food-contact compliance for the bottle, toy material);
+> (3) EU warehouse stock and delivery time to France, or DDP France price and lead time;
+> (4) size chart in cm;
+> (5) samples price and delivery;
+> (6) bundle packaging option (mat + vest + bandana) with our logo, and MOQ.
+> Real product photos please.
