@@ -167,3 +167,10 @@ Les pages Alibaba ne sont pas joignables depuis cet environnement (DNS refusé).
 | Sac à trouvailles | aucune annonce Alibaba précise trouvée ; [catégorie Alibaba UK](https://alibaba.co.uk/s-metal-detector-bag.html) | inconnu | à chercher : « metal detector finds pouch » |
 
 **Contrainte de coût du pack (D-17) :** coût livré total ≤ 38 €, pour un détecteur + pinpointer + pelle + sac. Avec un pinpointer à 7–25 $ et une pelle à 3–8 $ en usine, le détecteur doit coûter environ 15–20 € livré. C'est serré : le devis Tianxun tranche.
+
+## Messages préparés le 2026-12-20 (NE PAS ENVOYER sans accord de David)
+**M5 — handpan (Alibaba / Made-in-China, en anglais)**
+> Hello, we are a French online shop. We are looking for a 9-note stainless steel handpan, D Kurd, 440 Hz, 22", with padded bag. Please quote: (1) unit price for 1, 10 and 50 pcs; (2) do you have EU warehouse stock (Germany/Poland/Spain/France) with delivery to France in 5 days; (3) delivered price to France DDP; (4) tuning check / video of the actual unit before shipping; (5) defect/return policy. Thank you.
+
+**M6 — urne laiton (IndiaMART / TradeIndia / CJ, en anglais)**
+> Hello, French online shop here. We need adult cremation urns (brass or aluminium, 3–4 L, engraving optional). Please quote unit price for 12 and 50 pcs, delivered price to France (DDP), lead time, and whether you can ship single units from an EU warehouse within 5 days. Photos of the actual product please.

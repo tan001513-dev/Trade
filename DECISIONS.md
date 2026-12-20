@@ -319,3 +319,20 @@ La seule façon de garder la méthode est un sourcing au prix usine via un agent
   - panier < 80 € probable : cuiseur vapeur, machine sous vide, moulin à café, plaque induction.
 - **Bilan B : 0 GO, 1 CONDITIONNEL** (platine vinyle). Son profil est le même que celui du pack détecteur : génériques Amazon à 60–90 € avec avis, et le bas de la fourchette de coût passe tout juste.
 - **Décision proposée :** rester sur Signal Terre (le site est déjà prêt) en attendant le devis Tianxun ; la platine vinyle sert de réserve.
+
+## D-27 — Niches peu couvertes par les génériques Amazon (2026-12-20)
+- **Méthode :**
+  - candidats tirés de nos lots Semrush déjà payés (lots 5, 6, 7, 8) ;
+  - filtres : demande ≥ 3 000/mois, stabilité ≥ 40 %, panier 80–300 € ;
+  - vérification web : qui vend en ligne (spécialistes ou marketplaces), prix FR, prix usine.
+  - Semrush est sans unités : le nombre de spécialistes dans le top 10 n'a pas été mesuré pour ces mots-clés.
+
+| Niche | Vol. | CPC $ | Stab. | Qui vend (web 20/12) | Prix FR | P | Coût max CR 1 % / 0,5 % | Usine | Statut |
+|---|---|---|---|---|---|---|---|---|---|
+| Handpan | 18 100 | 0,39 | 54 % | spécialistes (Thomann, Bax, Instruments du Monde, Kirstein) ; générique VEVOR 164,90 € (Kaufland) | 165 € puis rien jusqu'à 459–498 € (Startone), 749 € (Sela) | 279 € | 144 / 105 € | inconnu : « entrée de gamme usine $200–500 » (blog vendeur Alibaba), détail eBay $129–199 | À CHIFFRER : passe si l'usine est ≤ ~$100 avec un accordage correct |
+| Urne funéraire | 5 400 | 0,32 | 66 % | marketplaces (Kaufland, eBay), pas d'Amazon visible dans les résultats | mini céramique 35–42 €, métal 99–109 €, bois 149 € | 99 € | 32,8 / 0,8 € | Inde, laiton $12–35 (IndiaMART, TradeIndia MOQ 12) | CONDITIONNEL (129 € → 52,5 / 20,5 €) |
+| Salamandre (pro CHR) | 4 400 | 0,65 | 66 % | non vérifié (probablement Expondo/VEVOR) | — | — | — | — | non traité |
+| Valise diagnostic auto | 5 400 | 0,33 | 67 % | marques Autel/Launch | — | — | — | — | non traité (marques) |
+
+- **Écartés (stabilité < 40 % ou génériques bon marché) :** couteau japonais (30 %), tongue drum, bol tibétain, tour de potier, fumoir, terrarium, machine à glace italienne.
+- **Lecture :** le handpan est la seule niche où l'on voit un vrai trou de prix entre le générique (165 €) et le spécialiste (≥ 459 €). Son risque : la qualité d'accordage, donc les retours, et un gros colis.
