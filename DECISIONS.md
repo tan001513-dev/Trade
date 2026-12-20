@@ -477,3 +477,17 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
   - Positionnement visé : urne métal ou laiton gravée au nom de l'animal, 69–79 €.
   - Risques : délai (fabrication Inde ou Chine, stock UE inconnu), gravure à organiser, ton de la communication (deuil).
   - Confiance : ~50 %.
+
+## D-36 — Angle « repas du chien » (2026-12-20)
+**Prémisse testée :** « ce n'est saturé qu'avec le mauvais angle ».
+- Vrai pour Meta : l'angle crée la demande.
+- Sur Google Shopping, l'angle doit correspondre à un mot-clé cherché, et le prix s'affiche à côté des concurrents. L'angle améliore la conversion de la page, pas la comparaison de prix.
+
+| Sous-angle | Prix relevés | Verdict |
+|---|---|---|
+| Gamelle anti-glouton | Trixie 2,79 €, Zolia inox 6,69 €, grands modèles 16–19,99 € | NON |
+| Gamelle surélevée / porte-gamelles | 15,14–36,90 € | NON |
+| Distributeur automatique de croquettes | génériques Zolia 51,99–52,99 € ; Petlibro 72,99–169,99 € | NON (marque en direct + génériques) |
+| Distributeur ou gamelle à puce (multi-animaux, régime) | SureFeed 80,99 € ; Petlibro One RFID 144,99 € | À MESURER : seul angle « problème » en milieu de gamme ; marques présentes |
+| Tapis de léchage, conteneur croquettes, gamelles race (bouledogue, oreilles longues) | non relevé | Hypothèse : < 30 € |
+| Volume connu | « gamelle chien » 4 400, CPC 0,00 non renseigné ; « fontaine chien » 390 (D-35) | — |
