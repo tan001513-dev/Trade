@@ -1,5 +1,7 @@
 # Gamme « confort du chien selon la météo » (2026-12-20)
 
+> **Décision David (20/12) : la boutique de mai vise UNIQUEMENT le rafraîchissement de l'animal.** Les sections Hiver et Pluie sont mises en réserve ; décision sur la suite en août, selon les résultats de l'été.
+
 **Règle de lecture :**
 - Les volumes et CPC viennent des captures Semrush de David (D-35, D-38) ; « inconnu » = pas encore mesuré.
 - Héros = produit qui attire le trafic Google Shopping.
@@ -50,3 +52,10 @@
 
 ## Mots-clés à mesurer (Semrush, analyse groupée)
 bandana rafraichissant chien, tapis rafraichissant chien grande taille, lit surélevé chien, gourde chien, protège coussinet chien, jouet glacé chien, doudoune chien, manteau chien grande taille, manteau chien imperméable, tapis chauffant chien, tapis auto chauffant chien, bottes chien neige, couverture chien, imperméable chien, ciré chien, peignoir chien, serviette chien microfibre, collier lumineux chien, harnais lumineux chien, kit balade chien
+
+## Périmètre de lancement (mai) : rafraîchissement uniquement
+- **Héros :** tapis rafraîchissant (S–XXL), gilet rafraîchissant, kit fraîcheur (tapis + gilet + bandana, 69–79 €).
+- **Héros 2 :** lit surélevé respirant ; piscine pliable grand format.
+- **Compléments :** bandana rafraîchissant, gourde de balade, jouet à congeler, protège-coussinets bitume chaud, abri d'ombre.
+- **Option à mesurer :** chats (« tapis rafraichissant chat »), même produit, public élargi.
+- **Mots-clés à mesurer :** bandana rafraichissant chien, tapis rafraichissant chien grande taille, tapis rafraichissant chat, lit surélevé chien, gourde chien, jouet glacé chien, protège coussinet chien, chien chaleur, coup de chaleur chien, piscine chien grande taille.
