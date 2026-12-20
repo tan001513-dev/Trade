@@ -84,3 +84,20 @@ Confiance : **moyenne**. Trois choses peuvent renverser ce classement :
 - Annonce texte : Maison de la Détection, « Haut de gamme : XP, Minelab, Nokta, Garrett, Quest ».
 - Conclusion : en tête des résultats, les spécialistes vendent **des marques en packs à 600–750 €**, pas du générique chinois. Le générique chinois se trouve sur les marketplaces (Cdiscount, Amazon, Shein) à 55–65 € (D-15).
 - Conséquence : le pack à 109 € sera affiché à côté de packs à 700 €, avec beaucoup d'avis. L'écart de prix attire le débutant ; l'absence d'avis le freine.
+
+## Relevé Shopping complet (vidéo de David, 2026-12-20, requête « détecteur de métaux », mobile)
+Environ 38 offres sponsorisées lues image par image. Le nom du vendeur est parfois tronqué ; les prix sont lus sur les captures.
+- **Moins de 110 € (3)** : Gatphy 27,99 € (Amazon) · National Geographic 39,99 € (Amazon) · VEVOR 69,26 € (vevor.fr, 413 avis ; visuel avec pelle et casque).
+- **110–200 € (5)** : Minelab X-Terra Voyager 149 € (Maison de la Détection) · Nokta FindX 169 € (Le Fouilleur) · VEVOR 182,31 € (vevor.fr, 302 avis) · Nokta FindX PRO PACK 198 € (Le Fouilleur, 258 avis).
+- **200–450 €** : Vanquish 360 225 € et en pack 264–299 €, Nokta FindX PRO 299 €, Simplex LT + pinpointer 329 €, Simplex Ultra 356 € et 418 €, Nokta Score + pinpointer 418 €, X-Terra Elite 433 €.
+- **450 € et plus** : Legend 599–979 €, Equinox 700 748–749 €, Impact PRO 799 €, Equinox 900 968 €, XP Deus 2 1 295 €, GoldMonster 1 299 €, Manticore 1 679 €, Magnetar 9000 5 200 €.
+- **Vendeurs** : La Boutique du Fouilleur ≈ 2/3 des annonces ; Maison de la Détection, Detecteurs.fr, VEVOR, Amazon.
+
+**Lecture :**
+- À 109 €, le pack Signal Terre se trouve entre les génériques (VEVOR 69 € avec 413 avis) et les premières marques (X-Terra Voyager 149 €, FindX 169 €, FindX PRO PACK 198 € avec 258 avis).
+- La place est étroite :
+  - le générique VEVOR coûte 40 € de moins ;
+  - pour 40 à 90 € de plus, l'acheteur a une marque avec des centaines d'avis.
+- La correction de mon affirmation précédente (« personne n'occupe cette place ») est nécessaire : la place à 150–200 € est occupée par des marques.
+- Différenciation restante : pinpointer inclus, guide, conseil.
+- Option à étudier : Nokta FindX via le programme revendeur (la marque est déjà vendue 169–198 €).
