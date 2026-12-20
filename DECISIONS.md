@@ -395,3 +395,11 @@ Sources : classements Amazon.fr best-sellers (animalerie), comparatif-animal.fr,
   - délai > 5 j ;
   - pas de fiche technique du tissu anti-coupure.
 - **Calendrier :** échantillons en janvier, test 150 € de pub en février, pause de mars à juillet, relance fin août.
+
+## D-32 — Angle « poils » (2026-12-20)
+| Sous-angle | Prix relevés | Verdict |
+|---|---|---|
+| Enlever les poils d'animaux (rouleaux, brosses) | rouleau silicone Clio 7,19–7,50 € (Zoomalia) | NON (petit panier) |
+| Toilettage anti-mue | kit aspirateur Neakasa 89,99 €, Oneisall 69,90 € ; pulseur générique 78,99 € (D-29, D-30) | NON |
+| Purificateur / robot spécial animaux | — | NON (D-26, marques) |
+| Épilation IPL (poils humains) | Ulike Me 219 € (promo Amazon, prix habituel 299,99 €) ; Philips Lumea 8000 269–299,99 € ; Philips et Braun dominent à 400–500 € | NON : marques qui bradent au Black Friday, sujet beauté et santé (allégations encadrées), retours élevés probables, CPC inconnu mais concurrence forte |
