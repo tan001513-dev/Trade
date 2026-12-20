@@ -383,3 +383,15 @@ Sources : classements Amazon.fr best-sellers (animalerie), comparatif-animal.fr,
 - À P 149 € : coût livré max 77,6 € (CR 1 %) / 57,6 € (CR 0,5 %).
 - Condition GO : devis M7 ≤ ~55 € livré FR, délai ≤ 5 j (stock UE), tissu anti-coupure certifié.
 - Confiance : ~65 % que ce soit le meilleur angle chien ; ~0 % de pouvoir le valider sans devis.
+
+## D-31 — Choix monoproduit animaux (2026-12-20)
+- **Urne animal, revue à la baisse.** Génériques déjà présents à 32–50 € : urnes bois gravables 32–41 € (Touslesprix), urne chat bronze avec plaque 49,95 € (Kaufland). Le haut de gamme gravé existe (Art-Dog 132,30 €, Kaufland). Pour vendre ~99 €, il faudrait de la gravure personnalisée et un stock UE, donc un fournisseur complexe. Confiance ramenée à ~30 %. Bon complément plus tard, mauvais monoproduit de départ.
+- **Monoproduit retenu (conditionnel) : gilet de protection anti-sanglier pour chien de chasse**, P 149 €, déclinaisons par taille.
+  - Aucun générique protecteur sur Amazon (8–22 € sans protection). Decathlon à 99,99 €, Canihunt 130–310 €.
+  - Coût livré max : 77,6 € (CR 1 %) / 57,6 € (CR 0,5 %).
+- **Conditions d'arrêt** (une seule suffit) :
+  - outil de mots-clés Google Ads < ~1 000 recherches / mois cumulées, ou CPC > 0,40 € ;
+  - devis livré FR > 65 € ;
+  - délai > 5 j ;
+  - pas de fiche technique du tissu anti-coupure.
+- **Calendrier :** échantillons en janvier, test 150 € de pub en février, pause de mars à juillet, relance fin août.
