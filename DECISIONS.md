@@ -244,3 +244,21 @@ Détail et sources dans `fournisseurs.md`.
   - Recommandation : garder Signal Terre.
   - Vérification à faire dans tous les cas : bases INPI et EUIPO, classes 9 et 35, plus disponibilité du domaine.
 - Semrush : le compte n'a plus d'unités API (réponse `no_api_units` du 2026-12-20). Aucune nouvelle requête possible sans recharge.
+
+## D-22 · Site « Le Kit » construit (2026-12-20)
+- **Choix délégué par David :** nom Signal Terre, direction « Le Kit » avec le guide de la direction « Carnet de terrain ».
+- **Accueil, de haut en bas :**
+  - héros vert forêt mettant en avant le pack ;
+  - « Quatre pièces, un seul colis », avec la comparaison « acheté séparément 146 € / pack 109 € » calculée sur les prix réels, sans prix barré (règles françaises sur le prix de référence) ;
+  - guide en 4 étapes (ancre #guide) ;
+  - FAQ légale citant L542-1 et L531-14 du Code du patrimoine, plus le droit de rétractation de 14 jours (ancre #faq) ;
+  - catalogue.
+- **Fiche produit :**
+  - réassurance sous le bouton : rétractation 14 j, paiement sécurisé, lien vers le guide ;
+  - lien « Où a-t-on le droit de chercher ? ».
+- **Langue :** la langue principale de la boutique est l'anglais et ne peut pas être changée depuis l'API. Les textes du thème ont donc été mis en français dans `en.default.json`. Menus renommés : Accueil, Boutique, Contact, Recherche.
+- **Restent en anglais :** « Privacy policy » (titre de la politique, à rédiger en français dans l'admin) et « Powered by Shopify ».
+- **Volontairement absent :**
+  - délai de livraison (non confirmé par un fournisseur) ;
+  - avis clients (aucune vente) ;
+  - photos (en attente du fournisseur).
