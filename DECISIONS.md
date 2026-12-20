@@ -403,3 +403,13 @@ Sources : classements Amazon.fr best-sellers (animalerie), comparatif-animal.fr,
 | Toilettage anti-mue | kit aspirateur Neakasa 89,99 €, Oneisall 69,90 € ; pulseur générique 78,99 € (D-29, D-30) | NON |
 | Purificateur / robot spécial animaux | — | NON (D-26, marques) |
 | Épilation IPL (poils humains) | Ulike Me 219 € (promo Amazon, prix habituel 299,99 €) ; Philips Lumea 8000 269–299,99 € ; Philips et Braun dominent à 400–500 € | NON : marques qui bradent au Black Friday, sujet beauté et santé (allégations encadrées), retours élevés probables, CPC inconnu mais concurrence forte |
+
+## D-33 — Angle « transport du chien » (2026-12-20)
+| Sous-angle | Prix relevés | Verdict |
+|---|---|---|
+| Harnais voiture crash-testé | CarSafe 35,49–41,49 € (Zoomalia), Kurgo Tru-Fit 35,90–87,87 € (Truffaut), Thule Cappy 89,95 € | NON : génériques ~35 € ; l'allégation « crash-testé » exige une vraie certification (TCS 2018 : la plupart des harnais testés présentaient des points faibles) |
+| Remorque vélo chien | vidaXL 68–115,99 € (Zooplus), Wiltec 115,99 €, Costway 133,99 €, PawHut 153,90 € | NON : génériques et colis encombrant |
+| Caisse voiture crash-testée | Thule Allax M 649,99 €, XXL Compact 839,95 € ; Schmidt CHF 640 ; Decathlon Roony L CHF 160 (TCS 2025 : Cadoca et Roony non convaincants) | NON : lourd, responsabilité, certification impossible à garantir via un fournisseur dropshipping |
+| Housse / hamac de banquette, barrière de coffre | non relevé | Hypothèse : < 50 €, saturé |
+| Sac cabine avion | non relevé | Hypothèse : < 60 € |
+| Sac moto pour chien | aucun résultat | Inconnu : à vérifier sur Google Shopping |
