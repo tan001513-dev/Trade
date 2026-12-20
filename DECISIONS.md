@@ -612,3 +612,19 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 - **Recommandation :** lancement en 2 vagues (mi-mai, puis mi-juin), pour limiter les échantillons et ne pas disperser un budget pub de ~400–550 € sur 22 fiches.
 - **Ventilateur de caisse :** aucune allégation de refroidissement (règle de David).
 - **Guide coup de chaleur :** à rédiger avec des sources vétérinaires et un renvoi au vétérinaire ; aucun conseil médical présenté comme un diagnostic.
+
+## D-44 — Volumes Semrush giga-liste fraîcheur (capture de David, 21:56, 2026-12-20)
+| Mot-clé | Vol. | KD | CPC € | Verdict |
+|---|---|---|---|---|
+| tapis rafraichissant chat | 14 800 | 22 | 0,22 | GARDÉ. Volume identique à « tapis rafraichissant chien » : Semrush regroupe peut-être les variantes, chiffre à prendre avec prudence |
+| fontaine à eau chat | 6 600 | 26 | 0,21 | GARDÉ (concurrence génériques à vérifier) |
+| sac de transport chat | 4 400 | 17 | 0,16 | à discuter : demande toute l'année, hors thème fraîcheur sauf version ventilée |
+| coup de chaleur chien | 1 600 | 24 | 0,02 | GARDÉ comme contenu (guide gratuit, intention informationnelle) |
+| tapis de léchage chien | 1 000 | 12 | 0,15 | GARDÉ |
+| coup de chaleur chat | 590 | 19 | 0,05 | contenu (guide) |
+| harnais rafraichissant chien | 170 | 9 | 0,15 | complément de kit seulement |
+| gamelle voyage chien | 90 | 9 | 0,16 | complément seulement |
+| moule glace chien, ventilateur cage chien | 50 | — | — | RETIRÉS |
+| plaque rafraichissante chat | 30 | — | — | RETIRÉE comme fiche (variante possible de la fiche tapis chat) |
+| lit rafraichissant chien | 20 | — | — | RETIRÉ |
+| tapis rafraichissant voiture chien, gamelle réfrigérante chien | pas de données | — | — | RETIRÉS |
