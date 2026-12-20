@@ -77,3 +77,28 @@ bandana rafraichissant chien, tapis rafraichissant chien grande taille, lit sur�
 - [ ] Protège-coussinets (refusé)
 - [ ] Abri d'ombre (refusé)
 - [x] Élargir aux chats → nom de boutique orienté « animal », mesurer « tapis rafraichissant chat »
+
+## Giga-liste fraîcheur chien + chat : choix de David (2026-12-20)
+**Validés :**
+- Couchage : plaque alu rafraîchissante ; lit en gel rafraîchissant ; tapis frais voiture / caisse ; tapis frais spécial chat.
+- À porter : harnais rafraîchissant.
+- Eau : fontaine à eau ; gamelle réfrigérante ; gamelle de voyage.
+- Jeux : moule friandises glacées ; tapis de léchage congelable.
+- Voyage : sac de transport chat ventilé ; ventilateur de caisse (texte honnête : il brasse l'air, il ne refroidit pas).
+- Contenu : guide gratuit « coup de chaleur » (PDF contre e-mail, consentement RGPD, renvoi vers le vétérinaire).
+- Kits : chat fraîcheur (plaque ou tapis chat + fontaine) ; balade été (gourde + bandana + harnais ou gilet) ; voyage été (tapis voiture + gamelle voyage + gourde) ; jeux d'eau (piscine XL + jouet à congeler + tapis de léchage).
+
+**Refusés :**
+- collier rafraîchissant, casquette, t-shirt anti-UV ;
+- tapis à jets d'eau, arroseur, jouet flottant ;
+- tout le lot plage (gilet de sauvetage, serviette, lunettes, tapis anti-sable) ;
+- housse de siège, alarme chaleur voiture ;
+- moustiquaire, hamac de fenêtre, filet de balcon.
+
+**Catalogue total validé :** 17 produits + 5 kits (avec D-42 : tapis S–XXL, gilet, kit fraîcheur, piscine XL, bandana, gourde, jouet à congeler).
+
+**Lancement proposé en 2 vagues :**
+- **Vague 1 (mi-mai) :** tapis S–XXL + tapis chat, plaque alu, gilet, harnais, bandana, gourde, fontaine, jouet à congeler, tapis de léchage. Kits fraîcheur, chat fraîcheur, balade été. Guide gratuit.
+- **Vague 2 (mi-juin, si la vague 1 vend) :** lit en gel, tapis voiture / caisse, gamelle réfrigérante, gamelle de voyage, moule à glaces, sac chat ventilé, ventilateur de caisse, piscine XL. Kits voyage été et jeux d'eau.
+
+**Mots-clés à mesurer :** plaque rafraichissante chat, lit rafraichissant chien, tapis rafraichissant voiture chien, tapis rafraichissant chat, harnais rafraichissant chien, fontaine à eau chat, gamelle réfrigérante chien, gamelle voyage chien, moule glace chien, tapis de léchage chien, sac de transport chat, ventilateur cage chien, coup de chaleur chien, coup de chaleur chat

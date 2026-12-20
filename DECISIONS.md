@@ -606,3 +606,9 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 - **Conséquences :**
   - nom de boutique « animal » (chien + chat) ;
   - M8 à recentrer sur l'été (sans manteau) et à étendre à la piscine XL, au bandana, à la gourde, au jouet à congeler.
+
+## D-43 — Giga-liste validée (2026-12-20)
+- 17 produits + 5 kits validés par David (détail dans GAMME-CHIEN-METEO.md).
+- **Recommandation :** lancement en 2 vagues (mi-mai, puis mi-juin), pour limiter les échantillons et ne pas disperser un budget pub de ~400–550 € sur 22 fiches.
+- **Ventilateur de caisse :** aucune allégation de refroidissement (règle de David).
+- **Guide coup de chaleur :** à rédiger avec des sources vétérinaires et un renvoi au vétérinaire ; aucun conseil médical présenté comme un diagnostic.
