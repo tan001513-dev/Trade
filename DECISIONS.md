@@ -491,3 +491,12 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 | Distributeur ou gamelle à puce (multi-animaux, régime) | SureFeed 80,99 € ; Petlibro One RFID 144,99 € | À MESURER : seul angle « problème » en milieu de gamme ; marques présentes |
 | Tapis de léchage, conteneur croquettes, gamelles race (bouledogue, oreilles longues) | non relevé | Hypothèse : < 30 € |
 | Volume connu | « gamelle chien » 4 400, CPC 0,00 non renseigné ; « fontaine chien » 390 (D-35) | — |
+
+## D-37 — Urne refusée par David (2026-12-20)
+- L'urne est écartée par choix de David.
+- Niche chien : aucun candidat restant ne combine demande ≥ 1 000 / mois et absence de générique moins cher. Seul « distributeur à puce » reste à mesurer (D-36).
+- Candidats hors chien encore ouverts :
+  - Signal Terre / pack détecteur : boutique déjà construite, bloqué sur devis ≤ 38 € livré ;
+  - handpan : ≤ 144 €, D-27 ;
+  - loupe électronique : D-28 ;
+  - platine vinyle : D-26, CONDITIONNEL.
