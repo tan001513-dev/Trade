@@ -227,3 +227,11 @@ Détail et sources dans `fournisseurs.md`.
 - Calcul à P = 249 €, CPC 0,41 €, CR 1 % : coût livré max **≈ 123 €** (≈ 49 % du prix public). Remise revendeur : **inconnue**. Il faut demander les conditions revendeur à Nokta / Deteknix (piste D1).
 - Vendre un générique sous le nom « expert » ou « profondeur 10 m » : refusé (allégation trompeuse, règle de David).
 - Règle : on ajoute le modèle seulement si coût livré ≤ 123 €, en dropshipping ou sans minimum de commande qui mangerait le budget.
+
+## D-20 · Gamme réduite + fournisseurs (2026-12-20)
+- **Décision David :** retirer le détecteur étanche intermédiaire. Produit archivé dans Shopify (réversible). La gamme compte désormais 5 produits.
+- **Fournisseurs** (détail dans `fournisseurs.md`, section 2026-12-20) :
+  - contact 1 : Tianxun (fabricant, Alibaba, message M4) ;
+  - contact 2 : Nokta (programme revendeur) ;
+  - écartés : vidaXL, VEVOR, BigBuy (abonnement ou marge impossible).
+- Aucun fournisseur trouvé ne publie à la fois un stock UE, un prix et du dropshipping pour un détecteur de sol. Option réaliste : petit stock en France, ce qui coûte du budget avant la pub.

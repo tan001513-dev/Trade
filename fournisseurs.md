@@ -124,3 +124,30 @@ Rappels :
 > 4. Warranty on the motor, and are spare parts (screw, filter, seals) available?
 > 5. Manual in French? GTIN/EAN barcode?
 > Thank you.
+
+---
+
+## Mise à jour 2026-12-20 : fournisseurs pour la gamme Signal Terre (détecteur débutant, pinpointer, pelle, sac)
+
+Recherche web uniquement. **Aucun message envoyé, aucun compte créé.** Le détecteur étanche intermédiaire est retiré de la boutique (archivé, réversible), à la demande de David.
+
+| # | Piste | Modèle | Vérifié (source) | Inconnu | Verdict |
+|---|---|---|---|---|---|
+| D4 | **Shanghai Tianxun Electronic Equipment** (fabricant, Alibaba) | B + stock hybride | Se présente comme fabricant de détecteurs depuis 16 ans, ISO 9001 ; modèles MD-4030, TX-850, T11 ([profil](https://cnmetaldetector.en.alibaba.com/en_US/company_profile.html), [MD-4030](https://cnmetaldetector.en.alibaba.com/product/60683708717-800466455/MD_4030_Coin_Metal_Detector_Underground_Gold_Metal_Detector_Made_in_China.html)). Des revendeurs du même modèle l'expédient depuis la Chine ([OnBuy](https://www.onbuy.com/ie/p/professional-metal-detector-md-4030~p145589234/)). | prix, pinpointer et accessoires, stock UE, documents CE/GPSR | 🟡 **contact n° 1** pour le coût usine. Expédition depuis la Chine : la règle des 5 jours impose un petit stock en France. Ne pas reprendre ses promesses de profondeur (« 5 m ») : allégation trompeuse. |
+| D1 | **Nokta (Nokta Makro)**, programme revendeur | C | Lien « Become a dealer » et listes de revendeurs Europe de l'Ouest et de l'Est sur le site ([Nokta](https://noktadetectors.com/events-tag/exhibition)) | remise, minimum, expédition directe | 🟡 contact n° 2 : ligne de marque (Simplex Lite, pinpointer AccuPoint). Seuil D-19 : coût livré ≤ 123 € à 249 €. |
+| D5 | Distributeurs français multi-marques (La Boutique du Fouilleur, distributeur de Nyons sur Europages) | C | Le Fouilleur se dit distributeur officiel Minelab, Garrett, Nokta-Makro, Teknetics, Fisher ([lefouilleur.fr](https://www.lefouilleur.fr/fr/)) ; Europages liste 26 fournisseurs FR ([Europages](https://www.europages.fr/entreprises/france/grossiste/detecteurs-de-metaux.html)) | acceptent-ils un revendeur en ligne concurrent ? | 🟡 faible probabilité : ce sont nos concurrents directs sur Google. |
+| D3 | CJdropshipping | B | rien trouvé sur un détecteur en stock dans l'UE | tout | 🟡 vérifier le catalogue (compte gratuit : ton action). |
+| D6 | vidaXL (dropshippingXL) | A | Détecteurs et pinpointer sous la marque vidaXL, vendus chez Auchan, ManoMano, Galaxus ([Auchan](https://www.auchan.fr/vidaxl-detecteur-de-metaux-avec-pelle-160-cm/pr-78a3239b-23ab-4a37-9d56-7c45dd125edf), [vidaXL UK pinpointer](https://www.vidaxl.co.uk/e/vidaxl-pinpointer-metal-detector-orange/8721012425019.html)). Abonnement ≈ 30 €/mois + appli 29–39 $/mois ([ecommerce-platforms](https://ecommerce-platforms.com/fr/articles/dropshippingxl-by-vidaxl-review), [Woosa](https://apps.shopify.com/vidaxl-dropshipping)) | prix de gros | 🔴 abonnement payant ; le même produit est vendu moins cher chez de grandes enseignes, sous le même nom. |
+| D7 | VEVOR (Volume Purchase Program, option dropshipping) | A | Boutique « VEVOR-Official-Store-EU » sur Kaufland ; pinpointer VEVOR ≈ 15–18 € sur eBay.fr ; remise Pro 2–15 % selon un guide ([Kaufland](https://www.kaufland.fr/product/553265643/), [eBay.fr](https://www.ebay.fr/shop/pinpointer), [VEVOR](https://www.vevor.com/sv/diy-ideas/vevor-dropshipping/)) | entrepôt UE pour le dropshipping | 🔴 remise trop faible sur un prix public déjà bas. |
+| D8 | BigBuy | A | Seulement des détecteurs muraux (Stanley, MacLean MCE965, Bosch D-tect) ([BigBuy](https://bigbuy.eu/en/metal-detector-maclean-mce965_824073.html)) | — | 🔴 pas de détecteur de sol ; abonnement. |
+
+**Prix constaté à retenir :** des pinpointers génériques sont vendus 14 à 28 € sur eBay.de et 15 à 18 € sur eBay.fr (listes ci-dessus). Un pinpointer vendu seul à 34 € est au-dessus du marché, donc il se vend surtout dans le pack.
+
+### Message M4 – Alibaba « Discuter ici » à Tianxun (David l'envoie lui-même)
+> Hello, I run a French online store for beginner metal detecting kits.
+> 1. Price for 1 sample and 10 pcs of an entry-level ground detector (e.g. MD-4030 or similar, with discrimination and pinpoint mode), a waterproof pinpointer, a digging trowel and a finds pouch, **DDP France** (shipping, duties, VAT included).
+> 2. Can you pack them together as one kit? Neutral box or my logo, and at what quantity?
+> 3. Lead time and shipping time to France. Do you have stock in an EU warehouse?
+> 4. Please send the full EU Declaration of Conformity (EMC 2014/30/EU, RoHS), battery information, and the name and address of your EU responsible person (GPSR). French manual available?
+> 5. GTIN/EAN barcodes? Warranty and spare coils?
+> Thank you.
