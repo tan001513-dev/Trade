@@ -664,3 +664,40 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 - seule à 39,99 € : 5,0 € (CR 1 %) / 15,5 € (CR 2 %) ;
 - pack fontaine + 3 filtres à 49 € : 10,9 € / 21,4 €.
 - Le rachat de filtres par e-mail se fait sans coût de pub.
+
+## D-46 — Volumes lots C à G (5 captures de David, 21:59–22:00, 2026-12-20)
+Source : Semrush, analyse groupée, base France. Règle de tri : ≥ 1 000 = fiche ; 300–1 000 = complément / variante ; < 300 = retiré.
+
+**Lot C (hydratation) :**
+- fontaine chat 3 600 (KD 27, CPC 0,24) ; fontaine à eau chien 590 (0,12) ; gamelle eau chat 390 (0,19) ; gamelle pliable chien 390 (0,15) ; fontaine chat céramique 210 (0,37) ; fontaine eau animaux 110 (0,13).
+- < 100 : gamelle anti renversement chien 70, abreuvoir chien extérieur 40, distributeur eau chien automatique 30, abreuvoir automatique chat 20, gourde chien randonnée 20, meilleure fontaine chat 20, filtre fontaine chien 0, fontaine chat capteur 0.
+- pas de données : fontaine chien grand chien, fontaine chat filtre charbon, bol eau voiture chien. 18e ligne hors capture (inconnue).
+
+**Lot D (chat en été) :**
+- harnais chat 9 900 (CPC 0,00) ; enclos chat extérieur 1 900 (0,16) ; poussette chat 1 300 (0,08) ; panier chat osier 1 000 (0,18) ; filet protection chat balcon 590 (0,20) ; tente chat 590 (0,14) ; hamac chat fenêtre 390 (0,12).
+- < 300 : chat qui a chaud 140, grille fenêtre chat 140, panier chat rotin 90, tapis frais chat 90, moustiquaire chat fenêtre 70, sac à dos chat hublot 20 ; lit frais chat et lit chat surélevé : pas de données.
+
+**Lot E (autres animaux) :**
+- abreuvoir poule 6 600 (0,24, intention transactionnelle) ; bain oiseau 1 300 (0,16) ; refroidisseur aquarium 320 ; tapis rafraichissant lapin 320 (0,11) ; lapin chaleur 260 ; ventilateur aquarium 260 ; plaque rafraichissante lapin 110 ; poule chaleur 90 ; rafraichir lapin 50 ; hamster chaleur 20 ; cobaye chaleur, plaque céramique hamster, rongeur chaleur : pas de données.
+
+**Lot F (requêtes problème) :**
+- température chien 2 900 (0,21) ; chien boit beaucoup 1 000 (0,02) ; chat déshydraté 390 (0,49) ; chien déshydraté 170 ; chien qui a chaud 170 ; chien halète 140 ; coup de soleil chien 110 ; chien voiture chaleur 40 ; chien bitume chaud 10 ; chien a chaud la nuit et chien tondu été : pas de données.
+
+**Lot G (synonymes) :**
+- tapis fraicheur chien 720 (0,14) ; tapis fraicheur chat 590 (0,10) ; glaçon chien 70 ; tapis eau chien 70 ; gilet froid chien 20 ; cooling mat chien 10 ; tapis gel froid 10 ; tapis glace chien 10 ; ice pad chien, coussin eau chien, tapis aluminium chat, plaque froide chat : pas de données.
+
+**Verdicts :**
+- Tapis : + 1 310 via « tapis fraîcheur ». Titres et annonces : « tapis rafraîchissant » + « tapis fraîcheur ». Les termes anglais (cooling mat, ice pad) sont à zéro : aucun mot anglais dans les titres.
+- **Hydratation : ~15 100 / mois** en somme de mots-clés (D-45 + fontaine chat 3 600 + fontaine à eau chien 590 + gamelle eau chat 390 + céramique 210 + eau animaux 110). Somme de requêtes, pas de personnes uniques. Elle dépasse désormais le cluster tapis hors doublon.
+- Fontaine céramique (210, CPC 0,37) : variante haut de gamme de la fiche fontaine, pas de fiche dédiée.
+- « filtre fontaine chien » = 0 : les filtres se vendent côté chat (880).
+- Gamelle pliable chien (390) : complément du kit balade été (avec la gourde).
+- Lapin (tapis 320 + plaque 110 + lapin chaleur 260 + rafraichir 50 = 740) : mêmes tapis en petite taille → collection « lapins et rongeurs » + un article, sans nouveau produit.
+- Retirés (hors cible chiens / chats ou trop technique) : abreuvoir poule (6 600, public basse-cour, produit encombrant et bon marché), bain oiseau, aquarium (refroidisseur, ventilateur).
+- Lot F : chat déshydraté (390, CPC 0,49) et chien déshydraté → article relié à la fontaine. Température chien (2 900) et chien boit beaucoup (1 000) ont une intention médicale (fièvre, symptôme de maladie) : pas de ciblage pub ; article seulement avec renvoi au vétérinaire, sans diagnostic.
+- Lot D hors thème : harnais chat 9 900, enclos extérieur 1 900, poussette 1 300, panier osier 1 000, filet balcon 590, tente 590. Pas dans la boutique fraîcheur (mono-niche). Ce bloc « chat dehors / balcon sécurisé » (~15 000 en somme) est noté comme piste d'une autre boutique, non vérifiée (concurrents et prix inconnus ; CPC 0,00 sur harnais chat = peu d'annonceurs ou donnée absente).
+- Hamac chat fenêtre 390 : s'ajoute à la décision hamac chat (3 600) toujours en attente.
+
+**Conformité à vérifier avant la fontaine (confiance ~80 %) :** une fontaine à pompe est un équipement électrique. Vendue à des particuliers en France, elle relève de la filière REP DEEE (adhésion à un éco-organisme, identifiant unique ADEME) et doit avoir la documentation CE (basse tension / CEM, RoHS). Une version « sans fil » ajoute la filière piles et batteries. Vérification : demander les certificats au fournisseur (M9) et consulter les obligations REP sur le site de l'ADEME (SYDEREP) avant de vendre.
+
+**Non fait :** le comptage D-39 (≥ 10 vendeurs indépendants) pour la fontaine. À faire avant le GO fontaine.

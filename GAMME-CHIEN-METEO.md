@@ -110,3 +110,14 @@ bandana rafraichissant chien, tapis rafraichissant chien grande taille, lit sur�
 - **Contenu gratuit :** guide coup de chaleur + articles « chien / chat canicule », « comment rafraîchir son chat / chien ».
 - **Retirés :** plaque alu, lit en gel, tapis voiture, gamelle réfrigérante, gamelle de voyage, moule, ventilateur de caisse, harnais (fiche), sac chat ventilé (pas de données).
 - **En attente d'une décision de David :** transport (sac et cage chat / chien) et hamac chat.
+
+## Gamme après lots C à G (D-46)
+- **Fiches principales :** tapis rafraîchissant / tapis fraîcheur chien et chat (S–XXL) ; fontaine à eau chat / chien (variante céramique) ; piscine pour chien ; gourde chien ; gilet rafraîchissant ; tapis de léchage chien / chat.
+- **Récurrent :** filtres de fontaine (côté chat).
+- **Kits :** fraîcheur ; chat fraîcheur ; balade été (gourde + gamelle pliable + bandana).
+- **Collection sans nouveau produit :** « lapins et rongeurs » (petits tapis).
+- **Contenu :** guide coup de chaleur ; articles canicule, « comment rafraîchir son chat / chien », « chat / chien déshydraté » (relié à la fontaine), « lapin chaleur ». Température et « chien boit beaucoup » : renvoi vétérinaire, pas de pub.
+- **Retirés :** abreuvoir poule, bain oiseau, aquarium, gamelle anti-renversement, abreuvoirs automatiques en tant que fiches, termes anglais.
+- **Hors boutique (autre piste) :** chat dehors / balcon sécurisé (harnais chat, enclos, poussette, filet balcon, tente).
+- **En attente de David :** transport ; hamac chat (+ hamac fenêtre 390).
+- **Avant GO fontaine :** comptage ≥ 10 vendeurs indépendants ; certificats CE / RoHS ; REP DEEE.
