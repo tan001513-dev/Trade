@@ -363,3 +363,23 @@ Recherche web du 20/12. Volumes Semrush seulement quand ils sont déjà en base 
 | Éleveurs (mise bas, couveuse chiot) | non relevé | spécialistes | non vérifié ; petit marché pro |
 | Canicross / cani-VTT (barre vélo) | non relevé | spécialistes | non vérifié ; panier souvent < 80 € |
 | Caisse transport alu voiture | — | — | NON (lourd, encombrant) |
+
+## D-30 — « Ce qui marche le mieux chez les chiens » : ventes réelles vs exploitable (2026-12-20)
+Sources : classements Amazon.fr best-sellers (animalerie), comparatif-animal.fr, Zooplus, Zoomalia, Pearl, Touslesprix, Dealabs (recherche web du 20/12). Volumes Semrush : inconnus (compte sans unités).
+
+**1. Les meilleures ventes en volume (Amazon.fr)** : collier de dressage à télécommande (n° 1, dès 29,99 €), harnais (Rabbitgoo, 195 800+ avis), gamelle double (Pecute, 17 000+ avis), sacs à crottes et alèses (Amazon Basics), balle interactive USB, gants de toilettage, clickers.
+→ Panier < 40 €, vendus par Amazon ou des marques chinoises déjà au prix usine. Hors contrainte 80–300 €. **NON.**
+
+**2. Ce qui se vend en milieu de gamme (80–300 €)** :
+
+| Produit | Prix FR relevés | Qui vend | Coût max à P (CR 1 % / 0,5 %, CPC ≤ 0,20 supposé) | Verdict |
+|---|---|---|---|---|
+| Kit toilettage aspirateur | Neakasa P0 Pro 89,99 € (Amazon), Oneisall LM2 69,90 € (deal juin 2026), Oneisall S1 99,99 €, Trixie 99,99 € | marques chinoises en direct | P 129 € → 64,5 / 44,5 € | NON : la marque d'origine vend déjà à 70–100 € |
+| Caméra distributeur de friandises | Closer Pets 93 €, Petcube Bites 2 Lite 129 €, Furbo ≥ 150 € (2021) | marques + application | — | NON : dépend d'une appli et d'un cloud, SAV lourd |
+| Lit orthopédique grand chien | Best For Pets 49–105 €, Ferplast Memor-One 195,99 € | animaleries | — | NON : génériques dès 49 €, colis volumineux |
+| Collier GPS | CPC 1,77 $ (Semrush, D-29) | Tractive, Garmin | — | NON (déjà D-29) |
+
+**3. Constat** : ce qui se vend le plus chez les chiens est exactement ce qu'Amazon vend déjà moins cher. Volume et exploitabilité vont en sens inverse. Le seul angle chien où un trou de prix est observé reste le **gilet anti-sanglier** (D-29) : Amazon 8–22 € sans protection, Decathlon 99,99 €, Canihunt 130–310 €.
+- À P 149 € : coût livré max 77,6 € (CR 1 %) / 57,6 € (CR 0,5 %).
+- Condition GO : devis M7 ≤ ~55 € livré FR, délai ≤ 5 j (stock UE), tissu anti-coupure certifié.
+- Confiance : ~65 % que ce soit le meilleur angle chien ; ~0 % de pouvoir le valider sans devis.
