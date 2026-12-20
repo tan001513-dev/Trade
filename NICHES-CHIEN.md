@@ -101,3 +101,29 @@
 | 8 | Tondeuse | « tondeuse chien professionnelle » |
 
 **Règle de décision :** volume cumulé ≥ ~1 000 / mois, CPC ≤ 0,40 €, et générique Amazon absent ou ≥ prix visé. Ensuite seulement : devis fournisseur.
+
+## Vague 2 — nouvelles sous-niches (2026-12-20)
+**Prix relevés :**
+- Casque anti-bruit chien : 8,99–16,99 € (Touslesprix) → NON.
+- Rampes : 39,99–59,99 € génériques, PetSafe 202,99 € → NON.
+- Rampe d'agility Trixie : 256,99 €.
+- Halo chien aveugle, rampe piscine (PawHut, prix non affiché), toilettes balcon, trottinette chien : prix non trouvés → à mesurer.
+
+| Famille | Sous-niche (mot-clé Semrush) |
+|---|---|
+| Handicap / santé | halo chien aveugle, couche chien incontinent, tapis de course chien, plateau proprioception chien, chaussures chien |
+| Anxiété | casque anti bruit chien, chien peur orage |
+| Appartement | toilette chien balcon, pelouse chien balcon, barrière escalier chien, porte pour chien, escalier chien lit |
+| Eau / chaleur | rampe piscine chien, piscine pour chien, tapis rafraichissant chien, gilet rafraichissant chien, douche portable chien, baignoire chien |
+| Sport / plein air | trottinette chien, canitrottinette, barre cani vtt, attache vélo chien, panier vélo chien, sac à dos chien randonnée, tente chien, lit de camp chien |
+| Éducation | dummy chien, sifflet chien, longe chien, parc chiot |
+| Chasse | beeper chien chasse, collier repérage chien chasse, collier gps chasse |
+| Hygiène | brosse a dent chien, nettoyeur pattes chien, souffleur chien |
+| Multi-animaux | distributeur croquettes puce, gamelle puce électronique |
+| Personnalisation | médaille chien gravée, collier chien personnalisé, portrait chien personnalisé, coussin chien personnalisé |
+| Fêtes | anniversaire chien, déguisement chien, pull de noel chien |
+
+**Filtre :**
+1. Volume ≥ 1 000 / mois (ou cumul de la famille ≥ 1 000).
+2. Capture Google Shopping : pas de générique < 50 % du prix visé.
+3. Coût max D-34 ≥ coût livré × 1,2.
