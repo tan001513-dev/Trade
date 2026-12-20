@@ -143,3 +143,13 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] Vérifier REP DEEE / CE pour la fontaine
 - [ ] David : se connecter à CJ (captcha bloque Claude) et relever prix + entrepôt UE : fontaine 2,5 L, tapis M, sac chat filet, gilet, piscine 160 cm
 - [ ] Devis piscine 160 cm (poids + livraison) : GO si coût livré ≤ 23 €
+
+### Boutique Clapotis (D-49, 2026-12-20)
+- [x] Thème épuré (couleurs, polices, accueil 6 blocs, barre d'annonce, textes FR), menus, collections
+- [x] 13 fiches produits (descriptions + SEO)
+- [ ] Pages légales + blog « Conseils » (agent en cours)
+- [ ] Photos d'ambiance libres de droits (agent en cours), puis photos produits fournisseur
+- [ ] David : choisir le nom (Clapotis / Sous le Saule / autre), vérifier sur data.inpi.fr
+- [ ] David : sauvegarder la boutique dans un compte Shopify (sinon elle peut expirer), puis format de prix « 49,00 € » et langue FR dans l'admin
+- [ ] David : remplir les [CROCHETS] des pages légales (identité, SIRET, médiateur, IDU DEEE…)
+- [ ] Ouvrir chaque source citée dans le blog avant ouverture publique
