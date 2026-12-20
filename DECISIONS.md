@@ -528,3 +528,37 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 - **Nouvelle règle (empirique)** : un produit est validé côté demande et prix si, sur Google Shopping FR, on compte au moins 10 vendeurs hors Amazon / Cdiscount au prix visé P ou plus, avec des signes qu'ils vendent : avis, note, présence durable.
 - **Ensuite seulement :** coût livré ≤ coût max D-34 (CPC Semrush du mot-clé).
 - **Candidats à recompter** (volume Semrush ≥ 2 400) : harnais chien 22 200, panier chien 14 800, tapis rafraîchissant 14 800, piscine chien 9 900, laisse 5 400, manteau chien 4 400 (CPC 0,18, saison en cours), gamelle 4 400, jouet 3 600, collier personnalisé 3 600, collier dressage 2 400, tapis de fouille 2 400, parc chiot 2 400.
+
+## D-40 — Comptage des concurrents indépendants (critère D-39, 2026-12-20)
+**Méthode :**
+- Google Shopping inaccessible : captcha « trafic exceptionnel » sur l'IP du serveur, malgré l'ajout de www.google.fr, consent.google.fr et www.google.com. Pas de contournement.
+- À la place : une recherche web par mot-clé, en excluant Amazon, Cdiscount, Kaufland, ManoMano, Etsy, eBay, AliExpress, Temu, Auchan, Carrefour, Action.
+- Limite : environ 10 résultats par requête, donc « ≥ 10 » n'est pas pleinement vérifiable. Les avis affichés sur les sites marchands ne sont pas tous fiables : mêmes noms d'avis sur Bon Chiot et Bonheur de chien.
+
+| Mot-clé (vol.) | Vendeurs indépendants vus | Avec signe « qui marche » | Prix observés |
+|---|---|---|---|
+| manteau chien (4 400) | 10 | ≥ 4 (Zooplus 813 avis, La Ferme, Gueule d'Amour, Dandy's Dog) | 16–27 € (Pepere), 27,99–74,99 € (Animalis), 78–123 € (Dandy's Dog) |
+| harnais chien (22 200) | 9 | 5 (Harnéo 112 avis, Catedogshop 109, Polytrans, Maxizoo, Place du Petit Chien) | 24,90–35,90 € (Catedogshop), 39,99–53,99 € (Harnéo) |
+| panier chien (14 800) | 8 | 5 (Dandy's 4,8, Boutique du Chien 113 avis, Mon Coussin 26 avis, Zooplus, Animimi) | 42,95–52,95 €, 115,99 €, 136 € |
+| collier chien personnalisé (3 600) | 8 | 6 | 14,95–69,90 € (Bande de Canailles 21 €, Royalesse 39,90 €, Doggy'z 69,90 €) |
+| laisse chien (5 400) | 8 | 6 (Lovely Truffe 674 avis, Wanimalz 750+, Morin 37…) | 15,90–39 € |
+| tapis de fouille chien (2 400) | 8 | 6 | 14,99–29,99 € (XXL 85 €) |
+| gamelle chien (4 400) | 8 | faible (avis suspects) | 24,99–149 € |
+| collier dressage chien (2 400) | 7 | 2 (Decathlon 29 avis, ShopValley 13) | 49,99–489 € |
+| jouet chien (3 600) | 6 | 4 | 5–45 € |
+| parc chiot (2 400) | 4 | 3 | 56–324 € |
+| tapis rafraîchissant chien (14 800) | 3–4 | 1 (Patoulina 213 avis, 39,99–59,99 €) | 14–60 € |
+| piscine pour chien (9 900) | 2 | 2 | 27,99 € ; Canidefit 420 € |
+
+**Constat :** des boutiques françaises indépendantes vendent 2 à 3 × le prix Amazon et ont des avis (Harnéo, Lovely Truffe, Dandy's Dog). Le critère de David est en partie confirmé.
+
+**Marge (D-34, coût livré max, CR 1 % / 2 %) :**
+- Manteau (CPC 0,18 €) : P 49 → 13,9 / 22,9 € ; P 59 → 20,5 / 29,5 € ; P 69 → 27,1 / 36,1 €.
+- Harnais (CPC Semrush non renseigné, 0,25 € supposé) : P 49 → 6,9 / 19,4 € ; P 54 → 10,2 / 22,7 €.
+- Panier (CPC 0,32 €) : P 59 → 6,5 / 22,5 €, encombrant.
+
+**Classement :**
+1. **Manteau chien** : 10 vendeurs vus, prix 30–120 €, CPC bas. Saison oct.–fév. ; risque de retours pour taille.
+2. **Harnais anti-traction** : 22 200 recherches, toute l'année, Harnéo prouve un modèle à 40–54 €. CPC à mesurer.
+
+**À mesurer dans Semrush :** harnais anti traction chien, harnais chien qui tire, harnais chien grande taille, manteau chien grande taille, manteau chien imperméable, manteau chien hiver.
