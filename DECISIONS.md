@@ -500,3 +500,25 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
   - handpan : ≤ 144 €, D-27 ;
   - loupe électronique : D-28 ;
   - platine vinyle : D-26, CONDITIONNEL.
+
+## D-38 — Vague 2 chien : volumes Semrush (capture de David, 2026-12-20)
+**Source :** analyse groupée de 45 mots-clés, base FR. Volumes ≥ 1 000 :
+- tapis rafraichissant chien : 14 800 (CPC 0,27) ;
+- piscine pour chien : 9 900 (0,11) ;
+- longe chien : 4 400 (0,13) ;
+- collier chien personnalisé : 3 600 (0,41) ;
+- parc chiot : 2 400 (0,13) ;
+- brosse a dent chien : 1 300 (0,25) ;
+- gilet rafraichissant chien : 1 300 (0,22) ;
+- médaille chien gravée : 1 300 (0,44) ;
+- lit de camp chien : 1 000 (0,16).
+
+**Sous 1 000 :** baignoire, chaussures, déguisement (880) ; anniversaire, casque anti-bruit, couche incontinent, souffleur (590) ; barre cani vtt, tente (480) ; rampe piscine, tapis de course (390) ; barrière escalier, porte, portrait personnalisé (320) ; escalier lit, panier vélo, pull de noël, sifflet (260) ; canitrottinette, collier gps chasse, gamelle puce (170) ; sac à dos randonnée (140) ; chien peur orage (110). Les autres (halo aveugle, trottinette chien, toilettes balcon, distributeur croquettes puce…) sont sous 110 ou non affichés.
+
+**Verdicts :**
+- **Piscine chien : NON.** Action 14,95 € (120 cm), Zoomalia 19,99 €, Pearl 19,95 € ; Zooplus 51,59–81,43 €.
+- **Tapis rafraîchissant : NON.** Kaufland 16,99–20,99 € (note 2,6/5), Pearl 14,95 €. Avec P 30 €, CPC 0,15 € et CR 1 %, le coût max n'est que de 4,2 €.
+- **Collier personnalisé / médaille gravée : NON.** Prix observés 6–31 € ; CPC 0,41–0,44 €, soit 41–44 € de pub par vente à CR 1 %.
+- **Gilet rafraîchissant : NON probable.** Prix non trouvé ; saison d'été ; même famille que le tapis.
+- **Longe, parc chiot, brosse à dents, lit de camp : NON** (petit panier ou encombrant).
+- **Bilan :** ~90 sous-niches chien mesurées ou relevées sur deux vagues. Aucune ne combine demande ≥ 1 000, absence de générique moins cher et marge D-34. L'urne, seule à passer, est refusée par David (D-37). **Recommandation : sortir de la niche chien.**
