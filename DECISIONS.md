@@ -413,3 +413,19 @@ Sources : classements Amazon.fr best-sellers (animalerie), comparatif-animal.fr,
 | Housse / hamac de banquette, barrière de coffre | non relevé | Hypothèse : < 50 €, saturé |
 | Sac cabine avion | non relevé | Hypothèse : < 60 € |
 | Sac moto pour chien | aucun résultat | Inconnu : à vérifier sur Google Shopping |
+
+## D-34 — Suppression du plancher de 80 € (demande David, 2026-12-20)
+Le plancher de 80 € est remplacé par une règle de calcul, produit par produit.
+**Règle :** coût livré max = P × 0,657 − 0,25 − CPC / CR (CPC 0,20 € supposé) ; il doit dépasser le coût livré réel d'au moins 20 %.
+
+| P | CR 0,5 % | CR 1 % | CR 2 % | CR 3 % |
+|---|---|---|---|---|
+| 20 € | −27,1 | −7,1 | 2,9 | 6,2 |
+| 30 € | −20,5 | −0,5 | 9,5 | 12,8 |
+| 40 € | −14,0 | 6,0 | 16,0 | 19,4 |
+| 50 € | −7,4 | 12,6 | 22,6 | 25,9 |
+| 60 € | −0,8 | 19,2 | 29,2 | 32,5 |
+| 80 € | 12,3 | 32,3 | 42,3 | 45,6 |
+
+- **Conséquence :** sous ~60 €, le produit n'est rentable que si le CR atteint 2 % ou plus (inconnu tant qu'on n'a pas testé), ou si le panier moyen remonte (lot de 2, kit) au-dessus de ~60 €.
+- **Points de rupture :** le seuil de rentabilité à coût produit nul est de 30,8 € (CR 1 %) et 61,3 € (CR 0,5 %).
