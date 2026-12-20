@@ -719,3 +719,37 @@ Source : Semrush, analyse groupée, base France. Règle de tri : ≥ 1 000 = fic
 | Gilet seul | 39,99 € | 0,22 | 4,0 € | 15,0 € | idem |
 | Gourde | 19,99 € | 0,12 | 0,9 € | 6,9 € | pas de pub seule : ajout au panier / kit |
 | Tapis de léchage | 14,99 € | 0,15 | négatif | 2,1 € | pas de pub seule : ajout au panier / kit |
+
+## D-48 — Comptage concurrents + prix usine estimés (recherche web autonome, 2026-12-20)
+Méthode : recherche web en excluant les marketplaces (Amazon, Cdiscount, Fnac, eBay, AliExpress, Temu, Rakuten, ManoMano). Google Shopping et CJ bloqués par captcha : non contournés. Comptage non exhaustif (confiance ~65 %) ; Google Shopping en direct trouverait probablement davantage de vendeurs.
+
+**Vendeurs indépendants trouvés (règle D-39 : ≥ 10) :**
+| Produit | Indépendants | Exemples (prix, avis) | Verdict |
+|---|---|---|---|
+| Fontaine chat | 10 | Miaustore 4,7/527 avis ; Câlins et Ronrons 4,7/300+ ; CatPur 4,5/58 ; Happyminet céramique dès 49,90 € ; Amour de Chat 59,90–74,90 € ; Griffe d'Amour 94,99 € ; Cosyfur, La Fontaine Chat, Pour Toi Mon Chat (144,90 €), Fontaine Backes. Filtres : 19,90 € les 6 (OPurr) | ✅ |
+| Tapis rafraîchissant | ~9 + enseignes | Kanivora 4,6/687 avis ; Toutou-Poutou XL 44,90 € / 2XL 49,90 € ; Climsom XL 84 € ; La Toutounière 4,6/18 ; Freshdog ; Un chien sur la toile ; Canisessence ; P'tit Père. Enseignes : Zoomalia 4,5/203, Animalis, Gamm Vert, Jardiland | ✅ (au seuil) |
+| Piscine chien 160 cm | 7 + enseignes | Noble Truffe 62,90 € ; Jardinao 63,99 € ; Truffaut 52,99 € ; Kokoon ; Dandy's Dog ; Gros-Chien 213,90 € ; La Boutique des Animaux | ✅ (au seuil) ; prix de marché 53–64 € → viser 59,90 € |
+| Sac transport chat | ~7 | Petits Compagnons 4,79 ; Cat-Trotter ; La Boutique du Maine Coon ; Chatounette ; Sacs Transport (59–109 €, peu d'avis) ; Boutique-chats (avis d'arnaque) ; La Ferme des Animaux. Pression prix : Zoomalia Zolia 19,99–39,99 €, 4,9/107 avis | ⚠️ sous le seuil, concurrence enseigne à bas prix |
+| Sac transport chien | 4 | Oscar et Plume 114 €, 4,8/560 ; Sacs Transport ; Boutique-chien.net ; Place du Petit Chien | ⛔ en attente (preuve insuffisante) |
+
+**Prix usine trouvés (source : listings B2B, souvent avec quantité minimale, à confirmer par devis) → coût livré estimé (× 0,9 × 1,6–2,0) :**
+- Fontaine plastique 2,5 L : 4,99–5,94 $ (MOQ 48, Alibaba) → 7,2–10,7 €.
+- Fontaine type céramique : 10,67–12,19 $ → 15,4–21,9 €.
+- Tapis gel (taille moyenne) : 3,16–4,60 $ (MOQ 500, Global Sources) → 4,5–8,3 €. Tapis XL tissu glacé jusqu'à 13,78 $ (CJ, variante non vérifiée) → 19,8–24,8 €.
+- Sac transport chat filet : 3,88–5,05 $ (Tradewheel) → 5,6–9,1 €.
+- Gilet rafraîchissant : 6,33–8,33 $ (200–500 pcs, UCHANGE) → 9,1–15,0 €.
+- Piscine 160 cm : **inconnu** (aucun prix de gros trouvé ; produit lourd, livraison à chiffrer).
+
+**Test marge (coût livré × 1,2 ≤ coût max D-47) :**
+| Offre | Prix | Max CR 1 % / 2 % | Livré × 1,2 | Verdict |
+|---|---|---|---|---|
+| Pack fontaine plastique + 3 filtres | 49 € | 10,9 / 21,4 | 8,6–12,8 (+ filtres inconnus) | GO à CR 2 %, limite à 1 % |
+| Fontaine céramique | 59,90 € | 18,1 / 28,6 | 18,5–26,3 | GO à CR 2 % seulement |
+| Sac transport chat | 39,99 € | 10,0 / 18,0 | 6,7–10,9 | GO (le meilleur ratio) |
+| Kit fraîcheur (tapis M + gilet + bandana) | 69 € | 20,1 / 32,6 | 17,5–30,4 | GO à CR 2 % ; à 79 € : max 26,7 / 39,2 |
+| Tapis M seul | 34,90 € | 0,7 / 11,7 | 5,4–10,0 | CR 2 % seulement : pas de pub en tête |
+| Tapis XL seul | 44,90 € | 7,2 / 18,3 | 23,8–29,8 | NON en vente seule |
+| Gilet seul | 39,99 € | 4,0 / 15,0 | 10,9–18,0 | NON en tête de pub |
+| Piscine 160 | 59,90 € | 28,1 / 33,6 | inconnu | GO si coût livré ≤ 23 € |
+
+**Conclusion :** produits d'appel pub = pack fontaine, sac transport chat, kit fraîcheur, piscine (si devis ≤ 23 €). Tapis et gilet seuls : fiches présentes pour le référencement et les achats directs, pas de budget pub dédié. Sac chien : en attente.

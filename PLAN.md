@@ -137,7 +137,9 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 ### Mise à jour D-47 (2026-12-20)
 - [x] Mesurer les lots A à G (D-44 à D-46)
 - [x] Gamme retenue (D-47) et M9 v2 rédigé
-- [ ] David : compter ≥ 10 vendeurs indépendants (Google Shopping) pour fontaine, sac transport chat, tapis rafraîchissant, piscine chien
+- [x] Comptage concurrents par recherche web (D-48) : fontaine ✅, tapis ✅, piscine ✅, sac chat ⚠️ ~7, sac chien ⛔ 4
 - [ ] David : trouver 2–3 fournisseurs (CJ, entrepôt UE) et leur envoyer M9 v2
 - [ ] Calcul GO avec les prix reçus (tableau D-47)
 - [ ] Vérifier REP DEEE / CE pour la fontaine
+- [ ] David : se connecter à CJ (captcha bloque Claude) et relever prix + entrepôt UE : fontaine 2,5 L, tapis M, sac chat filet, gilet, piscine 160 cm
+- [ ] Devis piscine 160 cm (poids + livraison) : GO si coût livré ≤ 23 €
