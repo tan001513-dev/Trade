@@ -123,3 +123,13 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [x] guide/index.html et 4 photos Commons (licences vérifiées, attributions sous chaque image), plus 2 schémas SVG.
 - [ ] Charger le guide en page Shopify « Guide du débutant » (Shopify déconnecté : réautoriser le connecteur), puis relier trust_guide et l'accueil à /pages/guide.
 - [ ] Ajouter le rappel L542-2 (obligatoire dans la publicité et la notice des détecteurs) sur les fiches détecteur et le pack, et dans les annonces si la place le permet.
+
+## 2026-12-20 — Pivot : boutique « confort du chien selon la météo » (D-41, validé par David)
+- [ ] Semrush : courbe de tendance (juin–juillet) de « tapis rafraichissant chien », « piscine pour chien », « gilet rafraichissant chien » ; plus « bandana rafraichissant chien », « tapis rafraichissant chien grande taille », « manteau chien imperméable / grande taille / hiver ». (David)
+- [ ] CJ Dropshipping, entrepôt EU : « dog cooling mat », « dog cooling vest », « dog winter coat » ; noter prix et délai. (David)
+- [ ] Envoyer M8 à 3–5 fournisseurs Alibaba. (David, après accord)
+- [ ] Calcul GO/NON : kit tapis + gilet à 69 € → coût livré total ≤ 20 € (CR 1 %) ; manteau à 59 € → ≤ 20,5 €.
+- [ ] Février–mars : échantillons (accord David), test fraîcheur et tailles.
+- [ ] Avril : nom de marque + boutique (reconnexion Shopify nécessaire), fiches produits, guide des tailles, CGV adaptées.
+- [ ] Mi-mai : Google Shopping (accord David avant tout lancement).
+- [ ] Septembre : bascule sur les manteaux.

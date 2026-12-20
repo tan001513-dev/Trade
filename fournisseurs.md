@@ -177,3 +177,22 @@ Les pages Alibaba ne sont pas joignables depuis cet environnement (DNS refusé).
 
 **M7 — gilet de protection chien de chasse (Alibaba / Made-in-China, en anglais) — NE PAS ENVOYER sans accord de David**
 > Hello, French online shop. We look for hunting dog protective vests against wild boar: multi-layer puncture/cut-resistant fabric (aramid, UHMWPE or 1000D Cordura), belly and neck protection, high-visibility orange, sizes XS–XXL. Please send: (1) unit price for 1, 10, 50 pcs per size; (2) fabric spec and number of layers on belly/neck, any cut or puncture test report; (3) EU warehouse stock and delivery to France in 5 days, or DDP France price; (4) custom logo option and MOQ. Photos of the actual product please.
+
+**M8 — gamme « confort du chien selon la météo » : tapis + gilet rafraîchissants, manteau (Alibaba / CJ, en anglais) — NE PAS ENVOYER sans accord de David**
+> Hello, French online shop specialised in dog comfort. We plan a summer launch (mid-May) and a winter range. Products:
+> (A) dog cooling mat, pressure-activated gel or non-gel cooling fabric, sizes S to XXL (up to ~90 x 70 cm for large dogs), non-toxic gel;
+> (B) dog evaporative cooling vest, 3 layers, sizes XS–XXL;
+> (C) dog winter coat, waterproof and fleece-lined, chest strap, sizes XS–XXL.
+> Please send for each:
+> (1) unit price for 1, 10, 50, 200 pcs per size;
+> (2) materials and safety documents (gel MSDS / non-toxicity, REACH for textiles);
+> (3) EU warehouse stock and delivery time to France, or DDP France price and lead time;
+> (4) size chart in cm (chest, back length, weight);
+> (5) samples price and delivery;
+> (6) custom logo / bundle packaging (mat + vest) option and MOQ.
+> Real product photos please.
+
+**Repères de prix (recherche web 20/12) :**
+- tapis gel Alibaba (All for Paws, ≤ 61 × 41 cm) : 3,99 $ (6–101 pcs) → 2,80 $ (≥ 10 002 pcs) ; grands formats : prix inconnu.
+- gilets rafraîchissants, gros pour revendeurs Faire (marques) : ~8–28 $ ; prix usine inconnu.
+- gilets d'hiver non rafraîchissants (catalogue type 1688) : ~3–7,5 $ ; source peu fiable.
