@@ -275,3 +275,26 @@ Détail et sources dans `fournisseurs.md`.
   - Confiance élevée sur l'existence de l'obligation.
   - Confiance moyenne sur la façon de l'appliquer à une annonce Shopping courte (un lien vers le rappel est probablement nécessaire) ; à valider.
 - Relevé Shopping (CONCURRENCE.md) : le pack à 109 € se trouve entre VEVOR à 69 € et les premières marques à 149–198 €. Le pack reste CONDITIONNEL.
+
+## D-25 — Méthode de la vidéo appliquée à un autre produit (2026-12-20)
+Relu la transcription complète de la vidéo.
+
+**Méthode de la vidéo :**
+1. Choisir des produits « autour de soi » : maison, cuisine, salle de bain.
+2. Lister 20 best-sellers Amazon et Google dans une niche, hors alimentation.
+3. Valider par le volume Semrush.
+4. Prendre le best-seller AliExpress « même s'il coûte cher ».
+5. Faire une boutique mono-produit.
+6. Faire la DA à partir des concurrents.
+7. Faire le CRO, puis Google Ads.
+
+L'auteur dit lui-même qu'il saute la veille concurrentielle, le CPC, la validation et le vrai sourcing (renvoyés à « la prochaine vidéo »), et qu'en lançant tel quel on peut perdre de l'argent.
+
+**Test des meilleurs produits maison de nos données Semrush :**
+- **Extracteur de jus** (49 500/mois) : AliExpress 78,25 € (BlitzHome) à 130,56 €, VEVOR 123,63 € (recherche web du 20/12) ; génériques FR 59,99 € (Amzchef) à 109,90 €. Prix d'achat ≥ prix de vente → **NON** en sourcing AliExpress.
+- **Nettoyeur vapeur** (60 500/mois) : génériques FR 25–43 € (vapeur à main, eBay) et 70–110 € (Sencor 69,99 €, Redroad 109,99 €). Le prix AliExpress n'a pas été trouvé ; le cas probable est le même que l'extracteur (non vérifié).
+- **Purificateur d'air** (33 100/mois) : Levoit 50–130 € en France, Xiaomi 3C 49 € sur AliExpress (promo). **NON** probable.
+
+**Constat :** les produits du quotidien sont la zone où Amazon et les marques chinoises vendent déjà en France près du prix chinois. Le conseil « produits autour de toi » y mène tout droit.
+
+La seule façon de garder la méthode est un sourcing au prix usine via un agent (CJ ou un agent privé), avec la règle : prix Shopping FR médian ≥ ~3 × coût d'achat.
