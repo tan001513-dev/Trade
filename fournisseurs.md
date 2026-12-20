@@ -197,19 +197,21 @@ Les pages Alibaba ne sont pas joignables depuis cet environnement (DNS refusé).
 - gilets rafraîchissants, gros pour revendeurs Faire (marques) : ~8–28 $ ; prix usine inconnu.
 - gilets d'hiver non rafraîchissants (catalogue type 1688) : ~3–7,5 $ ; source peu fiable.
 
-**M9 — gamme été validée (remplace M8 pour mai) — NE PAS ENVOYER sans accord de David**
-> Hello, French online shop specialised in summer cooling for dogs and cats, launching mid-May. Products:
-> (A) pet cooling mat, gel or non-gel cooling fabric, sizes S to XXL (up to ~90 x 70 cm), suitable for dogs and cats;
+**M9 (v2, D-47) — gamme fraîcheur + hydratation + transport — NE PAS ENVOYER sans accord de David**
+> Hello, we are a French online shop for dogs and cats (summer cooling, hydration, travel), launching mid-May. We are looking for a supplier with EU stock or DDP France delivery in 5 days or less. Products:
+> (A) pet cooling mat, gel or non-gel cooling fabric, sizes S to XXL (up to ~90 x 70 cm), for dogs, cats and small pets;
 > (B) dog evaporative cooling vest, sizes XS–XXL;
-> (C) cooling bandana;
-> (D) foldable dog pool, large sizes (120 cm and 160 cm diameter), anti-slip PVC with drain valve;
-> (E) portable dog water bottle for walks;
-> (F) freezable dog chew toy.
+> (C) foldable dog pool, 120 cm and 160 cm diameter, anti-slip PVC with drain valve;
+> (D) cat / dog water fountain with pump, 2–3 L, plastic and ceramic versions, plus replacement filters (packs of 3 and 6);
+> (E) portable dog water bottle for walks and foldable silicone travel bowl;
+> (F) lick mat for dogs and cats;
+> (G) breathable pet carrier bag for cats and small dogs (mesh panels), and cat backpack;
+> (H) small items for bundles only: cooling bandana, freezable dog chew toy.
 > Please send for each:
-> (1) unit price for 1, 10, 50, 200 pcs per size;
-> (2) safety documents (gel MSDS / non-toxicity, REACH, food-contact compliance for the bottle, toy material);
+> (1) unit price for 1, 10, 50, 200 pcs per size or version;
+> (2) compliance documents: for the fountain, CE (LVD / EMC) and RoHS certificates, adapter specs (EU plug or USB), food-contact compliance of the bowl and filter; for the mat, gel MSDS / non-toxicity and REACH; food-contact compliance for the bottle, bowl and lick mat;
 > (3) EU warehouse stock and delivery time to France, or DDP France price and lead time;
-> (4) size chart in cm;
-> (5) samples price and delivery;
-> (6) bundle packaging option (mat + vest + bandana) with our logo, and MOQ.
+> (4) size chart in cm and packed weight / carton size (especially pool and carrier);
+> (5) sample price and delivery;
+> (6) bundle packaging option (mat + vest + bandana; fountain + 3 filters) with our logo, and MOQ.
 > Real product photos please.

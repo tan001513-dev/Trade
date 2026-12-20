@@ -121,3 +121,16 @@ bandana rafraichissant chien, tapis rafraichissant chien grande taille, lit sur�
 - **Hors boutique (autre piste) :** chat dehors / balcon sécurisé (harnais chat, enclos, poussette, filet balcon, tente).
 - **En attente de David :** transport ; hamac chat (+ hamac fenêtre 390).
 - **Avant GO fontaine :** comptage ≥ 10 vendeurs indépendants ; certificats CE / RoHS ; REP DEEE.
+
+## Gamme retenue (D-47) — boutique « fraîcheur, eau et balade » chiens et chats
+1. **Tapis rafraîchissant / tapis fraîcheur** chien, chat, petits animaux (S–XXL).
+2. **Fontaine à eau** chat / chien (plastique, céramique) + **filtres** (packs de 3 et 6).
+3. **Piscine pour chien** 120 / 160 cm.
+4. **Gilet rafraîchissant** chien.
+5. **Sac de transport** chat / petit chien respirant + **sac à dos chat** (variante).
+6. **Sac de transport chien.**
+7. **Gourde chien** + **gamelle pliable** (ajout au panier, kit balade).
+8. **Tapis de léchage** chien / chat (ajout au panier, kits).
+- **Kits :** fraîcheur (tapis + gilet + bandana) ; chat fraîcheur (tapis chat + fontaine) ; balade été (gourde + gamelle pliable + bandana).
+- **Kits seulement :** bandana, jouet à congeler.
+- **En attente :** cage de transport rigide (livraison) ; hamac chat (pas de réponse de David).

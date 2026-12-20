@@ -701,3 +701,21 @@ Source : Semrush, analyse groupée, base France. Règle de tri : ≥ 1 000 = fic
 **Conformité à vérifier avant la fontaine (confiance ~80 %) :** une fontaine à pompe est un équipement électrique. Vendue à des particuliers en France, elle relève de la filière REP DEEE (adhésion à un éco-organisme, identifiant unique ADEME) et doit avoir la documentation CE (basse tension / CEM, RoHS). Une version « sans fil » ajoute la filière piles et batteries. Vérification : demander les certificats au fournisseur (M9) et consulter les obligations REP sur le site de l'ADEME (SYDEREP) avant de vendre.
 
 **Non fait :** le comptage D-39 (≥ 10 vendeurs indépendants) pour la fontaine. À faire avant le GO fontaine.
+
+## D-47 — Gamme retenue + transport validé + M9 v2 (2026-12-20)
+- David : « ok M9 et transport ». Transport = OUI. Hamac chat : pas de réponse → reste exclu (refus D-43) jusqu'à nouvel avis.
+- Transport intégré sous l'angle « balade et voyage » : sacs respirants (filet), pas d'allégation « rafraîchissant ». La cage rigide (1 900) est mise en attente : encombrante, coût de livraison inconnu.
+- M9 réécrit (v2) : fontaine + filtres, céramique, gamelle pliable, tapis de léchage, sacs de transport, certificats CE / RoHS / contact alimentaire, poids et cartons. Toujours non envoyé.
+
+**Coût livré maximum** (formule D-34 : P × 0,657 − 0,25 − CPC / CR). Les prix de vente sont des hypothèses, à confirmer par les prix des concurrents :
+| Offre | Prix | CPC (Semrush) | CR 1 % | CR 2 % | Rôle pub |
+|---|---|---|---|---|---|
+| Kit fraîcheur (tapis + gilet + bandana) | 69 € | 0,25 (hyp.) | 20,1 € | 32,6 € | pub |
+| Pack fontaine + 3 filtres | 49 € | 0,21 | 10,9 € | 21,4 € | pub |
+| Piscine chien 120 / 160 cm | 49,99 € | 0,11 | 21,6 € | 27,1 € | pub |
+| Sac transport chien | 49,99 € | 0,17 | 15,6 € | 24,1 € | pub |
+| Sac transport chat | 39,99 € | 0,16 | 10,0 € | 18,0 € | pub |
+| Tapis seul (L–XXL) | 39,99 € | 0,22 | 4,0 € | 15,0 € | pub seulement si CR ≥ 2 % |
+| Gilet seul | 39,99 € | 0,22 | 4,0 € | 15,0 € | idem |
+| Gourde | 19,99 € | 0,12 | 0,9 € | 6,9 € | pas de pub seule : ajout au panier / kit |
+| Tapis de léchage | 14,99 € | 0,15 | négatif | 2,1 € | pas de pub seule : ajout au panier / kit |

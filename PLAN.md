@@ -133,3 +133,11 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] Avril : nom de marque + boutique (reconnexion Shopify nécessaire), fiches produits, guide des tailles, CGV adaptées.
 - [ ] Mi-mai : Google Shopping (accord David avant tout lancement).
 - [ ] Septembre : bascule sur les manteaux.
+
+### Mise à jour D-47 (2026-12-20)
+- [x] Mesurer les lots A à G (D-44 à D-46)
+- [x] Gamme retenue (D-47) et M9 v2 rédigé
+- [ ] David : compter ≥ 10 vendeurs indépendants (Google Shopping) pour fontaine, sac transport chat, tapis rafraîchissant, piscine chien
+- [ ] David : trouver 2–3 fournisseurs (CJ, entrepôt UE) et leur envoyer M9 v2
+- [ ] Calcul GO avec les prix reçus (tableau D-47)
+- [ ] Vérifier REP DEEE / CE pour la fontaine
