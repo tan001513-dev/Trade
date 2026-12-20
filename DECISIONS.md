@@ -753,3 +753,19 @@ Méthode : recherche web en excluant les marketplaces (Amazon, Cdiscount, Fnac, 
 | Piscine 160 | 59,90 € | 28,1 / 33,6 | inconnu | GO si coût livré ≤ 23 € |
 
 **Conclusion :** produits d'appel pub = pack fontaine, sac transport chat, kit fraîcheur, piscine (si devis ≤ 23 €). Tapis et gilet seuls : fiches présentes pour le référencement et les achats directs, pas de budget pub dédié. Sac chien : en attente.
+
+## D-49 — Boutique « épurée » montée sur la prévisualisation Shopify (2026-12-20)
+
+**Demande David :** « f moi une boutique épuré vrmt visé au propriétaire de chat et de chiens », avec le plus d'agents possible.
+
+**Nom de travail : Clapotis** (BRAND.md, n°2 « Sous le Saule »). Non vérifié à l'INPI : recherche à faire sur data.inpi.fr avant tout dépôt ou achat de domaine. Le nom n'apparaît que dans le thème (réglage « Nom affiché de la boutique »), modifiable en un clic.
+
+**Direction visuelle :** fond blanc cassé froid #FBFBF9, encre #1F2A2E, bleu lac #2D6B7F (boutons, texte blanc dessus : contraste 5,96:1), gris-vert clair #EEF3F2 pour les bandes. Titres Fraunces, texte Nunito Sans. Boutons en pilule, cartes arrondies. Vouvoiement.
+
+**Accueil (6 blocs) :** accroche « De l'eau claire, à hauteur de truffe. » + 2 boutons Chat / Chien ; tuiles Chat / Chien ; Eau / Fraîcheur / Balade ; « Nos essentiels » (pack fontaine, kit fraîcheur, sac chat, piscine) ; entretien des filtres ; promesses (prix honnêtes, avis réels, conseils prudents, 14 jours) ; bandeau guide canicule. Barre d'annonce : « Retours sous 14 jours · Paiement sécurisé » (délai de livraison omis tant qu'il n'est pas confirmé par devis).
+
+**Volontairement absent :** faux prix barrés, faux avis, compte à rebours, « livraison gratuite » ou délai non confirmé, allégations santé (la fontaine « peut aider certains chats à boire davantage », pas plus : Robbins 2018 ne trouve pas d'effet moyen).
+
+**Contenu boutique :** 13 produits (prix D-47), 8 collections, menus Chat · Chien · Eau · Fraîcheur · Balade · Kits · Filtres. Pages légales (PAGES-LEGALES.md, champs [ENTRE CROCHETS] à remplir), blog « Conseils » (CONTENU-BLOG.md, 5 articles ; sources citées à ouvrir une par une avant mise en ligne publique : les agents n'ont pu lire que des extraits de recherche).
+
+**Manque :** photos produits (attendre visuels fournisseur ou échantillons), photos d'ambiance (agent images libres), mentions d'identité (SIRET, adresse…), format de prix « 49,00 € » (réglage boutique dans l'admin Shopify après sauvegarde).
