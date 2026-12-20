@@ -628,3 +628,39 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 | plaque rafraichissante chat | 30 | — | — | RETIRÉE comme fiche (variante possible de la fiche tapis chat) |
 | lit rafraichissant chien | 20 | — | — | RETIRÉ |
 | tapis rafraichissant voiture chien, gamelle réfrigérante chien | pas de données | — | — | RETIRÉS |
+
+## D-45 — Volumes lots A et B (captures de David, 21:58, 2026-12-20)
+**Lot A (variantes) :**
+- glace pour chien 2 400 (0,21) : intention « aliment / recette », hors règle (pas d'alimentation) → contenu seulement.
+- filtre fontaine chat 880 (0,19).
+- tapis rafraîchissant, variantes : meilleur tapis rafraichissant chien 590 (0,27), matelas rafraichissant chien 390, coussin rafraichissant chat 320, coussin rafraichissant chien 320, tapis froid chien 210, tapis refroidissant chien 210, tapis rafraichissant animaux 170, tapis rafraichissant chien xxl 140.
+- fontaines : fontaine eau chien 320, fontaine chat sans fil 260, fontaine à eau chat inox 170.
+- léchage et eau : tapis de léchage chat 260, lickimat 170, pataugeoire chien 170.
+- petits volumes : collier rafraichissant chien 140, bandana rafraichissant chien 70, tapis rafraichissant sans gel 70, piscine pliable chien 50, tapis rafraichissant gel 40, gilet refroidissant chien 0, jouet congelable / kong congeler : pas de données.
+
+**Lot B (idées été) :**
+- hamac chat 3 600 (0,12) ;
+- gourde chien 2 400 (0,12, courbe montante l'été) ;
+- sac transport chien 2 400 (0,17) ;
+- cage transport chat 1 900 (0,11) ;
+- distributeur eau chat 1 300 (0,16) ;
+- informationnel (CPC ≤ 0,03) : chat canicule 720, chien canicule 720, comment rafraichir son chat 720, chat chaleur 590, comment rafraichir son chien 260 ;
+- autres : sac à dos chat 720 ; niche isolée chien 480 ; abreuvoir automatique chien 390 ; distributeur eau chien 320 ; protection coussinet chien 320 (CPC 0,52) ; lunettes chien 260 ; ventilateur pour chien 210 ; brumisateur chien 110 ; bouteille eau chien 50 ; chaussures chien été 40 ; lit surélevé chat 30 ; climatiseur chien 20 ; bol rafraichissant chat 0.
+
+**Clusters (somme des volumes mesurés) :**
+- Tapis rafraîchissant chien + chat : 14 800 + 14 800 (doublon possible) + variantes ~2 400.
+- **Hydratation : ~11 000 / mois, toute l'année.** fontaine à eau chat 6 600, distributeur eau chat 1 300, filtre fontaine chat 880, abreuvoir auto chien 390, fontaine eau chien 320, distributeur eau chien 320, fontaine sans fil 260, inox 170.
+- Piscine : 9 900 sur le terme principal seulement (variantes ≤ 170).
+- Gourde chien : 2 400.
+- Tapis de léchage : 1 000 + 260 + 170.
+- Contenu chaleur (guide, articles) : ~5 400, CPC quasi nul.
+- Hors thème mais forte demande : transport (sac transport chat 4 400, sac transport chien 2 400, cage transport chat 1 900, sac à dos chat 720) ; hamac chat 3 600 (refusé par David en D-43).
+
+**Retirés comme fiches** (complément de kit au mieux) : bandana, collier, harnais, gilet refroidissant (le mot « gilet rafraichissant » garde 1 300), jouet congelable, moule, ventilateur, brumisateur, lunettes, chaussures, lit surélevé chat.
+
+**Conséquence clé :** l'hydratation (fontaine + filtres) se vend toute l'année et les filtres se rachètent. Elle corrige le principal défaut de la boutique (saison courte).
+
+**Marge fontaine** (CPC 0,21 €, coût livré max) :
+- seule à 39,99 € : 5,0 € (CR 1 %) / 15,5 € (CR 2 %) ;
+- pack fontaine + 3 filtres à 49 € : 10,9 € / 21,4 €.
+- Le rachat de filtres par e-mail se fait sans coût de pub.
