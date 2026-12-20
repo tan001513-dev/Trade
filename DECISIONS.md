@@ -429,3 +429,51 @@ Le plancher de 80 € est remplacé par une règle de calcul, produit par produi
 
 - **Conséquence :** sous ~60 €, le produit n'est rentable que si le CR atteint 2 % ou plus (inconnu tant qu'on n'a pas testé), ou si le panier moyen remonte (lot de 2, kit) au-dessus de ~60 €.
 - **Points de rupture :** le seuil de rentabilité à coût produit nul est de 30,8 € (CR 1 %) et 61,3 € (CR 0,5 %).
+
+## D-35 — Volumes Semrush chien (capture de David, 2026-12-20)
+**Source :** capture Semrush, analyse groupée de 20 mots-clés, base FR, mise à jour 3 à 4 semaines ou 1 mois.
+
+| Mot-clé | Volume / mois | KD % | CPC € |
+|---|---|---|---|
+| harnais chien | 22 200 | 21 | 0,00 (non renseigné) |
+| panier chien | 14 800 | 17 | 0,32 |
+| laisse chien | 5 400 | 14 | 0,42 |
+| canicross | 4 400 | 42 | 0,54 |
+| gamelle chien | 4 400 | 17 | 0,00 (non renseigné) |
+| manteau chien | 4 400 | 13 | 0,18 |
+| jouet chien | 3 600 | 19 | 0,27 |
+| collier dressage chien | 2 400 | 20 | 0,27 |
+| rampe chien | 2 400 | 28 | 0,15 |
+| tapis de fouille chien | 2 400 | 19 | 0,16 |
+| brosse chien | 1 900 | 15 | 0,20 |
+| caisse transport chien | 1 900 | 23 | 0,14 |
+| urne chien | 1 900 | 13 | 0,23 |
+| harnais voiture chien | 880 | 14 | 0,16 |
+| lit orthopédique chien | 590 | 14 | 0,52 |
+| jouet d'occupation chien | 480 | 12 | 0,16 |
+| fontaine chien | 390 | 16 | 0,27 |
+| kit chiot | 260 | 18 | 0,59 |
+| gilet protection chien chasse | 210 | 10 | 0,14 |
+| aspirateur toilettage chien | 110 | 20 | 0,13 |
+
+**Verdicts :**
+- **Gilet anti-sanglier : ABANDONNÉ.** 210 recherches / mois, sous le seuil de 1 000. David avait raison sur la demande.
+- **Rampe chien : NON.** Génériques vidaXL 57,99 €, Trixie 59,99 € (Zoomalia), Zolux 97,90 € ; PetSafe 165,99–202,99 € ; colis de 160 cm.
+- **Top volume (harnais, panier, laisse, gamelle, jouet, manteau, collier) : NON.** Amazon et génériques à 10–30 €.
+- **Canicross : NON probable.** KD 42, CPC 0,54, intention surtout informationnelle (le sport).
+- **Caisse transport, lit orthopédique : NON** (encombrant, D-30 / D-33).
+- **Tapis de fouille : NON** seul (panier < 30 €), possible seulement dans un kit.
+- **URNE CHIEN : CANDIDAT N° 1.**
+  - Demande : 1 900 / mois, KD 13 (concurrence SEO faible), CPC 0,23 €, pas de saison ; variantes « urne chat » / « urne animal » non mesurées, en plus.
+  - Coût livré max (CPC 0,23 €) :
+
+    | P | CR 0,5 % | CR 1 % | CR 2 % |
+    |---|---|---|---|
+    | 59 € | −7,5 | 15,5 | 27,0 |
+    | 69 € | −0,9 | 22,1 | 33,6 |
+    | 79 € | 5,7 | 28,7 | 40,2 |
+    | 99 € | 18,8 | 41,8 | 53,3 |
+  - Concurrence prix : urnes bois 32–41 €, urne chat bronze 49,95 €, Art-Dog gravée 132,30 €.
+  - Positionnement visé : urne métal ou laiton gravée au nom de l'animal, 69–79 €.
+  - Risques : délai (fabrication Inde ou Chine, stock UE inconnu), gravure à organiser, ton de la communication (deuil).
+  - Confiance : ~50 %.
