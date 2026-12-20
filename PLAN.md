@@ -106,6 +106,7 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 | Publicité Google Ads | le reste, ~400–550 € | |
 
 ## Journal
+- 2026-12-20 : boutique d'aperçu « Signal Terre » montée (D-18) : 6 produits, charte appliquée au thème. Prix provisoires, sans photos ni specs. Sauvegarde de la boutique : clic de David.
 - 2026-12-17 : recherche ciblée « prix ≥ 3 × usine » (D-17, 450 u). Seule piste plausible : urne funéraire (devis requis). Toujours 0 GO confirmé.
 - 2026-12-17 : élargissement (D-16). 46 exclusions de mes propres filtres réévaluées + 100 nouveaux mots-clés (1 000 u). Tapis de marche, chaise gaming, banc, poulailler : NON. Toujours 0 GO. Solde Semrush 32 320 u.
 - 2026-12-17 : correction d'objectivité (D-15). Biais d'ancrage trouvé : détecteur et extracteur évalués au prix de la marque, les autres au prix des génériques. Relevé web des génériques FR : détecteur 55–65 €, extracteur 60–110 €. Recalcul : **0 GO, 6 conditionnels**. Contrôle Semrush sans liste de départ (« meilleur », « comparatif », ≈ 4 000 u) : aucun nouveau candidat. Options a–d soumises à David. Solde Semrush 33 320 u.

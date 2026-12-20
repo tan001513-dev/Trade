@@ -207,3 +207,16 @@ Détail et sources dans `fournisseurs.md`.
 - Équipement snack pro : VEVOR y vend déjà près du coût. Salamandre : hors fourchette de prix. Handpan : génériques présents.
 - Urne funéraire (5 400/mois, très stable) : seule piste où le ratio est plausible. Seuil : coût livré ≤ 40 € à CR 1 %. Prix usine du métal inconnu → devis nécessaire.
 - Toujours 0 GO confirmé : le verdict « oui » dépend désormais d'un devis fournisseur, pas d'une recherche de plus.
+
+## D-18 · Boutique d'aperçu « Signal Terre » (2026-12-20)
+- **Décision David** : reproduire la méthode de la vidéo analysée (niche → produit → marque → boutique) avec la niche détection ; nom choisi : « Signal Terre ».
+- **Fait** (Shopify, boutique d'aperçu non sauvegardée) :
+  - 6 produits actifs : Pack Découverte 109 €, détecteur débutant 79 €, détecteur étanche 179 €, pinpointer 34 €, pelle 19 €, sac 14 €.
+  - Thème : palette sable/vert forêt/cuivre, titres en Archivo gras, texte en Work Sans, accroche en français.
+- **Les prix sont des cibles provisoires.** Seuils de coût livré max à CR 1 % (D-17) : pack 38 €. Aucun devis reçu → verdict toujours CONDITIONNEL ; STOP 1 non atteint.
+- **Manque** :
+  - aucune photo, en attente des fiches fournisseur ;
+  - caractéristiques techniques « à compléter » ;
+  - langue principale de la boutique en anglais (boutons « Add to cart », « Products ») : à passer en français dans l'admin après la sauvegarde ;
+  - aucun compte Google Ads ni Merchant Center créé ;
+  - rien payé, rien publié.
