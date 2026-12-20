@@ -336,3 +336,13 @@ La seule façon de garder la méthode est un sourcing au prix usine via un agent
 
 - **Écartés (stabilité < 40 % ou génériques bon marché) :** couteau japonais (30 %), tongue drum, bol tibétain, tour de potier, fumoir, terrarium, machine à glace italienne.
 - **Lecture :** le handpan est la seule niche où l'on voit un vrai trou de prix entre le générique (165 €) et le spécialiste (≥ 459 €). Son risque : la qualité d'accordage, donc les retours, et un gros colis.
+
+## D-28 — Recherche élargie, niches peu couvertes par Amazon, suite (2026-12-20)
+- **Semrush :** appel phrase_these (45 mots-clés) refusé, no_api_units. Volumes inconnus pour les nouveaux candidats.
+- **Reddit :** la recherche web ne remonte rien d'exploitable. Amazon : pas d'accès direct aux pages ; présence jugée via les résultats web.
+
+| Candidat | Qui vend | Prix FR | P | Coût max CR 1 % (CPC supposé) | Usine | Coût livré | Statut |
+|---|---|---|---|---|---|---|---|
+| Loupe électronique (basse vision) | spécialistes basse vision, Kaufland (VEVOR 5" 258,99 €), marques 400–1 080 € | ≥ 259 € (générique) | 199 € | ~100 € (CPC 0,30 supposé) | inconnu (détail US ViSee 4,3" $149–161) | inconnu | À CHIFFRER, meilleur potentiel. Statut dispositif médical (CE/MDR) à vérifier. |
+| Porte poulailler automatique | animaleries (Zooplus, Zoomalia), Kerbl 94,90–197,59 € ; générique dès 39,99 € | 40–200 € | 99 € | ~40 € (CPC 0,25 supposé) | $6–7 (bas de gamme), $38–40, alu $56–70 | 55–72 € (milieu de gamme) | NON |
+| Extracteur de miel électrique 4 cadres | VEVOR 218,99–368,99 €, Lyson 549,90 € | 219–550 € | 279 € | 127 € (CPC 0,56 mesuré) | $114–149 | 164–268 € | NON (et colis encombrant) |
