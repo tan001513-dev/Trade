@@ -262,3 +262,9 @@ Détail et sources dans `fournisseurs.md`.
   - délai de livraison (non confirmé par un fournisseur) ;
   - avis clients (aucune vente) ;
   - photos (en attente du fournisseur).
+
+## D-23 · Détecteur « un peu plus haut de gamme » (2026-12-20)
+- Demande de David : ajouter un détecteur au-dessus du débutant (équivalent de l'intermédiaire archivé en D-20).
+- Générique milieu de gamme (étanche, LCD, discrimination) : prix affiché 120–160 $ (Cheebo, extrait de recherche, non vérifié). Coût livré ≈ 173–288 € (× 0,9 × 1,6–2,0). Même à 299 €, le plafond à CR 1 % est ≈ 176 € : ne passe qu'au prix de 50 pièces (≈ 6 000 $). **NON.**
+- Seule option crédible : Nokta Simplex Lite via le programme revendeur (D-19 : coût livré ≤ 123 € pour 249 €). Option secondaire : demander à Tianxun le prix de son modèle supérieur (MD-6350 / T11) dans le message M4.
+- Le produit « Détecteur étanche intermédiaire » reste archivé tant qu'aucun devis ne le rend rentable.

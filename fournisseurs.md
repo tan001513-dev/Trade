@@ -151,3 +151,19 @@ Recherche web uniquement. **Aucun message envoyé, aucun compte créé.** Le dé
 > 4. Please send the full EU Declaration of Conformity (EMC 2014/30/EU, RoHS), battery information, and the name and address of your EU responsible person (GPSR). French manual available?
 > 5. GTIN/EAN barcodes? Warranty and spare coils?
 > Thank you.
+
+---
+
+## Liens produits (2026-12-20) – prix NON vérifiés
+Les pages Alibaba ne sont pas joignables depuis cet environnement (DNS refusé). Les prix ci-dessous viennent des extraits du moteur de recherche. **David doit les vérifier en ouvrant les pages, puis par devis.**
+
+| Produit | Lien | Prix affiché (extrait) | Remarque |
+|---|---|---|---|
+| Détecteur débutant | [Tianxun MD-4030](https://cnmetaldetector.en.alibaba.com/product/60683708717-800466455/MD_4030_Coin_Metal_Detector_Underground_Gold_Metal_Detector_Made_in_China.html) · [Tianxun T11](https://www.alibaba.com/product-introduction/Tianxun-New-Factory-Supply-T11-Gold_1600901664876.html) | inconnu | même fabricant que M4 |
+| Détecteur milieu de gamme (générique) | [Dongguan Cheebo, détecteur étanche LCD](https://www.alibaba.com/product-detail/Professional-Metal-Detector-for-Adults-High_1600477815840.html) · [boutique Tianxun (MD-6350, TX-960)](https://cnmetaldetector.en.alibaba.com/) | Cheebo : 160 $ (1–9 p.) → 120 $ (≥ 50) | coût livré ≈ 173–288 € → **NON** à ≤ 300 € de prix de vente |
+| Détecteur milieu de gamme (marque) | Nokta Simplex Lite via le [programme revendeur Nokta](https://noktadetectors.com/events-tag/exhibition) | prix public ≈ 248–253 € | condition D-19 : coût livré ≤ 123 € |
+| Pinpointer | [UNIQSCAN](https://www.alibaba.com/product-introduction/UNIQSCAN-Factory-Price-Hand-held-Pinpointer_1600716846039.html) · [GP pointer](https://www.alibaba.com/product-introduction/Factory-Price-Hand-Held-GP-Pointers_1600176037458.html) · [IP68 Shanghai](https://www.alibaba.com/product-detail/Metal-Detector-Pinpointer-IP68-Waterproof-Handheld_1600442493346.html) | UNIQSCAN 25 $ (100–499 p.) ; GP 7 $ (1–999 p.) | l'indice IP68 du GP n'est pas indiqué |
+| Pelle dentelée | [annonce 1601000194017 (miroir china.org.ru)](https://china.org.ru/product/1601000194017) | 3–8 $ | page miroir, pas Alibaba : à retrouver sur Alibaba |
+| Sac à trouvailles | aucune annonce Alibaba précise trouvée ; [catégorie Alibaba UK](https://alibaba.co.uk/s-metal-detector-bag.html) | inconnu | à chercher : « metal detector finds pouch » |
+
+**Contrainte de coût du pack (D-17) :** coût livré total ≤ 38 €, pour un détecteur + pinpointer + pelle + sac. Avec un pinpointer à 7–25 $ et une pelle à 3–8 $ en usine, le détecteur doit coûter environ 15–20 € livré. C'est serré : le devis Tianxun tranche.
