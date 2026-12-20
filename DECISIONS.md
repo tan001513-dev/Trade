@@ -268,3 +268,10 @@ Détail et sources dans `fournisseurs.md`.
 - Générique milieu de gamme (étanche, LCD, discrimination) : prix affiché 120–160 $ (Cheebo, extrait de recherche, non vérifié). Coût livré ≈ 173–288 € (× 0,9 × 1,6–2,0). Même à 299 €, le plafond à CR 1 % est ≈ 176 € : ne passe qu'au prix de 50 pièces (≈ 6 000 $). **NON.**
 - Seule option crédible : Nokta Simplex Lite via le programme revendeur (D-19 : coût livré ≤ 123 € pour 249 €). Option secondaire : demander à Tianxun le prix de son modèle supérieur (MD-6350 / T11) dans le message M4.
 - Le produit « Détecteur étanche intermédiaire » reste archivé tant qu'aucun devis ne le rend rentable.
+
+## D-24 — Guide débutant et obligation L542-2 (2026-12-20)
+- Le guide est publié et le fichier source est dans guide/.
+- **Constat juridique** : l'article L542-2 du Code du patrimoine impose que la publicité ou la notice des détecteurs rappelle L542-1, les sanctions encourues et les motifs de la règle. Cela concerne les fiches produit et la publicité Signal Terre.
+  - Confiance élevée sur l'existence de l'obligation.
+  - Confiance moyenne sur la façon de l'appliquer à une annonce Shopping courte (un lien vers le rappel est probablement nécessaire) ; à valider.
+- Relevé Shopping (CONCURRENCE.md) : le pack à 109 € se trouve entre VEVOR à 69 € et les premières marques à 149–198 €. Le pack reste CONDITIONNEL.

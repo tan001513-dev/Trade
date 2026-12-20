@@ -118,3 +118,8 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - 2026-12-17 : recherche fournisseurs (web). Aucun fournisseur ne publie à la fois stock UE + prix + dropshipping. 9 pistes, 2 messages types (FR/EN). Option hybride « petit stock via Faire » ajoutée. Correction : la confiance sur L542-2 est abaissée.
 - 2026-12-17 : 10 rapports Semrush (6 longues traînes, 4 top 10 organiques), ~3 400 u. Niveau laser et pistolet de massage éliminés provisoirement. Finalistes : robot lave-vitre, intercom moto, détecteur de métaux (+ dashcam haut de gamme en réserve).
 - 2026-12-17 : dépôt initialisé, catalogue et prix Semrush lus (gratuit). Test d'accès à Google Shopping : bloqué (réseau). PLAN.md et DECISIONS.md créés. 0 unité dépensée.
+
+## 2026-12-20 — Guide débutant
+- [x] guide/index.html et 4 photos Commons (licences vérifiées, attributions sous chaque image), plus 2 schémas SVG.
+- [ ] Charger le guide en page Shopify « Guide du débutant » (Shopify déconnecté : réautoriser le connecteur), puis relier trust_guide et l'accueil à /pages/guide.
+- [ ] Ajouter le rappel L542-2 (obligatoire dans la publicité et la notice des détecteurs) sur les fiches détecteur et le pack, et dans les annonces si la place le permet.
