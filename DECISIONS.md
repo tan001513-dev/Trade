@@ -298,3 +298,24 @@ L'auteur dit lui-même qu'il saute la veille concurrentielle, le CPC, la validat
 **Constat :** les produits du quotidien sont la zone où Amazon et les marques chinoises vendent déjà en France près du prix chinois. Le conseil « produits autour de toi » y mène tout droit.
 
 La seule façon de garder la méthode est un sourcing au prix usine via un agent (CJ ou un agent privé), avec la règle : prix Shopping FR médian ≥ ~3 × coût d'achat.
+
+## D-26 — Option B : tri des produits maison (2026-12-20)
+- **Règle :** coût livré max = P × 0,657 − 0,25 − CPC ÷ CR, avec CR = 1 %.
+- **Coût livré :** usine $ × 0,9 × 1,6–2,0.
+- **Sources :** volumes et CPC Semrush FR (data/top100_scores.csv) ; prix FR et usine relevés par recherche web le 20/12.
+
+| Produit | Vol. | CPC $ | Prix génériques FR | P retenu | Coût max CR 1 % / 0,5 % | Usine | Coût livré | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| Platine vinyle | 40 500 | 0,20 | 59,98–135,99 € (FYDEE, Metronic, Muse, Lenco) | 90 € | 38,9 / 18,9 € | $19–37 (MOQ 100–500) | 27–67 € | CONDITIONNEL (pic à Noël, stab. 29 %) |
+| Pressothérapie | 22 200 | 0,77 | 99,99 € (Decathlon) à 189,99 € (Prime Fit King) | 140 € | 14,7 / négatif | $69–110 (1 pc), $76–89 en volume | 99–198 € | NON (et allégations santé risquées) |
+| Cadre photo numérique | 12 100 | 0,18 | 69,95–110 € | 80 € | 32,3 / 12,3 € | inconnu | inconnu | NON probable (stab. 16 %, Noël) |
+| Humidificateur | 33 100 | 0 | 26,90–26,99 € (Cecotec, Deerma), 110–120 € (Dreo, Solnan) | < 80 € | — | — | — | NON (panier trop bas) |
+| Brosse soufflante | 33 100 | 0,21 | Babyliss, Philips 42–55 € | < 80 € | — | — | — | NON (panier trop bas, marques) |
+| Interphone / visiophone sans fil | 8 100 | 0,17 | 39,90–109,90 € | 80 € | — | $71–87 (visiophone, D-15) | 114–175 € | NON |
+| Extracteur, nettoyeur vapeur, purificateur | — | — | voir D-25 | — | — | — | — | NON |
+
+- **Non chiffrés, NON probable (non vérifié) :**
+  - colis lourds : mini four, machine à pain ;
+  - panier < 80 € probable : cuiseur vapeur, machine sous vide, moulin à café, plaque induction.
+- **Bilan B : 0 GO, 1 CONDITIONNEL** (platine vinyle). Son profil est le même que celui du pack détecteur : génériques Amazon à 60–90 € avec avis, et le bas de la fourchette de coût passe tout juste.
+- **Décision proposée :** rester sur Signal Terre (le site est déjà prêt) en attendant le devis Tianxun ; la platine vinyle sert de réserve.
