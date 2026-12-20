@@ -174,3 +174,6 @@ Les pages Alibaba ne sont pas joignables depuis cet environnement (DNS refusé).
 
 **M6 — urne laiton (IndiaMART / TradeIndia / CJ, en anglais)**
 > Hello, French online shop here. We need adult cremation urns (brass or aluminium, 3–4 L, engraving optional). Please quote unit price for 12 and 50 pcs, delivered price to France (DDP), lead time, and whether you can ship single units from an EU warehouse within 5 days. Photos of the actual product please.
+
+**M7 — gilet de protection chien de chasse (Alibaba / Made-in-China, en anglais) — NE PAS ENVOYER sans accord de David**
+> Hello, French online shop. We look for hunting dog protective vests against wild boar: multi-layer puncture/cut-resistant fabric (aramid, UHMWPE or 1000D Cordura), belly and neck protection, high-visibility orange, sizes XS–XXL. Please send: (1) unit price for 1, 10, 50 pcs per size; (2) fabric spec and number of layers on belly/neck, any cut or puncture test report; (3) EU warehouse stock and delivery to France in 5 days, or DDP France price; (4) custom logo option and MOQ. Photos of the actual product please.

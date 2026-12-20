@@ -346,3 +346,20 @@ La seule façon de garder la méthode est un sourcing au prix usine via un agent
 | Loupe électronique (basse vision) | spécialistes basse vision, Kaufland (VEVOR 5" 258,99 €), marques 400–1 080 € | ≥ 259 € (générique) | 199 € | ~100 € (CPC 0,30 supposé) | inconnu (détail US ViSee 4,3" $149–161) | inconnu | À CHIFFRER, meilleur potentiel. Statut dispositif médical (CE/MDR) à vérifier. |
 | Porte poulailler automatique | animaleries (Zooplus, Zoomalia), Kerbl 94,90–197,59 € ; générique dès 39,99 € | 40–200 € | 99 € | ~40 € (CPC 0,25 supposé) | $6–7 (bas de gamme), $38–40, alu $56–70 | 55–72 € (milieu de gamme) | NON |
 | Extracteur de miel électrique 4 cadres | VEVOR 218,99–368,99 €, Lyson 549,90 € | 219–550 € | 279 € | 127 € (CPC 0,56 mesuré) | $114–149 | 164–268 € | NON (et colis encombrant) |
+
+## D-29 — Angles « chien » (2026-12-20)
+Recherche web du 20/12. Volumes Semrush seulement quand ils sont déjà en base ; sinon « inconnu » (compte sans unités).
+
+| Angle | Prix FR relevés | Qui vend | Verdict |
+|---|---|---|---|
+| **Chien de chasse : gilet anti-sanglier** | Decathlon Supertrack 99,99 € (113 avis) ; Canihunt 130–310 € ; Amazon : gilets néoprène ou fluo 8–22 € seulement, sans protection | Decathlon marketplace (Canihunt), Browning, armureries | **EXPLOITABLE, à chiffrer.** Usine inconnue. Marché : ~1 M chasseurs (OPCOEP 2025), 1 015 429 sangliers prélevés en 2025-26 (La France Agricole). Risques : saison sept.–fév. ; responsabilité (ne rien promettre au-delà des tests) ; marque Canihunt forte. |
+| Chien senior : chariot roulant | SucceBuy 45,99–47,99 € (Kaufland), VEVOR 117,99 €, Zolia 80–180 €, Walkin' Pets | VEVOR, marketplaces, animaleries | NON (génériques à 46 €) |
+| Toilettage à domicile : pulseur | générique 78,99 € (Amazon), VidaXL 115,99 € ; pros Phoenix/Pegase | Amazon, Zooplus | NON |
+| Lanceur de balle auto | Petopia 87,33 €, PetSafe 211,99 € | Zooplus, ManoMano | NON |
+| Clôture anti-fugue / GPS | Decathlon 135–200 €, PetSafe 508,99 €, Tractive (abonnement) | marques | NON (marques, abonnement, débat sur le collier électrique) |
+| Collier GPS chien | vol. 5 400, CPC 1,77 $ (Semrush) | Tractive, Garmin | NON (CPC, abonnement) |
+| Niche, cage, parc chiot | vol. 4 400 / 6 600 / 2 400 | — | NON (encombrant) |
+| Tondeuse chien pro | vol. 1 000, CPC 0,30 $ | Moser, Andis + génériques | NON probable (non vérifié) |
+| Éleveurs (mise bas, couveuse chiot) | non relevé | spécialistes | non vérifié ; petit marché pro |
+| Canicross / cani-VTT (barre vélo) | non relevé | spécialistes | non vérifié ; panier souvent < 80 € |
+| Caisse transport alu voiture | — | — | NON (lourd, encombrant) |
