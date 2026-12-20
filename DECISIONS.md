@@ -235,3 +235,12 @@ Détail et sources dans `fournisseurs.md`.
   - contact 2 : Nokta (programme revendeur) ;
   - écartés : vidaXL, VEVOR, BigBuy (abonnement ou marge impossible).
 - Aucun fournisseur trouvé ne publie à la fois un stock UE, un prix et du dropshipping pour un détecteur de sol. Option réaliste : petit stock en France, ce qui coûte du budget avant la pub.
+
+## D-21 · Nom et persona (2026-12-20, proposition)
+- Persona : `PERSONA.md`. Cible n° 1 : débutant prudent (≈ 20 760 recherches larges + 1 800 prix/comparatif + 1 140 ancrées enseigne). Cible n° 2 : cadeau enfant (590, CPC 0 $). Hors cible : location, or, « pro ».
+- Noms proposés par David :
+  - « Metal Slayer » déconseillé : SLAYER est une marque du groupe, 8 dépôts USPTO (statut UE inconnu), et le ton agressif ne colle pas au persona.
+  - « Metal Hunter » : aucune marque trouvée en recherche web rapide, mais nom générique, proche de Bounty Hunter (marque de détecteurs) et de « Treasure Hunter » (générique MD4030 vendu sur Shein).
+  - Recommandation : garder Signal Terre.
+  - Vérification à faire dans tous les cas : bases INPI et EUIPO, classes 9 et 35, plus disponibilité du domaine.
+- Semrush : le compte n'a plus d'unités API (réponse `no_api_units` du 2026-12-20). Aucune nouvelle requête possible sans recharge.
