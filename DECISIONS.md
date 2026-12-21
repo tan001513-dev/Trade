@@ -833,3 +833,9 @@ Source : Semrush, analyse groupée de 40 mots-clés, base France. 26 lignes avec
 - Termes de longue traîne (silencieuse, XL, grande taille, avec filtre, 160 cm) ≤ 40 : inutiles dans les titres.
 - **Suite D-51 (accord David)** : « Gamelle anti-éclaboussures pour chien » recréée en **BROUILLON** (angle maison d'abord, voiture en bonus), handle gamelle-anti-eclaboussures-chien, collections chien / eau / balade, prix 0,00 non défini. À activer après prix CJ UE + calcul D-34 + photos fournisseur + fiche ajustée au modèle réel.
 - Gilet : titre et description SEO enrichis avec « manteau rafraîchissant » (480/mois).
+
+### D-52 — Sac de transport chat retiré (décision David, 2026-12-21)
+- Produit **archivé** (pas supprimé : données gardées, invisible en boutique, réactivable). Raison : hors de l'angle hydratation + fraîcheur.
+- Tuile « Chat » de l'accueil : « Fontaines, tapis frais, sac de transport » → « Fontaines, filtres, tapis frais ».
+- Boutique : 12 produits actifs + 1 brouillon (gamelle anti-éclaboussures).
+- Question de David : boutique « transport » à la place ? Données déjà payées (Semrush FR, sommes de mots-clés) : sac de transport chat 4 400, sac transport chien 2 400, cage transport chat 1 900, caisse transport chien 1 900, poussette chat 1 300, harnais voiture chien 880, sac à dos chat 720 ≈ 13 500/mois, CPC 0,11–0,17 €. Concurrence, prix de vente et prix CJ : **inconnus**. Avis : ne pas changer maintenant (voir réponse du 21/12).
