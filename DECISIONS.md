@@ -848,3 +848,13 @@ Source : Semrush, analyse groupée de 40 mots-clés, base France. 26 lignes avec
 - Arrêt : groupe à 2 × M dépensés sans vente ; campagne à 150 € sans vente.
 - Bloquant : prix CJ, SIRET, boutique sauvegardée, pages légales, photos fournisseur, app Google & YouTube, Merchant Center.
 - Gourde renommée « Gourde pour chien avec bol intégré » (accord David) : « gourde pour chien » 2 400/mois contre « gourde chien balade » 10 (D-51). Titre SEO aligné ; adresse de la fiche inchangée (/products/gourde-chien-balade) pour ne casser aucun lien ; lien du kit balade mis à jour.
+
+## D-54 — Prix du marché des fontaines filtrantes (recherche web, 2026-12-21)
+Méthode : recherche web (sites des boutiques inaccessibles depuis la session : prix lus dans les extraits de recherche). Prix indicatifs, datés du relevé. Trafic des concurrents : inconnu (Semrush sans unités).
+- **Génériques plastique 2–2,5 L :** 18,99–23,99 € (Amazon), 19,99 € (Cdiscount, Leroy Merlin), 27,90 € (Terranimo).
+- **Marque Catit Pixi 2,5 L (plastique + inox) :** 30,99 € Zooplus, 33,99 € Zoomalia, 28,99 € Animalis, 39,90 € La Compagnie des Animaux (prix conseillé 56,99–59,99 €).
+- **Inox / sans fil :** Catit Flower inox 3 L 35,99 € ; UAMLY 3 L 45,59 € ; inox 3,2 L 55,59 € ; PetSafe 360° inox 3,8 L 59,99–72,99 € ; Bandit sans fil 79,95–79,99 €.
+- **Céramique :** Trixie Vital Flow dès 39,99 € ; Catit Pixi céramique 76,99 € ; PetSafe Avalon 2 L 87,99 € (4,5/83 avis).
+- **Boutiques indépendantes :** CatPur dès 44,99 € (livraison 7–12 j) ; Heureux Minous 2,5 L 49,90 € (épuisé) ; Happyminet céramique dès 49,90 € ; Amour de Chat 59,90–74,90 € ; Maxinimals inox 2,2 L 79,99 € (5–10 j ouvrés) ; Oscar et Plume céramique 94 € ; Griffe d'Amour 94,99 € ; Pour Toi Mon Chat 144,90 € ; avis (D-48) Miaustore 4,7/527, Câlins et Ronrons 4,7/300+.
+- **Filtres :** 2–4 € le filtre ; lot de 6 Catit Pixi 19,99 € (prix conseillé), OPurr 19,90 € ; lot de 3 ≈ 13–15 €.
+- **Conséquence :** notre fontaine plastique 2,5 L à 54,00 € est ~1,7 × le prix de la Catit Pixi de marque (30,99 €) et ~2,7 × les génériques : position faible sur Google Shopping, où les prix sont côte à côte. Les indépendants qui vendent cher vendent de l'inox ou de la céramique. Notre céramique à 64,90 € est dans la fourchette (49,90–94,99 €). Filtres à 19,90 € : alignés. Délai ≤ 5 j (UE) : avantage face aux boutiques à 7–12 j.
