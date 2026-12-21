@@ -171,3 +171,8 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] Domaine .fr
 - [ ] App Google & YouTube + Merchant Center + fiches gratuites
 - [ ] Recalcul des enchères avec les vrais coûts, puis lancement (clic David)
+
+## À recevoir de David (22/12)
+- [ ] Prix CJ (entrepôt UE, port France, délai, lien) : fontaine céramique, fontaine inox 2–3 L, fontaine plastique 2,5 L, gourde, tapis S, gamelle anti-éclaboussures
+- [ ] Captures Brandsearch : Miaustore, Câlins et Ronrons, CatPur (+ autres de la liste D-54) : CA/trafic estimé, prix et matière, pub Google/Meta, ancienneté
+- [ ] Ensuite : recalcul D-34, choix du produit principal (céramique ?), enchères, mise à jour CAMPAGNE-SHOPPING.md
