@@ -782,3 +782,9 @@ Retiré des fiches en ligne (et des titres/descriptions SEO) faute de fiche tech
 - fontaine céramique : compatibilité des filtres ;
 - kits : tailles du bandana, poids pour le tapis M, dimensions du tapis S, emballage cadeau, « guide des tailles ».
 Ces points sont autant de questions à ajouter au message fournisseur M9 : chaque réponse confirmée pourra être remise dans la fiche. FICHES-PRODUITS.md reste le brouillon d'origine ; la version en ligne fait foi.
+
+### D-49 ter — Images d'ambiance générées avec Kie AI (2026-12-21)
+- Connexion Kie AI par clé (proxy) ; solde avant 263,97 crédits, après 191,97 : **72 crédits pour 4 images** (18 / image, modèle nano-banana-pro, 2K). Source du tarif annoncé : page kie.ai/pricing + revue Bitdoze ; coût réel mesuré par le solde.
+- Images placées sur l'accueil (réglages thème : image principale, tuiles chat / chien, entretien). Les photos Commons restent dans les fichiers, non affichées.
+- Règle : IA uniquement pour l'ambiance. Aucune photo produit générée (Merchant Center : représentation trompeuse). Page « Crédits photos » : mention que ces images sont créées par IA et ne montrent pas les produits.
+- Possible ensuite : mise en scène des vraies photos fournisseur (image de référence), produit vérifié identique à l'objet livré.
