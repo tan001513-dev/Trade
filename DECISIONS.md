@@ -847,3 +847,4 @@ Source : Semrush, analyse groupée de 40 mots-clés, base France. 26 lignes avec
 - Seuils coût livré réel (avec marge de 20 %) à CR 1 % / 2 % : fontaine 11,02 / 20,19 € ; céramique 7,82 / 21,57 € ; kit chat 19,73 / 28,90 € ; gourde 3,42 / 8,42 €.
 - Arrêt : groupe à 2 × M dépensés sans vente ; campagne à 150 € sans vente.
 - Bloquant : prix CJ, SIRET, boutique sauvegardée, pages légales, photos fournisseur, app Google & YouTube, Merchant Center.
+- Gourde renommée « Gourde pour chien avec bol intégré » (accord David) : « gourde pour chien » 2 400/mois contre « gourde chien balade » 10 (D-51). Titre SEO aligné ; adresse de la fiche inchangée (/products/gourde-chien-balade) pour ne casser aucun lien ; lien du kit balade mis à jour.

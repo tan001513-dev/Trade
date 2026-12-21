@@ -9,7 +9,7 @@ Statut : **préparée, non lancée.** Aucun compte créé, aucun euro engagé. C
 | Fontaine à eau chat et chien 2,5 L + 3 filtres | 54,00 € | ~13 100 (fontaine à eau chat 6 600, fontaine chat 3 600, fontaine a eau pour chat 2 900) | 0,21–0,24 € | **Oui, produit principal** |
 | Fontaine à eau en céramique pour chat | 64,90 € | ~930 (720 + 210) | 0,33–0,37 € | Oui, groupe séparé |
 | Kit chat fraîcheur (fontaine + tapis S) | 69,90 € | pas de données (kit) | — | Oui, enchère basse : meilleur panier |
-| Gourde pour chien | 24,90 € | 2 400 | 0,12 € | **Test seulement** (marge mince, voir §2) |
+| Gourde pour chien avec bol intégré | 24,90 € | 2 400 | 0,12 € | **Test seulement** (marge mince, voir §2) |
 | Filtres x6 | 19,90 € | ~1 470 | 0,19–0,21 € | **Non** : non rentable en pub (voir §2). Vendus en rachat (e-mail, page fontaine) |
 | Gamelle pliable | 14,90 € | ~660 | 0,13–0,21 € | **Non** (non rentable en pub) |
 | Tapis, piscine, gilet, kits chien et balade, tapis de léchage | — | saison été | — | **Non avant mai** |
