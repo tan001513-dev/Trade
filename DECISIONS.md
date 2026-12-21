@@ -788,3 +788,4 @@ Ces points sont autant de questions à ajouter au message fournisseur M9 : chaqu
 - Images placées sur l'accueil (réglages thème : image principale, tuiles chat / chien, entretien). Les photos Commons restent dans les fichiers, non affichées.
 - Règle : IA uniquement pour l'ambiance. Aucune photo produit générée (Merchant Center : représentation trompeuse). Page « Crédits photos » : mention que ces images sont créées par IA et ne montrent pas les produits.
 - Possible ensuite : mise en scène des vraies photos fournisseur (image de référence), produit vérifié identique à l'objet livré.
+- Refaits à la demande de David : tuile chat (chat allongé), tuile chien (chien seul, cadré serré), bloc entretien (chat devant sa gamelle, eau versée). 3 × 18 = 54 crédits. Solde Kie : 137,97 crédits. Total images : 126 crédits.
