@@ -153,3 +153,9 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] David : sauvegarder la boutique dans un compte Shopify (sinon elle peut expirer), puis format de prix « 49,00 € » et langue FR dans l'admin
 - [ ] David : remplir les [CROCHETS] des pages légales (identité, SIRET, médiateur, IDU DEEE…)
 - [ ] Ouvrir chaque source citée dans le blog avant ouverture publique
+
+## D-50 — Gamelle voiture et prix
+- [ ] David : chercher sur CJ (connecté) « anti-spill dog water bowl » / « car dog water bowl », entrepôt UE, noter prix + port + délai
+- [ ] Calcul marge D-34 sur la gamelle voiture puis fixer le prix ; activer le brouillon
+- [ ] Vérifier la marge D-34 des 13 produits avec les nouveaux prix (+5 €) dès que les prix CJ sont connus
+- [ ] Décider du sac de transport chat (hors angle hydratation/fraîcheur)
