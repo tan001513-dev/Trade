@@ -790,3 +790,4 @@ Ces points sont autant de questions à ajouter au message fournisseur M9 : chaqu
 - Possible ensuite : mise en scène des vraies photos fournisseur (image de référence), produit vérifié identique à l'objet livré.
 - Refaits à la demande de David : tuile chat (chat allongé), tuile chien (chien seul, cadré serré), bloc entretien (chat devant sa gamelle, eau versée). 3 × 18 = 54 crédits. Solde Kie : 137,97 crédits. Total images : 126 crédits.
 - Image principale refaite : chat + chien qui boivent ensemble à une gamelle blanche (cible les deux publics dès le premier écran). 18 crédits. Solde Kie : 119,97. Total images accueil : 144 crédits.
+- Bandeau canicule : il n'avait pas d'image (aplat bleu). Ajout d'une image (chien couché à l'ombre d'un arbre, tiers droit) avec dégradé bleu à gauche pour la lisibilité du texte ; réglage thème « Image du bandeau canicule ». 18 crédits. Solde Kie : 101,97. Total images accueil : 162 crédits. Page « Crédits photos » mise à jour.
