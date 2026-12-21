@@ -769,3 +769,16 @@ Méthode : recherche web en excluant les marketplaces (Amazon, Cdiscount, Fnac, 
 **Contenu boutique :** 13 produits (prix D-47), 8 collections, menus Chat · Chien · Eau · Fraîcheur · Balade · Kits · Filtres. Pages légales (PAGES-LEGALES.md, champs [ENTRE CROCHETS] à remplir), blog « Conseils » (CONTENU-BLOG.md, 5 articles ; sources citées à ouvrir une par une avant mise en ligne publique : les agents n'ont pu lire que des extraits de recherche).
 
 **Manque :** photos produits (attendre visuels fournisseur ou échantillons), photos d'ambiance (agent images libres), mentions d'identité (SIRET, adresse…), format de prix « 49,00 € » (réglage boutique dans l'admin Shopify après sauvegarde).
+
+### D-49 bis — Fiches produits : retrait de tout ce qui n'est pas confirmé (2026-12-21, demande David « retire les tous »)
+Retiré des fiches en ligne (et des titres/descriptions SEO) faute de fiche technique fournisseur :
+- tapis de léchage : congélateur, ventouses, lave-vaisselle ;
+- sac chat : coussin amovible, ouverture dessus + côté, fermetures éclair, poids max ;
+- gourde : utilisation d'une main, légèreté, fermeture anti-fuite, contenance, lave-vaisselle, retour de l'eau non bue ;
+- gamelle pliable : mousqueton, lave-vaisselle, eau chaude ;
+- gilet : sac étanche, lavage à la main, durée d'humidité ;
+- tapis rafraîchissant : se plie / se roule ;
+- piscine : poids max par diamètre, épaisseur PVC, kit de réparation ;
+- fontaine céramique : compatibilité des filtres ;
+- kits : tailles du bandana, poids pour le tapis M, dimensions du tapis S, emballage cadeau, « guide des tailles ».
+Ces points sont autant de questions à ajouter au message fournisseur M9 : chaque réponse confirmée pourra être remise dans la fiche. FICHES-PRODUITS.md reste le brouillon d'origine ; la version en ligne fait foi.
