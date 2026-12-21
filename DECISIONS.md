@@ -799,3 +799,4 @@ Ces points sont autant de questions à ajouter au message fournisseur M9 : chaqu
 - Fiche « Kit chat fraîcheur » mise à jour : 69,90 € contre 83,90 € séparément (54,00 + 29,90) ; filtres 19,90 €.
 - Page Retours : la note interne « Note pour David … (à ne pas publier) » était affichée publiquement ; retirée de la page en ligne (elle reste dans PAGES-LEGALES.md).
 - **Gamelle anti-éclaboussures pour la voiture** créée en **BROUILLON** (invisible, prix 0,00 non défini), collections chien / eau / balade. Demande Google : **inconnue** (Semrush : plus d'unités API). Prix d'achat et stock UE : **inconnus** (CJ derrière connexion). À activer seulement après : modèle CJ choisi en entrepôt UE, prix d'achat + port, calcul D-34, photos fournisseur, fiche ajustée au modèle réel.
+- **Gamelle voiture supprimée** (décision David, 2026-12-21) : « gamelle anti renversement chien » 70/mois, « bol eau voiture chien » sans données (Semrush, D-46). Brouillon supprimé de la boutique.
