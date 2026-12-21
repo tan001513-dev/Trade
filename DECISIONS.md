@@ -839,3 +839,11 @@ Source : Semrush, analyse groupée de 40 mots-clés, base France. 26 lignes avec
 - Tuile « Chat » de l'accueil : « Fontaines, tapis frais, sac de transport » → « Fontaines, filtres, tapis frais ».
 - Boutique : 12 produits actifs + 1 brouillon (gamelle anti-éclaboussures).
 - Question de David : boutique « transport » à la place ? Données déjà payées (Semrush FR, sommes de mots-clés) : sac de transport chat 4 400, sac transport chien 2 400, cage transport chat 1 900, caisse transport chien 1 900, poussette chat 1 300, harnais voiture chien 880, sac à dos chat 720 ≈ 13 500/mois, CPC 0,11–0,17 €. Concurrence, prix de vente et prix CJ : **inconnus**. Avis : ne pas changer maintenant (voir réponse du 21/12).
+
+### D-53 — Lancement sur l'hydratation : campagne Shopping préparée (décision David, 2026-12-21)
+- Plan complet : CAMPAGNE-SHOPPING.md. Rien de créé ni payé.
+- Shopping standard, CPC manuel (eCPC retiré du Shopping en 2023, source Google Ads Developer Blog), 10 €/jour, test 4 semaines ≈ 280 € max.
+- Dans la pub : fontaine 2,5 L (principal), céramique, kit chat fraîcheur, gourde (test). Exclus : filtres et gamelle pliable (D-34 impossible à CR 1 %), produits fraîcheur jusqu'en mai.
+- Seuils coût livré réel (avec marge de 20 %) à CR 1 % / 2 % : fontaine 11,02 / 20,19 € ; céramique 7,82 / 21,57 € ; kit chat 19,73 / 28,90 € ; gourde 3,42 / 8,42 €.
+- Arrêt : groupe à 2 × M dépensés sans vente ; campagne à 150 € sans vente.
+- Bloquant : prix CJ, SIRET, boutique sauvegardée, pages légales, photos fournisseur, app Google & YouTube, Merchant Center.

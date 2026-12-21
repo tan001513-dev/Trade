@@ -160,3 +160,14 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] Calcul D-34 gamelle anti-éclaboussures (CPC 0,10–0,18 €), prix, activation du brouillon
 - [ ] Vérifier la marge D-34 des 13 produits avec les nouveaux prix (+5 €) dès que les prix CJ sont connus
 - [ ] Décider du sac de transport chat (hors angle hydratation/fraîcheur)
+
+## D-53 — Lancement Shopping hydratation (voir CAMPAGNE-SHOPPING.md §3)
+- [ ] David : prix CJ UE fontaine 2,5 L, céramique, gourde, tapis S
+- [ ] David : SIRET (micro-entreprise)
+- [ ] David : sauvegarder la boutique + abonnement Shopify
+- [ ] Pages légales complétées
+- [ ] Photos fournisseur sur les 4 fiches de la campagne
+- [ ] Livraison Shopify (France, ≤ 5 jours ouvrés)
+- [ ] Domaine .fr
+- [ ] App Google & YouTube + Merchant Center + fiches gratuites
+- [ ] Recalcul des enchères avec les vrais coûts, puis lancement (clic David)
