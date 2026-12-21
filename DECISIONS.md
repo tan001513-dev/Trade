@@ -800,3 +800,34 @@ Ces points sont autant de questions à ajouter au message fournisseur M9 : chaqu
 - Page Retours : la note interne « Note pour David … (à ne pas publier) » était affichée publiquement ; retirée de la page en ligne (elle reste dans PAGES-LEGALES.md).
 - **Gamelle anti-éclaboussures pour la voiture** créée en **BROUILLON** (invisible, prix 0,00 non défini), collections chien / eau / balade. Demande Google : **inconnue** (Semrush : plus d'unités API). Prix d'achat et stock UE : **inconnus** (CJ derrière connexion). À activer seulement après : modèle CJ choisi en entrepôt UE, prix d'achat + port, calcul D-34, photos fournisseur, fiche ajustée au modèle réel.
 - **Gamelle voiture supprimée** (décision David, 2026-12-21) : « gamelle anti renversement chien » 70/mois, « bol eau voiture chien » sans données (Semrush, D-46). Brouillon supprimé de la boutique.
+
+## D-51 — Volumes des produits de la boutique (capture de David, 03:56, 2026-12-21)
+Source : Semrush, analyse groupée de 40 mots-clés, base France. 26 lignes avec données ; 14 sans métriques (« pour afficher les métriques ») : gamelle voiture chien, gamelle flottante chien, gamelle eau voiture chien, bol anti eclaboussure chien, fontaine eau chat 2l, et (hors capture, probablement idem) recharge filtre, gilet grande taille, sac transport chat respirant / ventilé, gamelle silicone pliable, kit été chien, kit fraîcheur chien, kit chat été, accessoire été chien. Absence de la base = volume très faible probable (confiance ~70 %).
+
+| Mot-clé | Vol. | KD | CPC € |
+|---|---|---|---|
+| piscine chien | 5 400 | 22 | 0,14 |
+| fontaine a eau pour chat | 2 900 | 20 | 0,22 |
+| gourde pour chien | 2 400 | 18 | 0,00 |
+| fontaine ceramique chat | 720 | 16 | 0,33 |
+| filtre fontaine a eau chat | 590 | 21 | 0,21 |
+| gamelle anti eclaboussure | 590 | 20 | 0,10 |
+| manteau rafraichissant chien | 480 | 13 | 0,20 |
+| bassin pour chien | 210 | 17 | 0,10 |
+| gamelle anti debordement chien | 170 | 18 | 0,10 |
+| gamelle anti eclaboussure chien | 170 | 19 | 0,18 |
+| gamelle anti renversement | 140 | 12 | 0,13 |
+| gamelle de voyage chien | 110 | 11 | 0,21 |
+| piscine pour chien rigide | 90 | 15 | 0,10 |
+| gamelle pliable | 70 | 11 | 0,13 |
+| tapis rafraichissant chien xl | 40 | — | 0,00 |
+| fontaine chat silencieuse | 30 | — | 0,31 |
+| tapis rafraichissant chien grande taille | 30 | — | 0,00 |
+| filtre charbon / fontaine avec filtre / fontaine chat chien / gamelle chien voiture / gourde portable / piscine 160 cm | 20 chacun | — | — |
+| gourde chien balade | 10 | — | — |
+| abreuvoir voiture chien, gilet refroidissant chien | 0 | — | — |
+
+**Clusters par produit (sommes de mots-clés, recouvrements possibles) avec D-35 à D-46 :**
+- Tapis rafraîchissant ≈ 14 800–29 600 + 1 310 ; piscine ≈ 15 500 ; fontaine 2,5 L ≈ 13 100 ; sac transport chat 4 400 ; gourde 2 400 (×2 si « gourde pour chien » ≠ « gourde chien ») ; gilet 1 300 + manteau 480 = 1 780 ; filtres 880 + 590 = 1 470 ; tapis de léchage ≈ 1 430 ; **fontaine céramique 210 + 720 = 930 (limite)** ; **gamelle pliable / voyage ≈ 660 (complément)** ; kits : pas de données.
+- **Gamelle anti-éclaboussures (usage maison) ≈ 1 140** (590 + 170 + 170 + 140 + 70) alors que l'angle voiture est nul (≤ 20). Le produit supprimé à 12 h passe donc le seuil sous l'angle « maison ». Prix d'achat et marge D-34 : inconnus.
+- Termes de longue traîne (silencieuse, XL, grande taille, avec filtre, 160 cm) ≤ 40 : inutiles dans les titres.
