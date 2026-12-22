@@ -1006,3 +1006,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Connexion Shopify passée de Signal Terre à Goutello. Forfait affiché : Basic. Boutique sans mot de passe au moment du contrôle.
 - Le port vient du marché France, pas du profil d'expédition. Son seuil gratuit était resté à 65 € : le pack (64,80 €) payait 7,99 €. Passé à 60 €.
 - Français ajouté ; l'anglais reste la langue par défaut, à changer dans l'administration.
+
+## D-79 — Demande vérifiée sur Semrush (captures de David, France, 22/12)
+- Fontaine : « fontaine a eau chat » 27 100/mois, « fontaine à eau pour chat » 8 100, « fontaine à eau chat » 6 600 (CPC 0,21 €), « fontaine chat » 3 600 (0,24 €), « fontaine a eau pour chat » 2 900 (0,22 €). Variantes possibles des mêmes recherches : ne pas additionner.
+- Précis : « fontaine chat inox » 260 (0,26 €), « fontaine à eau chat inox » 170 (0,24 €), « silencieuse » 210 (0,19 €), « céramique » 1 000. « Fleur » absent des lignes visibles (tri par volume, coupé à 90).
+- Filtres : 880 et 260. Distributeur : « distributeur de croquettes pour chat » 9 900, « distributeur croquettes chat » 5 400 (0,20 €).
+- Densité de concurrence publicitaire 1,00 (maximum). Pic saisonnier net au 8e mois affiché sur 12 (été probable).
+- Conclusion : demande validée ; rentabilité non validée (coût livré inconnu).
