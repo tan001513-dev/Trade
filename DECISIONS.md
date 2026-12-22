@@ -904,3 +904,9 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Redirections vers /collections/all pour tapis, gourde, piscine (liens des 4 articles chaleur).
 - À corriger avant ouverture : pages Livraison, CGV, Confidentialité annoncent un entrepôt UE et (Livraison) 5 jours max.
 - CAMPAGNE-SHOPPING.md est périmé : à refaire avec le coût réel de la fontaine.
+
+## D-61 — Boutique centrée sur la fontaine (décision David, 2026-12-22)
+- La fontaine inox est le produit principal ; filtres (et distributeur plus tard) autour. Même boutique transformée, pas de seconde boutique.
+- Accueil réécrit : achat direct de la fontaine en haut, texte adressé au propriétaire, chat / chien, 4 faits, filtres, questions. Fiche fontaine : rappel des filtres.
+- Automatique : la 1re photo de la fiche remplace l'image d'ambiance en haut de l'accueil ; un produit actif ajouté à « Nos essentiels » apparaît dans « Autour de la fontaine ».
+- À vérifier sur l'échantillon : bruit, reste d'eau en cas de coupure, filtre fourni, entretien (textes de la FAQ).
