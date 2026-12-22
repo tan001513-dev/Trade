@@ -954,3 +954,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Vidéo en boucle (4,5 s) : le chat entre, laisse derrière lui l'écho gris de sa silhouette, boit. Kling 2.5 turbo ; effet ajouté par nous (pas de particules, demande de David) ; `media/chat-marche-fontaine.mp4/.webp`.
 - Textes qui touchent le propriétaire (attente, eau stagnante, absence), sans allégation de santé (D-65 maintenu).
 - Image des filtres remplacée par un schéma animé : la forme réelle du filtre est inconnue. Photo réelle à mettre quand le fournisseur l'envoie.
+
+## D-69 — Pack fontaine + 6 filtres, livraison offerte (David, 2026-12-22)
+- Pack = les deux articles ajoutés ensemble, 79,80 €. Livraison gratuite dès 65 € déjà réglée dans Shopify (sinon 7,99 €) : fontaine seule 59,90 € payante, pack gratuit. Si un prix ou le seuil change, revoir les textes (`pack.*`, page Livraison).
+- « Retours 14 jours » retiré du bandeau et de l'accueil. Conservé sur Retours et CGV : information obligatoire (droit de rétractation, Code de la consommation L221-5 et L221-18).
+- Page Livraison : fausse mention « entrepôt UE, aucun frais de douane » retirée, à compléter avec le fournisseur. Tarif « Express » 10,99 € actif dans Shopify : à supprimer si le fournisseur n'a pas d'envoi rapide.
