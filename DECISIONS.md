@@ -991,3 +991,6 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ## D-74 — Page produit réorganisée, vraie fleur sur les images du chat (22/12)
 - David trouve la page produit trop vide. Désormais : une grande photo qui défile (flèches + miniatures), achat et points clés à côté, le reste en pleine largeur dessous.
 - Chat couché refait avec la JS-36 et en ligne. Vidéo du haut de page : en cours de calcul chez Kie.
+
+## D-75 — Couleurs du site (22/12)
+- David trouve le site trop blanc, et refuse le beige. Fond bleu d'eau #E6F0F3, zones #C8DEE4, encadrés blancs, pied de page #173F4C.
