@@ -967,3 +967,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Microplastiques chez le chat : particules suspectes chez 18 chats sur 24, effet inconnu (PMC9367336).
 - Eau dure et calculs : pas de preuve. Eau du robinet potable = convient au chat. Ne pas écrire que l'eau non filtrée rend malade.
 - Section « Ce qu'il y a vraiment dans son eau » ajoutée à l'accueil. Charbon à ajouter dès confirmation écrite.
+
+## D-71 — Prix : fontaine 50 €, filtres x6 15 € (David, 2026-12-22)
+- Pack = 65,00 €, pile au seuil de livraison offerte (65 €). Un prix en 49,90 / 14,90 (64,80 €) ferait perdre la gratuité. Aucun prix barré.
+- Coût livré réel max (D-34, CPC 0,25 €, marge 20 %), CR 1 % / 2 % : fontaine seule 6,33 / 16,75 € (avant 11,75 / 22,17) ; pack 14,55 / 24,96 € (avant 22,65 / 33,07). Port de 7,99 € payé par le client sur la fontaine seule non compté.
+- Coût fournisseur livré en France : inconnu. À demander avant toute pub.
