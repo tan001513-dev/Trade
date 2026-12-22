@@ -1038,3 +1038,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Le seuil de 10 000/mois s'entend déclinaisons comprises (somme des requêtes du même produit), pas sur un seul mot-clé. Corrige D-83.
 - Comptage : même produit et intention d'achat seulement ; hors marques, notices, « gratuit », DIY ; variantes d'accent ou d'ordre des mots comptées une fois (la plus forte).
 - Premier passage : mot principal ≥ 2 000, puis relevé des déclinaisons. LISTE-100-PISTES.md redevient utilisable.
+
+## D-85 — Tri des 100 pistes (captures Semrush de David, 23/12)
+- 40 pistes ≥ 2 000/mois avec CPC ≤ 0,70 (data/semrush/capture_100_pistes_2026-12-23.csv). 8 dépassent 10 000 sur le seul mot principal.
+- Prix relevés par recherche web (indicatifs). Éliminés : applique sans fil (Action 5,95 €), brise-vue (Truffaut 11,23 €). Rideau thermique tendu (32,99–52,40 € pour un minimum de 33 à 65 €).
+- Restent 3 : sacoche vélo (5 400 ; 0,11 €), table puzzle + tapis (4 400 + 2 900 ; 0,09 €), horloge murale (14 800 ; 0,18 €).
+- Coût livré max (D-34, conversion 1 %) : sacoche à 59,90 € → 23,4 € ; table puzzle à 89,90 € → 41,5 € ; horloge à 49,90 € → 12,1 €.
+- Prochaine étape : déclinaisons dans Keyword Magic Tool, puis concurrents et prix fournisseur livré.
