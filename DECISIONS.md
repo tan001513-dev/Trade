@@ -980,3 +980,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - 4 photos produit faites par IA d'après la photo du fournisseur (`fontaines/js36.jpg`, fichiers `media/produit-*.jpg`). À remplacer ou à vérifier avec l'échantillon. Google Merchant Center demande de garder la métadonnée signalant une image créée par IA.
 - La fleur des images du chat (accueil) vient de l'ancienne vignette floue : à refaire avec la vraie fleur.
 - Vue démontée : pas publiée, la vignette du fournisseur est trop petite pour connaître les pièces internes.
+
+## D-73 — Fiche fabricant JS (captures David, 2026-12-22)
+- Annonce Alibaba 1601725949330 (gamme JS, photos du modèle à robinet) : inox 304, 3,2 L, 22,5 × 10,5 cm, 0,8 kg, boîte 23 × 23 × 13 cm, moins de 25 dB, CE/FCC/RoHS annoncés, « dishwasher safe ». Fourni : fontaine, chargeur, 1 filtre, pompe, notice. Boîte neutre en anglais.
+- Filtre : tampon oblong **au charbon actif** (« remove bad taste and odor, filter hair and dirt ») + mousse autour de la pompe. Textes du site mis à jour, attribués au fabricant pour le bruit et le lave-vaisselle. Toujours rien sur les microplastiques.
+- À CONFIRMER pour le JS-36 : même filtre et où il se loge (le modèle à robinet a une fente dans le plateau, invisible sur la photo du JS-36) ; matière de la fleur ; nombre de filtres (tableau 1, photo 3) ; certificats CE/RoHS en PDF ; notice en français.
+- ALERTE délai : livraison standard Alibaba affichée **du 31 déc. au 18 janv.**, soit 9 à 27 jours, contre 7–8 acceptés par David.
+- Images : vue démontée légendée et lot de 6 filtres. Le plateau à trou central est déduit de la photo JS-36.
