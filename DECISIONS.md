@@ -917,3 +917,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Clapotis : clapotis.fr et .com pris (RDAP).
 - Candidat : **Moustao** (moustache + eau), .fr et .com libres au 22/12 (RDAP 404). Réserve : Gouttelo, .fr et .com libres. INPI non vérifié (le site bloque l'accès automatique) : à faire par David.
 - Modèle recommandé : fontaine inox ovale, un seul bec, fenêtre ronde de niveau d'eau (capture de David, 3e ligne, 3e vignette ; référence à relever). Un seul modèle au lancement.
+
+## D-63 — Nom Goutello et logo (choix de David, 2026-12-22)
+- Nom : **Goutello** (orthographe de David). goutello.fr et .com libres au 22/12 (RDAP 404) ; gouttelo.* et gouttello.* aussi ; goutelo.fr/.com pris. Aucune boutique ni marque trouvée en recherche web ; homonyme proche : organisation « La Goutelo » (Auzat). INPI à vérifier par David.
+- Logo : goutte avec museau, texte en Fraunces, bleu #2D6B7F. Fichiers dans `logo/` (SVG, blanc, icône, PNG). En place sur le thème (en-tête, icône d'onglet).
+- Fontaine : fenêtre de niveau d'eau obligatoire (David). Modèle pas encore choisi ; 4 options proposées, préférence pour la ronde à fenêtre verticale (ligne 1, vignette 2).
