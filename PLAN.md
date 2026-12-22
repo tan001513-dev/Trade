@@ -182,3 +182,12 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] David : volumes Semrush anti-glouton / distributeur
 - [x] Dropshipping pur, ~8 jours acceptés (D-56)
 - [ ] David : commande test à son adresse (délai, port, douane)
+
+## D-60 — Boutique à 3 produits
+- [x] Archivage, fiche fontaine inox, filtres, menu, accueil
+- [ ] David : réponse fournisseur fontaine + filtres (coût, port, délai) et photos
+- [ ] David : modèle de distributeur + coût livré
+- [ ] Activer le distributeur (fiche, prix, menu, accueil)
+- [ ] Corriger Livraison / CGV / Confidentialité (origine et délai)
+- [ ] Articles chaleur : retirer les liens produits ou masquer
+- [ ] Refaire CAMPAGNE-SHOPPING.md

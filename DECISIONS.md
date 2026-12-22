@@ -893,3 +893,14 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ### D-59 — Produits refusés par David (2026-12-22)
 - Refusés : gamelle anti-éclaboussures (brouillon à supprimer de la boutique), insert silicone, gamelle anti-glouton (lecture de son message, à confirmer pour la gamelle inox). Distributeur déjà écarté (D-58).
 - Gamme restante : fontaine inox, filtres compatibles, tapis de gamelle. Lot envisagé : fontaine + filtres + tapis à 69,90 €.
+
+## D-60 — Boutique réduite à 3 produits (décision David, 2026-12-22)
+- Gamme : fontaine, filtres, distributeur automatique de croquettes. Le tapis de gamelle et le lot de D-59 sont abandonnés.
+- Archivés (récupérables) : céramique, tapis rafraîchissant, gilet, piscine, gourde, gamelle pliable, tapis de léchage, 3 kits.
+- Fontaine 2,5 L plastique → **inox 3,2 L, 59,90 €** (handle fontaine-eau-chat-chien-inox, redirection depuis l'ancien). Contenu : seulement les données de la fiche Alibaba. Filtres : 19,90 €, texte adapté ; compatibilité à confirmer.
+- Distributeur : créé en **brouillon** (gid 16188490580351, prix 0) faute de modèle et de prix fournisseur. Remplace le NON de D-58.
+  Coût livré réel max (CPC 0,20, CR 1 % / 2 %) : 49,90 € → 10,45 / 18,78 € ; 79,90 € → 26,87 / 35,20 €. Achat relevé 23–33 $ hors port.
+- Menu : Fontaine, Filtres, Conseils. Accueil : bloc Eau/Fraîcheur/Balade retiré, bandeau canicule → guide déshydratation du chat.
+- Redirections vers /collections/all pour tapis, gourde, piscine (liens des 4 articles chaleur).
+- À corriger avant ouverture : pages Livraison, CGV, Confidentialité annoncent un entrepôt UE et (Livraison) 5 jours max.
+- CAMPAGNE-SHOPPING.md est périmé : à refaire avec le coût réel de la fontaine.
