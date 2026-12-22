@@ -938,3 +938,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Filtre : seulement poils, miettes, poussières. Chlore, goût, calcaire : à n'écrire qu'après composition confirmée par le fournisseur (le charbon réduit chlore et goût, il ne retire pas les bactéries : CDC).
 - Lave-vaisselle : l'inox le supporte sur plusieurs modèles concurrents (cuve oui, pompe et filtre non). Pour notre modèle : **inconnu**, à demander au fournisseur (fenêtre, joint, LED).
 - Fréquence du filtre « 2 à 4 semaines » : provisoire, à aligner sur la notice (une marque concurrente dit 1 à 2 semaines).
+
+## D-66 — Microplastiques : pas d'allégation sur le filtre (2026-12-22)
+- Des filtres de cuisine testés en laboratoire en retiennent (Cherian 2023, PMC10054062 : 78–86 % des fragments de PVC, 94–100 % de PET pour les modèles à membrane ; particules de 30 à 1 000 µm). Aucun test trouvé sur un filtre de fontaine pour animaux.
+- Sur le site : « L'eau repose dans du métal » (cuve inox). « Élimine les microplastiques » seulement avec un rapport de laboratoire sur NOTRE filtre.
