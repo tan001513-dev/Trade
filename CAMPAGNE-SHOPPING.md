@@ -41,7 +41,7 @@ Lecture : si CJ donne une fontaine livrée à 15 €, elle n'est rentable que si
 | 3 | Sauvegarder la boutique sur ton compte Shopify, choisir l'abonnement | David | abonnement Shopify (montant à lire sur la page tarifs) |
 | 4 | Remplir les [PLACEHOLDERS] des pages légales (nom, SIRET, adresse, e-mail, adresse de retour) | David + moi | 0 € |
 | 5 | Photos fournisseur sur chaque fiche de la campagne (au moins 1 par produit, fond clair, sans logo ni texte ajouté) | David envoie, je les pose | 0 € |
-| 6 | Livraison dans Shopify : zone France, tarif, délai ≤ 5 jours ouvrés (correspond à l'entrepôt UE) | moi, après tes chiffres | 0 € |
+| 6 | Livraison dans Shopify : zone France, tarif, délai réel du fournisseur, mesuré par commande test (D-56) | moi, après tes chiffres | 0 € |
 | 7 | Domaine propre (.fr) relié à la boutique | David | ~10 €/an (ordre de grandeur) |
 | 8 | Application « Google & YouTube » dans Shopify : crée/relie Merchant Center et Google Ads, envoie le flux, installe le suivi des conversions | David (connexion Google) | 0 € |
 | 9 | Merchant Center : vérifier le site, renseigner livraison et retours, activer les **fiches gratuites** | David, je te guide | 0 € |

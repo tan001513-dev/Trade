@@ -167,7 +167,7 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] David : sauvegarder la boutique + abonnement Shopify
 - [ ] Pages légales complétées
 - [ ] Photos fournisseur sur les 4 fiches de la campagne
-- [ ] Livraison Shopify (France, ≤ 5 jours ouvrés)
+- [ ] Livraison Shopify (France, délai réel mesuré, D-56)
 - [ ] Domaine .fr
 - [ ] App Google & YouTube + Merchant Center + fiches gratuites
 - [ ] Recalcul des enchères avec les vrais coûts, puis lancement (clic David)
@@ -180,4 +180,5 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 ## D-55 — Fontaine inox et gamme repas
 - [ ] David : questions au fournisseur Juyang (stock UE, CE, contact alimentaire, port, filtres) puis échantillon
 - [ ] David : volumes Semrush anti-glouton / distributeur
-- [ ] Décider : petit stock en France/UE ou fournisseur UE
+- [x] Dropshipping pur, ~8 jours acceptés (D-56)
+- [ ] David : commande test à son adresse (délai, port, douane)

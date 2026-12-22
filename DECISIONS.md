@@ -864,3 +864,9 @@ Méthode : recherche web (sites des boutiques inaccessibles depuis la session : 
 - Avec TVA import 20 % : 11,84 € hors port, droits et envoi au client (inconnus). Départ Chine : incompatible avec la règle stock UE / ≤ 5 jours en envoi direct ; possible seulement avec un petit stock en France/UE. Non décidé.
 - Seuils coût livré réel (CPC 0,22 €, marge 20 %) CR 1 % / 2 % : 59,90 € → 14,25 / 23,42 € ; 69,90 € → 19,73 / 28,90 €.
 - Idée David : gamelles anti-glouton et distributeur automatique, même style inox. Demande non mesurée. Avis : anti-glouton d'abord, distributeur plus tard (SAV, panne = animal non nourri).
+
+### D-56 — Délai assoupli, dropshipping pur (décision David, 2026-12-22)
+- La règle « stock UE, ≤ 5 jours » est remplacée par **~8 jours acceptés**, en dropshipping (option DSers vue par David sur Alibaba). Pas de stock chez David.
+- Écart constaté : la fiche Alibaba annonce 31/12–18/01 pour une commande du 22/12, soit **9 à 27 jours**. Le délai de 8 jours n'est pas confirmé.
+- À confirmer avant GO : port à l'unité hors 1re commande, TVA/droits payés d'avance (DDP), délai réel, responsable UE (GPSR), certificats CE.
+- CAMPAGNE-SHOPPING.md : la mention « ≤ 5 jours » est caduque ; afficher le délai réel une fois mesuré.
