@@ -1001,3 +1001,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ## D-77 — Mise en avant du modèle, sans « inédit » (22/12)
 - David veut insister sur un modèle inédit. Faux et risqué (catalogue Alibaba, revendable par tous) : remplacé par ce qui se voit et se prouve, la fleur et la fenêtre sur la même fontaine. Grande section sur l'accueil et accroche de la fiche.
 - Prix au format « 49,90 € » dans le thème ; lien de confidentialité vers la page française.
+
+## D-78 — Boutique enregistrée sur le compte de David (22/12)
+- Connexion Shopify passée de Signal Terre à Goutello. Forfait affiché : Basic. Boutique sans mot de passe au moment du contrôle.
+- Le port vient du marché France, pas du profil d'expédition. Son seuil gratuit était resté à 65 € : le pack (64,80 €) payait 7,99 €. Passé à 60 €.
+- Français ajouté ; l'anglais reste la langue par défaut, à changer dans l'administration.
