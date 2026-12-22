@@ -879,3 +879,13 @@ Source : Semrush, analyse groupée de 13 mots-clés, base France. Volume (CPC �
 - tapis gamelle chien 720 (0,15) ; gamelle inox chien 320 (0,18) ; gamelle inox chat 260 (0,16)
 - Tendances stables sur l'année (lecture visuelle). Sommes de mots-clés, recouvrements possibles.
 - Avis : anti-glouton entre dans la gamme (demande > fontaine), vendue surtout en lot car petit panier ; « inox » n'est pas un mot recherché pour elle. Distributeur : demande réelle, après la fontaine.
+
+## D-58 — Sourcing gamme repas (recherche web, 2026-12-22)
+Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souvent avec minimum de commande. Prix à l'unité livré France : **inconnu** partout. Aucun stock UE trouvé.
+- Gamelle inox anti-glouton : 1,50–1,70 $ (100 pièces, Hangzhou Angel Home). Insert silicone seul : 2,24 $ dès 2 pièces (Shenzhen Jyc).
+- Filtres 3,2 L : lot 16 filtres + 16 mousses 4,33 $ (AliExpress, 3 000+ vendus) ; compatibilité avec la fontaine choisie à vérifier.
+- Gamelle inox flottante anti-éclaboussures 3 L : 5,60 $ dès 20 pièces (Chaozhou Nicety, annonce ancienne) ; AliExpress à l'unité ~12,49 $.
+- Tapis silicone à rebord : 0,55–1,20 $ (50 pièces) ; 24 × 16 pouces 6,50–10 $ (500 pièces).
+- Distributeur 3,5–4 L bol inox : 23–33 $ hors port, contre Zolia 39,99 € en France → NON.
+- Prix FR gamelle inox anti-glouton : Zolia 6,69 € (Zoomalia), Pet Planet 23,99 € (Zooplus).
+- **Correction D-57 :** lot fontaine + gamelle à 79,90 € trop cher (équivalent ~62 € ailleurs : 55,59 + 6,69). Viser 69,90 € : coût livré max 17,23 / 27,64 € (CR 1 % / 2 %, CPC 0,25). Gamelle seule : pas de pub.
