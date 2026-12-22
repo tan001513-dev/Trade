@@ -972,3 +972,11 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Pack = 65,00 €, pile au seuil de livraison offerte (65 €). Un prix en 49,90 / 14,90 (64,80 €) ferait perdre la gratuité. Aucun prix barré.
 - Coût livré réel max (D-34, CPC 0,25 €, marge 20 %), CR 1 % / 2 % : fontaine seule 6,33 / 16,75 € (avant 11,75 / 22,17) ; pack 14,55 / 24,96 € (avant 22,65 / 33,07). Port de 7,99 € payé par le client sur la fontaine seule non compté.
 - Coût fournisseur livré en France : inconnu. À demander avant toute pub.
+
+## D-72 — Prix 49,90 / 14,90 €, seuil 60 €, photos produit JS-36 (David, 2026-12-22)
+- Remplace les prix de D-71. Pack 64,80 €. Livraison : 7,99 € jusqu'à 59,99 €, offerte dès 60 €. Coût livré réel max CR 1 % / 2 % : seule 6,28 / 16,70 € ; pack 14,44 / 24,85 €.
+- À VÉRIFIER : Shopify avertit que la boutique peut utiliser les tarifs réglés par « Marchés » ; accès refusé d'ici. Tester le pack au paiement une fois la boutique enregistrée.
+- Modèle = **JS-36 Argent**, prise Euro, 9,87 € pièce de 1 à 499 (capture David, promo -13 % jusqu'au 31/12, prix normal 11,34 €). Transport et taxes en plus : inconnus.
+- 4 photos produit faites par IA d'après la photo du fournisseur (`fontaines/js36.jpg`, fichiers `media/produit-*.jpg`). À remplacer ou à vérifier avec l'échantillon. Google Merchant Center demande de garder la métadonnée signalant une image créée par IA.
+- La fleur des images du chat (accueil) vient de l'ancienne vignette floue : à refaire avec la vraie fleur.
+- Vue démontée : pas publiée, la vignette du fournisseur est trop petite pour connaître les pièces internes.
