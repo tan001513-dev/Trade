@@ -1028,3 +1028,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Déclencheur : deux boutiques similaires à 0 de trafic (Source Féline, 2 semaines ; Chat d'Honneur, 3 semaines). Signal trop jeune pour conclure sur la demande ; il montre surtout que le concept se copie vite.
 - Goutello reste en l'état, rien de supprimé. 100 nouvelles pistes, jamais mesurées, dans LISTE-100-PISTES.md.
 - Tri prévu : volume ≥ 2 000, CPC ≤ 0,35 €, puis prix de vente face aux génériques, coût livré, concurrents de plus d'un an.
+
+## D-83 — Critères de David pour le nouveau tri (22/12)
+- Volume ≥ 10 000/mois ; CPC ≤ 0,70 ; demande stable ou pic à venir. Remplace le tri de D-82.
+- Condition de prix ajoutée (règle D-34, coût livré = 25 % du prix) : prix minimum à 1 % / 2 % de conversion = 57/29 € (CPC 0,20), 99/50 € (0,35), 141/71 € (0,50), 197/99 € (0,70).
+- 108 mots-clés déjà mesurés passent volume + CPC ; la plupart restent écartés (lourds, marques, saisonniers). À revoir au prix réel : sac de couchage, handpan, couteau japonais, massicot, casque anti-bruit, lampe frontale.
