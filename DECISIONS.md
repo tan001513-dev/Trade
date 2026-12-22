@@ -1013,3 +1013,13 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Filtres : 880 et 260. Distributeur : « distributeur de croquettes pour chat » 9 900, « distributeur croquettes chat » 5 400 (0,20 €).
 - Densité de concurrence publicitaire 1,00 (maximum). Pic saisonnier net au 8e mois affiché sur 12 (été probable).
 - Conclusion : demande validée ; rentabilité non validée (coût livré inconnu).
+
+## D-80 — Enchères Google Ads au lancement (22/12)
+- Shopping standard, CPC manuel, 10 €/jour. 50 €/jour pendant 7 jours = 350 €, soit 50 à 70 % du budget total (500–700 €) : refusé au départ.
+- Repère au CPC de 0,25 € : 10 €/jour ≈ 40 clics/jour. Arrêt et diagnostic à 150 € sans vente (≈ 600 clics).
+- Hausse du budget seulement si le coût pub par vente reste sous la marge par vente. Pas de lancement avant coût livré, échantillon et paiement en place.
+
+## D-81 — SEO de base (22/12)
+- Guide publié : /blogs/conseils/choisir-fontaine-a-eau-chat. Catégories Shopify renseignées (fontaine : Fontaines d'eau ; filtres : Gamelles, mangeoires et abreuvoirs). Méta-descriptions de Livraison, Retours, Contact.
+- Thème : titre et description Google de l'accueil, nom Goutello à la place de « My Store », lien vers le guide. En attente de publication.
+- Reste : domaine propre, Search Console, français par défaut, marque produit encore « My Store ».
