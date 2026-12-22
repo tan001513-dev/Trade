@@ -889,3 +889,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Distributeur 3,5–4 L bol inox : 23–33 $ hors port, contre Zolia 39,99 € en France → NON.
 - Prix FR gamelle inox anti-glouton : Zolia 6,69 € (Zoomalia), Pet Planet 23,99 € (Zooplus).
 - **Correction D-57 :** lot fontaine + gamelle à 79,90 € trop cher (équivalent ~62 € ailleurs : 55,59 + 6,69). Viser 69,90 € : coût livré max 17,23 / 27,64 € (CR 1 % / 2 %, CPC 0,25). Gamelle seule : pas de pub.
+
+### D-59 — Produits refusés par David (2026-12-22)
+- Refusés : gamelle anti-éclaboussures (brouillon à supprimer de la boutique), insert silicone, gamelle anti-glouton (lecture de son message, à confirmer pour la gamelle inox). Distributeur déjà écarté (D-58).
+- Gamme restante : fontaine inox, filtres compatibles, tapis de gamelle. Lot envisagé : fontaine + filtres + tapis à 69,90 €.

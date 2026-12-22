@@ -156,8 +156,8 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 
 ## D-50 — Gamelle voiture et prix
 - [x] Gamelle voiture : angle voiture abandonné (≤ 20/mois)
-- [ ] David : CJ connecté, « anti-spill dog bowl », entrepôt UE : prix + port + délai
-- [ ] Calcul D-34 gamelle anti-éclaboussures (CPC 0,10–0,18 €), prix, activation du brouillon
+- [x] Recherche « anti-spill dog bowl » : abandonnée (D-59)
+- [x] Gamelle anti-éclaboussures : refusée par David (D-59)
 - [ ] Vérifier la marge D-34 des 13 produits avec les nouveaux prix (+5 €) dès que les prix CJ sont connus
 - [ ] Décider du sac de transport chat (hors angle hydratation/fraîcheur)
 
