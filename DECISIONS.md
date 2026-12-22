@@ -995,5 +995,5 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ## D-75 — Couleurs du site (22/12)
 - David trouve le site trop blanc, et refuse le beige. Fond bleu d'eau #E6F0F3, zones #C8DEE4, encadrés blancs, pied de page #173F4C.
 
-## D-76 — Vidéo du haut de page avec la vraie JS-36 (22/12)
-- Même scène, fontaine à fleur JS-36, traînée grise de la silhouette, 24 images/s. Fichiers : media/chat-js36-boucle.webp, .mp4, chat-js36-affiche.jpg.
+## D-76 — Vidéo du haut de page : ancienne vidéo, vraie fleur (22/12)
+- David préfère l'ancien chat à une nouvelle vidéo générée. Seule la fleur est remplacée, image par image, par celle de la JS-36. Fichiers : media/chat-fleur-boucle.webp, .mp4, chat-fleur-affiche.jpg.
