@@ -997,3 +997,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 
 ## D-76 — Vidéo du haut de page : ancienne vidéo, vraie fleur (22/12)
 - David préfère l'ancien chat à une nouvelle vidéo générée. Seule la fleur est remplacée, image par image, par celle de la JS-36. Fichiers : media/chat-fleur-boucle.webp, .mp4, chat-fleur-affiche.jpg.
+
+## D-77 — Mise en avant du modèle, sans « inédit » (22/12)
+- David veut insister sur un modèle inédit. Faux et risqué (catalogue Alibaba, revendable par tous) : remplacé par ce qui se voit et se prouve, la fleur et la fenêtre sur la même fontaine. Grande section sur l'accueil et accroche de la fiche.
+- Prix au format « 49,90 € » dans le thème ; lien de confidentialité vers la page française.
