@@ -930,3 +930,11 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Animation : 5 s en boucle, chat au robinet, Kling 2.5 Turbo via Kie AI, 63 crédits (solde 38,97). Fichiers dans `media/`. En ligne en WebP animé (1,6 Mo) car une boutique non enregistrée refuse les vidéos ; à remplacer par le MP4 (0,9 Mo) après enregistrement (réglage « Vidéo principale de l'accueil »).
 - Fiche fontaine : titre et adresse sans « chien » (fontaine-eau-chat-inox, redirection). Articles chien, lapin et guide canicule dépubliés, redirigés.
 - Correction : le distributeur était resté ACTIF à 0 € depuis sa création ; repassé en brouillon.
+
+## D-65 — Accueil plus vivant : calculateur, entretien, filtre, études (David, 2026-12-22)
+- Animation du chat au robinet retirée (David n'aime pas). Prochaine vidéo : chat de dos ou de profil buvant à la fontaine **choisie**. Bloqué par le choix du modèle. Coût attendu : image 18 + vidéo 63 = 81 crédits Kie ; solde 38,97.
+- Calculateur « Combien doit-il boire ? » : 52 ml/kg = 4 onces pour 5 livres de poids de forme (Cornell Feline Health Center, page Hydration).
+- Études affichées telles quelles : Robbins 2019 (PMC10814304), 14 chats, pas de différence moyenne entre bol et fontaine, 3 chats avec une préférence ; Cornell (Chronic Kidney Disease). Grant 2010 : pas d'effet net non plus. **Interdit d'écrire « fait boire plus » ou « prévient les calculs ».**
+- Filtre : seulement poils, miettes, poussières. Chlore, goût, calcaire : à n'écrire qu'après composition confirmée par le fournisseur (le charbon réduit chlore et goût, il ne retire pas les bactéries : CDC).
+- Lave-vaisselle : l'inox le supporte sur plusieurs modèles concurrents (cuve oui, pompe et filtre non). Pour notre modèle : **inconnu**, à demander au fournisseur (fenêtre, joint, LED).
+- Fréquence du filtre « 2 à 4 semaines » : provisoire, à aligner sur la notice (une marque concurrente dit 1 à 2 semaines).
