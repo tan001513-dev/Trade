@@ -959,3 +959,11 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Pack = les deux articles ajoutés ensemble, 79,80 €. Livraison gratuite dès 65 € déjà réglée dans Shopify (sinon 7,99 €) : fontaine seule 59,90 € payante, pack gratuit. Si un prix ou le seuil change, revoir les textes (`pack.*`, page Livraison).
 - « Retours 14 jours » retiré du bandeau et de l'accueil. Conservé sur Retours et CGV : information obligatoire (droit de rétractation, Code de la consommation L221-5 et L221-18).
 - Page Livraison : fausse mention « entrepôt UE, aucun frais de douane » retirée, à compléter avec le fournisseur. Tarif « Express » 10,99 € actif dans Shopify : à supprimer si le fournisseur n'a pas d'envoi rapide.
+
+## D-70 — Filtre et impuretés : ce que disent les sources (recherche web, 2026-12-22)
+- Composition de NOTRE filtre : inconnue (aucune fiche trouvée pour Zhongshan Juyang Pump). Fontaines inox 3,2 L comparables vendues avec charbon actif et mousse ; Catit : maille + charbon + résine. Charbon probable, à confirmer.
+- Charbon actif : réduit chlore, goûts et odeurs (Univ. du Nebraska G1489). Résine : calcium et magnésium (selon Catit).
+- Microplastiques : charbon + résine sans membrane nettement moins efficaces qu'avec membrane (Cherian 2023, PMC10054062). Aucun test trouvé sur un filtre de fontaine pour animaux. Pas d'allégation.
+- Microplastiques chez le chat : particules suspectes chez 18 chats sur 24, effet inconnu (PMC9367336).
+- Eau dure et calculs : pas de preuve. Eau du robinet potable = convient au chat. Ne pas écrire que l'eau non filtrée rend malade.
+- Section « Ce qu'il y a vraiment dans son eau » ajoutée à l'accueil. Charbon à ajouter dès confirmation écrite.
