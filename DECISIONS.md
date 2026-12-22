@@ -922,3 +922,11 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Nom : **Goutello** (orthographe de David). goutello.fr et .com libres au 22/12 (RDAP 404) ; gouttelo.* et gouttello.* aussi ; goutelo.fr/.com pris. Aucune boutique ni marque trouvée en recherche web ; homonyme proche : organisation « La Goutelo » (Auzat). INPI à vérifier par David.
 - Logo : goutte avec museau, texte en Fraunces, bleu #2D6B7F. Fichiers dans `logo/` (SVG, blanc, icône, PNG). En place sur le thème (en-tête, icône d'onglet).
 - Fontaine : fenêtre de niveau d'eau obligatoire (David). Modèle pas encore choisi ; 4 options proposées, préférence pour la ronde à fenêtre verticale (ligne 1, vignette 2).
+
+## D-64 — Boutique 100 % chat, nouvelle accroche, animation d'accueil (David, 2026-12-22)
+- **Cible : propriétaires de chat uniquement.** Appui chiffré (Semrush France, D-45 et suivantes) : « fontaine à eau chat » 6 600 et « fontaine chat » 3 600 contre « fontaine à eau chien » 590, « fontaine eau chien » 320.
+- Nom **Goutello** confirmé par David. Recherche web : aucune marque ni boutique trouvée. INPI (403) et TMview (requête refusée) bloquent l'accès automatisé : recherche de marque **non faite**, à faire par David. goutelo.fr déposé le 2026-06-10 par un tiers.
+- Accroche : « Fermez le robinet. Il a sa fontaine. »
+- Animation : 5 s en boucle, chat au robinet, Kling 2.5 Turbo via Kie AI, 63 crédits (solde 38,97). Fichiers dans `media/`. En ligne en WebP animé (1,6 Mo) car une boutique non enregistrée refuse les vidéos ; à remplacer par le MP4 (0,9 Mo) après enregistrement (réglage « Vidéo principale de l'accueil »).
+- Fiche fontaine : titre et adresse sans « chien » (fontaine-eau-chat-inox, redirection). Articles chien, lapin et guide canicule dépubliés, redirigés.
+- Correction : le distributeur était resté ACTIF à 0 € depuis sa création ; repassé en brouillon.
