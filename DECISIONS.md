@@ -1033,3 +1033,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Volume ≥ 10 000/mois ; CPC ≤ 0,70 ; demande stable ou pic à venir. Remplace le tri de D-82.
 - Condition de prix ajoutée (règle D-34, coût livré = 25 % du prix) : prix minimum à 1 % / 2 % de conversion = 57/29 € (CPC 0,20), 99/50 € (0,35), 141/71 € (0,50), 197/99 € (0,70).
 - 108 mots-clés déjà mesurés passent volume + CPC ; la plupart restent écartés (lourds, marques, saisonniers). À revoir au prix réel : sac de couchage, handpan, couteau japonais, massicot, casque anti-bruit, lampe frontale.
+
+## D-84 — Précision de David sur le volume (22/12)
+- Le seuil de 10 000/mois s'entend déclinaisons comprises (somme des requêtes du même produit), pas sur un seul mot-clé. Corrige D-83.
+- Comptage : même produit et intention d'achat seulement ; hors marques, notices, « gratuit », DIY ; variantes d'accent ou d'ordre des mots comptées une fois (la plus forte).
+- Premier passage : mot principal ≥ 2 000, puis relevé des déclinaisons. LISTE-100-PISTES.md redevient utilisable.
