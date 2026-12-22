@@ -858,3 +858,9 @@ Méthode : recherche web (sites des boutiques inaccessibles depuis la session : 
 - **Boutiques indépendantes :** CatPur dès 44,99 € (livraison 7–12 j) ; Heureux Minous 2,5 L 49,90 € (épuisé) ; Happyminet céramique dès 49,90 € ; Amour de Chat 59,90–74,90 € ; Maxinimals inox 2,2 L 79,99 € (5–10 j ouvrés) ; Oscar et Plume céramique 94 € ; Griffe d'Amour 94,99 € ; Pour Toi Mon Chat 144,90 € ; avis (D-48) Miaustore 4,7/527, Câlins et Ronrons 4,7/300+.
 - **Filtres :** 2–4 € le filtre ; lot de 6 Catit Pixi 19,99 € (prix conseillé), OPurr 19,90 € ; lot de 3 ≈ 13–15 €.
 - **Conséquence :** notre fontaine plastique 2,5 L à 54,00 € est ~1,7 × le prix de la Catit Pixi de marque (30,99 €) et ~2,7 × les génériques : position faible sur Google Shopping, où les prix sont côte à côte. Les indépendants qui vendent cher vendent de l'inox ou de la céramique. Notre céramique à 64,90 € est dans la fourchette (49,90–94,99 €). Filtres à 19,90 € : alignés. Délai ≤ 5 j (UE) : avantage face aux boutiques à 7–12 j.
+
+## D-55 — Fontaine inox Alibaba + idée gamme repas (captures de David, 2026-12-22)
+- Zhongshan Juyang Pump (CN, 4 ans, boutique 4,8/5 sur 1 749 avis ; produit 5,0 sur 3 avis seulement, 10 951 vendus) : fontaine inox 3,2 L USB, 9,87 € (1–499 pièces), échantillon affiché gratuit, port offert plafonné à 20 € sur la 1re commande, livraison 31/12–18/01, frais de dédouanement possibles.
+- Avec TVA import 20 % : 11,84 € hors port, droits et envoi au client (inconnus). Départ Chine : incompatible avec la règle stock UE / ≤ 5 jours en envoi direct ; possible seulement avec un petit stock en France/UE. Non décidé.
+- Seuils coût livré réel (CPC 0,22 €, marge 20 %) CR 1 % / 2 % : 59,90 € → 14,25 / 23,42 € ; 69,90 € → 19,73 / 28,90 €.
+- Idée David : gamelles anti-glouton et distributeur automatique, même style inox. Demande non mesurée. Avis : anti-glouton d'abord, distributeur plus tard (SAV, panne = animal non nourri).

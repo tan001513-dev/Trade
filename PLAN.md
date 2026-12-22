@@ -176,3 +176,8 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] Prix CJ (entrepôt UE, port France, délai, lien) : fontaine céramique, fontaine inox 2–3 L, fontaine plastique 2,5 L, gourde, tapis S, gamelle anti-éclaboussures
 - [ ] Captures Brandsearch : Miaustore, Câlins et Ronrons, CatPur (+ autres de la liste D-54) : CA/trafic estimé, prix et matière, pub Google/Meta, ancienneté
 - [ ] Ensuite : recalcul D-34, choix du produit principal (céramique ?), enchères, mise à jour CAMPAGNE-SHOPPING.md
+
+## D-55 — Fontaine inox et gamme repas
+- [ ] David : questions au fournisseur Juyang (stock UE, CE, contact alimentaire, port, filtres) puis échantillon
+- [ ] David : volumes Semrush anti-glouton / distributeur
+- [ ] Décider : petit stock en France/UE ou fournisseur UE
