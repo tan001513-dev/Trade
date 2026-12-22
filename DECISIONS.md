@@ -987,3 +987,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - À CONFIRMER pour le JS-36 : même filtre et où il se loge (le modèle à robinet a une fente dans le plateau, invisible sur la photo du JS-36) ; matière de la fleur ; nombre de filtres (tableau 1, photo 3) ; certificats CE/RoHS en PDF ; notice en français.
 - ALERTE délai : livraison standard Alibaba affichée **du 31 déc. au 18 janv.**, soit 9 à 27 jours, contre 7–8 acceptés par David.
 - Images : vue démontée légendée et lot de 6 filtres. Le plateau à trou central est déduit de la photo JS-36.
+
+## D-74 — Page produit réorganisée, vraie fleur sur les images du chat (22/12)
+- David trouve la page produit trop vide. Désormais : une grande photo qui défile (flèches + miniatures), achat et points clés à côté, le reste en pleine largeur dessous.
+- Chat couché refait avec la JS-36 et en ligne. Vidéo du haut de page : en cours de calcul chez Kie.
