@@ -951,6 +951,6 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Bandeau d'accueil paysage 21:9 : le chat marche vers la fontaine (`media/bandeau-chat-fontaine.jpg`, 18 crédits, solde Kie 2,97). Sert aussi de première image pour la future vidéo en boucle (63 crédits pour 5 s).
 
 ## D-68 — Accueil plus vivant et plus émotionnel (David, 2026-12-22)
-- Vidéo en boucle (4,5 s) : le chat entre, laisse une traînée d'eau, boit. Kling 2.5 turbo ; traînée renforcée par nous ; `media/chat-marche-fontaine.mp4/.webp`.
+- Vidéo en boucle (4,5 s) : le chat entre, laisse derrière lui l'écho bleu de sa silhouette, boit. Kling 2.5 turbo ; effet ajouté par nous (pas de particules, demande de David) ; `media/chat-marche-fontaine.mp4/.webp`.
 - Textes qui touchent le propriétaire (attente, eau stagnante, absence), sans allégation de santé (D-65 maintenu).
 - Image des filtres remplacée par un schéma animé : la forme réelle du filtre est inconnue. Photo réelle à mettre quand le fournisseur l'envoie.
