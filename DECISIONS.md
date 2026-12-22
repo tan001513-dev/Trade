@@ -942,3 +942,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ## D-66 — Microplastiques : pas d'allégation sur le filtre (2026-12-22)
 - Des filtres de cuisine testés en laboratoire en retiennent (Cherian 2023, PMC10054062 : 78–86 % des fragments de PVC, 94–100 % de PET pour les modèles à membrane ; particules de 30 à 1 000 µm). Aucun test trouvé sur un filtre de fontaine pour animaux.
 - Sur le site : « L'eau repose dans du métal » (cuve inox). « Élimine les microplastiques » seulement avec un rapport de laboratoire sur NOTRE filtre.
+
+## D-67 — Modèle de fontaine choisi : n° 25 (David, 2026-12-22)
+- Ronde, inox, **fleur** au centre, **fenêtre verticale** en façade. Ligne 4, vignette 9 de la liste Alibaba (Zhongshan Juyang Pump). Image : `fontaines/choix-25.jpg` (capture floue).
+- À confirmer pour CE modèle : référence, 3,2 L, prix livré en France taxes comprises, composition et format du filtre, lave-vaisselle, fenêtre transparente, matière de la fleur (inox ou plastique), notice, CE, photos HD avec accord écrit.
+- Points faibles : pétales plus longs à nettoyer qu'un robinet.
