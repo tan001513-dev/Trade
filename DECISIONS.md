@@ -947,3 +947,4 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Ronde, inox, **fleur** au centre, **fenêtre verticale** en façade. Ligne 4, vignette 9 de la liste Alibaba (Zhongshan Juyang Pump). Image : `fontaines/choix-25.jpg` (capture floue).
 - À confirmer pour CE modèle : référence, 3,2 L, prix livré en France taxes comprises, composition et format du filtre, lave-vaisselle, fenêtre transparente, matière de la fleur (inox ou plastique), notice, CE, photos HD avec accord écrit.
 - Points faibles : pétales plus longs à nettoyer qu'un robinet.
+- Image d'accueil : chat de profil à la fontaine fleur (`media/chat-fontaine-fleur.jpg`, nano-banana-pro, 18 crédits, solde Kie 20,97), faite d'après la vignette floue. Écarts vus : finition brossée au lieu de polie, rebord plus plat, fleur simplifiée. Illustration provisoire, à refaire d'après les photos HD avant l'ouverture. Vidéo : 63 crédits, manque 42.
