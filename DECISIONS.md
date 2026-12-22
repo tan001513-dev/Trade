@@ -870,3 +870,12 @@ Méthode : recherche web (sites des boutiques inaccessibles depuis la session : 
 - Écart constaté : la fiche Alibaba annonce 31/12–18/01 pour une commande du 22/12, soit **9 à 27 jours**. Le délai de 8 jours n'est pas confirmé.
 - À confirmer avant GO : port à l'unité hors 1re commande, TVA/droits payés d'avance (DDP), délai réel, responsable UE (GPSR), certificats CE.
 - CAMPAGNE-SHOPPING.md : la mention « ≤ 5 jours » est caduque ; afficher le délai réel une fois mesuré.
+
+## D-57 — Volumes repas + inox (capture de David, 05:04, 2026-12-22)
+Source : Semrush, analyse groupée de 13 mots-clés, base France. Volume (CPC €) :
+- gamelle anti glouton 8 100 (0,14) ; … chat 5 400 (0,12) ; … chien 2 900 (0,13) ; … inox 110 (0,15) → **somme 16 510**
+- distributeur croquettes chat 5 400 (0,20) ; distributeur automatique croquettes chat 2 900 (0,21) ; distributeur croquettes chien 590 (0,14) → **somme 8 890**
+- fontaine a eau chat inox 590 (0,25) ; fontaine chat inox 260 (0,26) ; fontaine a eau chien inox 10 → somme 860
+- tapis gamelle chien 720 (0,15) ; gamelle inox chien 320 (0,18) ; gamelle inox chat 260 (0,16)
+- Tendances stables sur l'année (lecture visuelle). Sommes de mots-clés, recouvrements possibles.
+- Avis : anti-glouton entre dans la gamme (demande > fontaine), vendue surtout en lot car petit panier ; « inox » n'est pas un mot recherché pour elle. Distributeur : demande réelle, après la fontaine.
