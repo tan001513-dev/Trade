@@ -1023,3 +1023,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Guide publié : /blogs/conseils/choisir-fontaine-a-eau-chat. Catégories Shopify renseignées (fontaine : Fontaines d'eau ; filtres : Gamelles, mangeoires et abreuvoirs). Méta-descriptions de Livraison, Retours, Contact.
 - Thème : titre et description Google de l'accueil, nom Goutello à la place de « My Store », lien vers le guide. En attente de publication.
 - Reste : domaine propre, Search Console, français par défaut, marque produit encore « My Store ».
+
+## D-82 — Fontaine mise en pause, nouvelle recherche produit (David, 22/12)
+- Déclencheur : deux boutiques similaires à 0 de trafic (Source Féline, 2 semaines ; Chat d'Honneur, 3 semaines). Signal trop jeune pour conclure sur la demande ; il montre surtout que le concept se copie vite.
+- Goutello reste en l'état, rien de supprimé. 100 nouvelles pistes, jamais mesurées, dans LISTE-100-PISTES.md.
+- Tri prévu : volume ≥ 2 000, CPC ≤ 0,35 €, puis prix de vente face aux génériques, coût livré, concurrents de plus d'un an.
