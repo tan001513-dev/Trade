@@ -910,3 +910,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Accueil réécrit : achat direct de la fontaine en haut, texte adressé au propriétaire, chat / chien, 4 faits, filtres, questions. Fiche fontaine : rappel des filtres.
 - Automatique : la 1re photo de la fiche remplace l'image d'ambiance en haut de l'accueil ; un produit actif ajouté à « Nos essentiels » apparaît dans « Autour de la fontaine ».
 - À vérifier sur l'échantillon : bruit, reste d'eau en cas de coupure, filtre fourni, entretien (textes de la FAQ).
+
+## D-62 — Nom et modèle de fontaine (2026-12-22)
+- Hydracat : écarté. Produit homonyme chez petzeal.fr, voisins HydroCat / HydraFély ; hydracat.fr (enregistré le 03/12/2026) et .com pris (RDAP).
+- Lapéo : écarté. lapeo.fr (depuis 2020) et .com pris (RDAP) ; proche de LABÉO (laboratoire de santé animale) et de la marque CLAPEO (INPI FR4268427, classes non lues).
+- Clapotis : clapotis.fr et .com pris (RDAP).
+- Candidat : **Moustao** (moustache + eau), .fr et .com libres au 22/12 (RDAP 404). Réserve : Gouttelo, .fr et .com libres. INPI non vérifié (le site bloque l'accès automatique) : à faire par David.
+- Modèle recommandé : fontaine inox ovale, un seul bec, fenêtre ronde de niveau d'eau (capture de David, 3e ligne, 3e vignette ; référence à relever). Un seul modèle au lancement.
