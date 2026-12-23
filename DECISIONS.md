@@ -1104,3 +1104,11 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Fuzhou Farway : 5,58–7,19 €, min. 2, « livré avant le 25 mars » (trop long). Heze Forward 12,10–18,81 €, min. 10. Farway 58 cm « MDF bois » 12,47 €, min. 100.
 - Annonces en bois / MDF : ne pas écrire « métal » avant confirmation de la matière.
 - Port, taxes, taille correspondant au prix : inconnus. À 18,81 € l'horloge, port + taxes ≤ 17,4 € pour tenir 36,2 €. Port vu avant sur Alibaba pour une 60 cm : 69,41 € pièce.
+
+## D-96 — Sourcing Europe : vidaXL a une gamme loft, mais vendue moins cher partout (23/12)
+- vidaxl.fr, prix publics lus le 23/12, en stock, port offert dès 100 € : engrenages 58 cm 47,99 (métal + MDF) ; lignes noires 60 cm 49,99 ; romaine noire 60 cm 58,99 ; romaine bois 60 cm 65,99 ; romaine 80 cm 89,99.
+- Les mêmes articles sont chez Auchan (60,99), Conforama, Truffaut (62,99), Showroomprivé (89,99) : extraits de recherche.
+- Programme revendeur dropXL (sources tierces + page tarifs) : 30 €/mois, remise maximale 16 à 30 % selon pays, port inclus sur la plupart des marchés, emballage vidaXL. Taux France et base de la remise inconnus. Connecteur Shopify environ 29 $/mois.
+- Coût estimé TTC si la remise s'applique au prix public : engrenages 33,6 à 40,3 ; lignes 35 à 42 ; romaine noire 41,3 à 49,6 ; bois 46,2 à 55,4.
+- Alerte : à prix de marché (60 à 70 €), coût max D-34 à 1 % = 14,3 à 19,7 €. Le loft ne tient que si le client accepte 99,90 € et plus pour un produit visible à 48–66 €. Estimation de rentabilité ramenée d'une chance sur trois à une sur cinq environ (jugement).
+- Sunsky (58 cm bois 13,62 $, 2,31 kg, carton 63 × 6 × 60 ; 60 cm fer 15,33 $) et BigBuy : vérification anti-robot, non contournée. Port Sunsky inconnu.
