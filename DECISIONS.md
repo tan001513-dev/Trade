@@ -1333,3 +1333,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Constat : trafic Google Shopping = arrivée directe sur la fiche, surtout sur téléphone. Corrigé dans le thème non publié : choix de quantité retiré, garanties placées sous le bouton, barre d'achat fixe sur téléphone, bloc « Avant de commander » (6 questions, faits déjà présents dans Livraison et Retours).
 - Reste bloquant : 14 fiches sur 22 sans diamètre ; La Machine et L'Horloger sans matière ; mentions légales, CGV, confidentialité avec champs vides ; aucune photo réelle ; délai 7 à 10 jours non confirmé ; paiements à vérifier.
 - Décidé : pas de faux avis, faux stock, compte à rebours ni prix barré.
+
+## D-132 — Film La Machine : engrenages qui tournent, mouvement calculé (23/12/2026)
+- Demande de David : rotation subtile et logique. Chaque engrenage tourne sur un axe fixe ; voisins en sens inverse ; vitesses selon le nombre de dents (central 7°/s, petits 13 à 17°/s, grands 2,3°/s). Dents vérifiées : recouvrement sous 1 % d'une dent. Aiguille toujours par à-coups, calée sur les clics.
+- Matière prise sur 4 images IA (24 crédits). Moteur : `media/pub/moteur-film/`. Version engrenages fixes gardée : `media/pub/la-machine-film-engrenages-fixes.mp4`.
+- Disposition et nombre de dents ajustés pour un engrènement juste : ils diffèrent un peu du produit. À ne pas diffuser avant la vraie vidéo de l'agent.

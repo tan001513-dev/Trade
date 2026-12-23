@@ -19,6 +19,11 @@ T=np.arange(.4,16.45,.5)
 for k,at in enumerate(T):
   g=np.interp(at,[0,4.4,8.4,12.4,16.4],[.62,.55,.72,.62,.9]);tac=k%2
   s=clic(.82 if tac else 1.);add('clic',s,at,g*(.8 if tac else 1),.28 if tac else -.28);add('clicr',s,at,g*.16)
+# cliquetis fin des engrenages : plans 1 et 3, rapprochés
+for a,b,g in((1.0,4.5,.07),(8.3,12.5,.10),(12.6,16.3,.05)):
+  x=a
+  while x<b:
+    s=choc(1.55+r.normal()*.05,.03,3);e=np.sin(np.pi*(x-a)/(b-a))**.6;add('clic',s/np.abs(s).max(),x,g*e*(.7+.6*r.random()),r.uniform(-.6,.6));x+=.125*(1+r.normal()*.04)
 # le dernier clic, seul dans le silence
 s=clic(.9);add('clic',s,17.4,1.0);add('clicr',s,17.4,.7)
 # grave qui bat lentement
