@@ -1190,3 +1190,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Horloge enfant : toujours NON (D-91) ; coût livré max 1,1 € à 35,90 et 5,5 € à 43,90 (CPC 0,22, 1 %).
 - Chance de rentabilité estimée : environ 1 sur 5 (jugement). Suite : devis, échantillon, test pub plafonné à 150 €.
 - Sources de trafic introuvables par David : à lire le 27/12 (tâche programmée).
+
+## D-109 — Boutique élargie à 4 rayons, catalogue à 52 (23/12)
+- Idée David. Positionnement : grandes horloges murales déco. Rayons : Bois et métal ; Industriel ; Design moderne ; Vintage et rétro.
+- Appuis : design 3 600 + moderne 590 + grande design 170 + minimaliste 140 = 4 500 ; modèles modernes d'Horloge Avenue 169,90–214,90. Rétro seul : 190, donc regroupé avec vintage (1 900).
+- Ajouts, numéros 1 à 40 inchangés : 41 à 48 design moderne, 49 à 52 rétro. Tableau agent mis à jour. Écartés : quatre horloges à pendule de type « espagnol » (proches de designs de marque).
+- L'Éclat (48, lumineuse) : alimentation et marquage CE à vérifier avant vente.
+- Exclus : enfant, numérique, coucou, cuisine, stickers.
+- Devis prioritaire : 1, 2, 6, 17, 25 et 41 L'Orbite. Pub toujours limitée à 5 modèles et 150 €.
