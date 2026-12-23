@@ -1048,6 +1048,6 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 
 ## D-86 — Horloge murale passe devant la sacoche vélo (23/12)
 - Demande (captures David) : horloge 14 800 + « design » 3 600 + « grande » 2 400, CPC 0,18, creux ≈ 55 % du pic. Sacoche 5 400 + guidon 1 900 (hors doublons et Decathlon), CPC 0,11, saison de mai à octobre environ. Totaux bruts Semrush (148 200 et 72 700) non retenus : doublons, marques, hors sujet.
-- Grand format 60 cm métal vendu 79,99–89,99 € (Vente-unique, Kaufland). Prix visé 79,90 € → coût livré max 28,5 € à 1 % de conversion, 43,5 € à 2 %.
+- Grand format 60 cm métal vendu 79,99–89,99 € (Vente-unique, Kaufland). Prix visé 79,90 € → coût livré max 28,5 € à 1 % de conversion, 36,0 € à 2 %.
 - Boutiques spécialisées trouvées : murs-du-temps.com, horlogedesign.fr, horlogerducoin.com, cotehorloge.com, ma-petite-horlogerie.com. Âge et revenu inconnus : à vérifier sur Brandsearch.
 - Inconnu : prix usine d'une 60 cm métal, transport d'un colis encombrant, casse.
