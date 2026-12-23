@@ -1352,3 +1352,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-134 — Fiches : origine et garantie retirées des questions (23/12/2026)
 - Demande de David : phrase « entrepôt de notre partenaire en Chine » + suivi, et question « Est-elle garantie ? » supprimées des 22 fiches.
 - Conservé : la garantie légale de deux ans dans les CGV et la page Retours (information due au client) ; l'origine sur les pages Livraison et La maison.
+
+## D-135 — Diamètres (23/12/2026)
+- 8 fiches affichent un diamètre : sous le titre s'il est unique, en choix avec prix pour L'Orbite, La Planche et La Romaine claire. Option renommée « Diamètre ».
+- **À confirmer avant toute vente** : les 50/60/80 cm de ces trois modèles viennent de nous, aucune annonce fournisseur ne les prouve. Les autres tailles viennent du titre de l'annonce.
+- 14 fiches sans diamètre : rien dans les titres 1688 ni sur les photos principales. Alibaba lu par recherche web seulement (site bloqué ici) : tailles de modèles ressemblants, chez d'autres vendeurs, donc non reportées sur le site. Repères : mappemonde 60 cm ; chiffres romains ajourés 40/47/60/80 cm ; double cercle doré 60 cm.
+- Devis agent : tailles demandées aussi pour Le Grand Douze, Le Globe, Le Bronze et La Romaine claire.
