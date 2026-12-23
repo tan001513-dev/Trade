@@ -1258,3 +1258,10 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Catalogue : À rouages 1 La Machine, 2 Le Grand Mécanisme (989123472392, 71 cm métal, 168 ¥, min 5), 3 L'Horloger (1043936541712), 4 Le Gousset (1056646125482, 199 ¥), 5 La Manufacture. Métal et bois 6 Le Globe (1016412140436), 7 La Parisienne (644871501549, 1 000+ vendues, min 2), 8 L'Orbite, 9 La Planche. Soleils et fleurs 10 L'Étoile bleue (min 5), 11 La Fleur bleue, 12 Le Soleil royal.
 - « Rouages qui tournent » = titre usine, à confirmer par l'agent.
 - Remplace D-110 à D-117. Tableau : `data/devis-agent-12-valeurs-sures.xlsx`. Pub en premier : 1, 2, 3, selon coût livré.
+
+## D-119 — Catalogue final : 21 horloges, 5 rayons, 5 maximum par rayon (demande David, 23/12)
+- Remplace la liste de D-118 (preuves toujours valables). Numéros 1 à 5 inchangés.
+- À rouages 1 à 5. Design moderne : 6 L'Orbite, 7 Le Grand Douze, 8 La Palme, 9 Le Croissant, 10 Le Globe. Vintage et rétro : 11 La Parisienne, 12 L'Entrepôt, 13 La Vieille Ville, 14 Le Bronze. Bois et métal : 15 La Planche, 16 La Romaine claire, 17 Le Rondin, 18 Le Chevron. Soleils et fleurs : 19 L'Étoile bleue, 20 La Fleur bleue, 21 Le Soleil royal.
+- 17 des 21 validées par David dans le tri ; 2, 4, 10 et 21 non soumises ou non triées.
+- Demande par rayon (Semrush) : design 4 500, bois 3 430, vintage et rétro 2 090. Ventes prouvées seulement pour le style rouages ; moderne, vintage et bois reposent sur les recherches et parfois sur les ventes usine.
+- Devis prioritaire : 1, 2, 3, 6, 11, 15. Pub : 5 modèles maximum, selon coût livré. Tableau : `data/devis-agent-21-horloges.xlsx`.
