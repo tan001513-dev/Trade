@@ -1368,3 +1368,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Champs « mm-google-shopping » non ajoutés : un éditeur tiers les dit abandonnés depuis 12/2024 et des marchands signalent des conflits. La catégorie standard de Shopify est déjà remplie.
 - Sauvegarde des 22 fiches : `data/fiches-horloges-23-12.json`.
 - David envoie le devis aux agents le 24/12.
+
+## D-137 — Plaquette des 252 horloges 1688 (23/12/2026)
+- Demande de David : aperçu de tout le relevé. 249 annonces sur 252 sont des horloges (2 plantes et 1 lit retirés) ; ajout de 3 modèles choisis trouvés dans d'autres recherches, soit 252. Fichier : `catalogue/plaquette-horloges-1688.pdf`, numéros dans `data/plaquette-horloges-numeros.json`.
+- Classement fait à l'œil. Prix : relevé du 23/12, 8,1 CNY pour 1 €, sans livraison. Taille affichée seulement si elle est dans le titre de l'annonce. 7 modèles à éviter (marques, artistes, personnages).
