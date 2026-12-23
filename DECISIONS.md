@@ -1081,3 +1081,9 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ## D-91 — Horloge éducative : NON (Semrush France, capture du 23/12)
 - Pédagogique 210 + montessori 170 + apprendre l'heure 140 + éducative 110 = 630 ; avec horloge enfant 880 = 1 510 ; avec réveils enfant 720 + 170 = 2 400. « Time timer » 3 600 = marque, exclue.
 - Prix vus 15–39 € : coût livré max 6,6 € à 39,90 € (CPC 0,18, 1 %). Demande et marge insuffisantes.
+
+## D-92 — Regroupement des best-sellers de 8 boutiques d'horloges (23/12)
+- Méthode : top 100 par popularité de ma-petite-horlogerie.com lu en direct (96 horloges murales, classées par mots du titre) ; 7 autres boutiques via extraits de recherche de leur page « meilleures ventes » ou accueil (listes partielles, choisies par le vendeur).
+- Ma Petite Horlogerie : bois/nordique 20 (médiane 79,90), numérique 14 (69,90), sticker/miroir/3D 10 dont 9 dans le top 40 (44,90), industriel/engrenage/romain 10 (76,90), cuisine/salle de bain 10 (54,90), coucou 2. Biais : le nombre dépend aussi de la taille du catalogue.
+- Présence en meilleures ventes : industriel/engrenages chez 5 (Murs du Temps, Horloge Design, Ma Petite Horlogerie, La Belle Horloge, Mon Horloge Murale) ; bois/scandinave chez 5 (Mon Horloge Murale, Horloge Design, Temps des Horloges, Côté Horloge, Ma Petite Horlogerie).
+- Proposition : regrouper les deux en « loft : métal noir et bois », 60 cm. Inconnu : volumes « horloge murale bois » et « scandinave ».
