@@ -1121,3 +1121,11 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Hors lot de 5+ par mer (environ 20 €, 35–50 jours), 1688 ne règle pas le coût ; stock refusé (D-56).
 - Douane : 3 € par catégorie d'article (≤ 150 €) depuis le 01/07/2026, frais de traitement 2 € depuis le 01/11/2026, TVA en plus.
 - Horloge démontable en petit carton : aucune trouvée.
+
+## D-98 — Tri direct sur 1688 : 4 modèles métal + bois retenus (23/12)
+- 492 annonces lues, 252 horloges gardées après filtre (`data/horloges_1688_2026-12-23.json` : lien, nom, prix ¥, photo).
+- Retenus : 1 planche de bois 69 ¥ (offer/1053645396297) ; 2 bois ondulé 78 ¥ (1061266837748) ; 3 carte du monde 43,7 ¥ (1106660294682) ; 4 romaine bois clair 49 ¥ (738910707367). Prix affichés = souvent la plus petite taille. Taille, poids et matière exacts inconnus : fiches 1688 derrière connexion.
+- Prix France de produits proches (recherche web) : métal + bois 60 cm 119,90 et 167 (1001pendules), 254,07 (ReCollection), 199,90 en 48 cm (Horloge Avenue), mais 64,99 chez Cdiscount. Carte du monde 60 cm : 79,99 (Paris Prix), 80,90 (DCasa), 139–139,90 (Murs du Temps, Horloge Design). Bois ondulé et planche 12/9 : aucun équivalent trouvé (recherche texte seulement).
+- Correction D-97 : l'annonce 605721945036 (78 ¥) n'existe plus (redirection 404 sur m.1688.com).
+- Correction D-97 : AliExpress réglé sur la France affiche surtout 52,69–79,69 € pour une 60 cm métal ; les moins chères 37,79 et 40,59 € (prix d'appel, port non lu). La fourchette 26–35 € était trop optimiste. 1688 + agent (32–40 € au poids réel) redevient compétitif.
+- Accès : AliExpress a demandé une vérification sur 5 pages sur 6 ensuite ; arrêt, non contourné.
