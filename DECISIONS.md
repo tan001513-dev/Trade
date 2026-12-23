@@ -1174,3 +1174,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Correction D-105 : « horloge steampunk » 260 et « horloge de gare » 480 ; seules les formes avec « murale » sont à 20.
 - Hors silencieuse, gare, ancienne, atelier et campagne (intention floue) : 5 080 recherches en plus des 10 910 de style, soit près de 16 000, au niveau de « horloge murale » (14 800). Recouvrement possible entre variantes proches.
 - 5 modèles à pousser : 1, 2, 17, 19, 25 (numéros D-104), sous réserve du coût livré. « Silencieuse » dans les titres seulement si l'agent confirme.
+
+## D-107 — Horloge Avenue et Côté Horloge (captures Brandsearch de David, 23/12)
+- Horloge Avenue : 8 mois, 39 produits, 1,3 k visites/mois, 3,8–6,9 k$/mois estimés, pic à 19,6 k$ cet été, −56 % sur 1 mois, projection ≈ 3,3 k$. Balises Google Ads et Bing, 0 pub Meta. Top 8 : géométrique métal bois 169,90 ; vintage Paris 44,90 ; organique bleue 39,90 ; rectangulaire bois 129,90 ; ronde bois + cercle noir 159,99 ; métal noir pendule 214,90 ; rétroéclairée 59,90 ; géométrique colorée 199,90.
+- Côté Horloge : 6 mois, 99 produits, 4,9 k visites/mois, 4,6–8,4 k$/mois estimés, trafic +14 % en novembre, pubs Google 4 → 6 (12/10), 0 pub Meta. Top 8 : carrée vintage 49,90 ; japandi 54,90 ; six modèles à 34,90 (Provence, bois marqueté, Batignolles, chats, bois bleu, enfant).
+- Revenus sans doute surestimés : 1,3 k visites × 1 % × 130 € ≈ 1,7 k€ ; 4,9 k × 1 % × 40 € ≈ 2,0 k€. Sources de trafic non visibles.
+- Aucun engrenage dans les deux top 8. Cercle noir + bois présent à 159,99 (proche de La Planche et du Rondin).
+- Vintage imprimé présent chez les deux (34,90–44,90) : coût livré max D-34 à CPC 0,22 et 1 % = 0,6 € à 34,90 et 6,0 € à 44,90. Refusé.
+- Pub : L'Atelier laiton (19) remplacé par Le Rondin (6). À pousser : 1, 2, 6, 17, 25. Prix de La Planche et du Rondin : tester 119,90 si la taille est de 58–60 cm.
