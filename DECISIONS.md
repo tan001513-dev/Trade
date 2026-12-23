@@ -1139,3 +1139,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 Métal et bois : La Planche 1053645396297, La Romaine claire 738910707367, La Romaine foncée 866369968833, L'Horizon 745887320074, Le Chevron 1054898643325. Engrenages : L'Atelier 582088756646, L'Atelier laiton 684817130346. Métal noir : La Gare 612437633235 (60 cm au titre), La Verrière 611067327567, L'Éolienne 830250061225. (Numéros d'annonces 1688.)
 - Prix visé 99,90 € (coût livré max 36 €), sauf L'Horizon et L'Éolienne 119,90 € (47 €).
 - Test pub avec 3 modèles : La Planche, La Romaine claire, L'Atelier. PDF envoyé à David, non versé au dépôt (photos fournisseurs).
+
+## D-101 — Ajout de 5 vintage industriels au catalogue (15 modèles, 23/12)
+La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 1003209286558 (98 ¥, visé 119,90 €), La Roue dentée 970287212983 (54 ¥), L'Entrepôt 671489077431 (18 pouces ≈ 46 cm, envoi à l'unité annoncé, 75 ¥, visé 89,90 €, livré max 30,7 €), La Grange 668241061365 (32 ¥). (Annonces 1688.)
+- Le test pub reste à 3 modèles ; La Manufacture ressemble au modèle déjà vendu 89,90–109,90 € par Ma Petite Horlogerie.
