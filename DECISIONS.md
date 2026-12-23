@@ -1077,3 +1077,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - AliExpress, modèle visuellement identique : 29,99 € TVA incluse, droits de douane en plus, 4,9/5, 9 avis fournisseur, 96 ventes environ, 0 avis français. Taille, port et délai non visibles.
 - 199 € est un prix affiché, sans preuve de volume vendu. Repère inverse : 60 cm métal à 79,99–89,99 € chez Vente-unique.
 - Hypothèse livrée 33 € (3 € de droits supposés), CPC 0,18, 1 % de conversion : reste par vente 7,8 € à 89,90 ; 14,4 € à 99,90 ; 27,5 € à 119,90.
+
+## D-91 — Horloge éducative : NON (Semrush France, capture du 23/12)
+- Pédagogique 210 + montessori 170 + apprendre l'heure 140 + éducative 110 = 630 ; avec horloge enfant 880 = 1 510 ; avec réveils enfant 720 + 170 = 2 400. « Time timer » 3 600 = marque, exclue.
+- Prix vus 15–39 € : coût livré max 6,6 € à 39,90 € (CPC 0,18, 1 %). Demande et marge insuffisantes.
