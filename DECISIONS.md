@@ -1163,3 +1163,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Liste et liens : `data/devis-agent-horloges.xlsx`, à remplir par l'agent.
 - Agent : David cherche sur Fiverr. Paiement dans Fiverr seulement.
 - Un modèle entre en boutique si son coût livré respecte la règle D-34. Pub : même budget (150 € d'arrêt), jugée au niveau de la boutique ; 3 à 5 modèles poussés, le reste à enchère plus basse.
+
+## D-105 — Mots précis d'horloges : trop petits ; base « horloge murale » (Semrush France, capture partielle du 23/12)
+- 55 mots demandés, 17 lignes visibles (bas du tri par volume). À 20/mois : murale campagne, carte du monde, fer forgé, gare, mécanisme apparent, soleil, steampunk, style ancien, rondin de bois, style ancien (sans murale), style usine. À 10 : métal noir, murale métal noir. À 0 : métal et bois (2 formes). Sans donnée : grande chiffres romains, géométrique. Haut du tableau non vu.
+- Décision : tous les titres commencent par « Horloge murale », puis style recherché (grande, vintage, industrielle, bois, noire), puis détail et taille confirmée. Pas de campagne par forme.
+- « horloge murale » (14 800, CPC 0,18) = clientèle large, comparaison à 22–48 € ; mots de style = 10 910. Suivre les deux séparément dans les termes de recherche.
