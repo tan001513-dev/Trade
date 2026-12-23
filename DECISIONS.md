@@ -1310,3 +1310,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 
 ## D-126 — Mention sur les images retirée du pied de page (23/12/2026)
 - Demande de David. La mention reste sur la page « La maison Grande Aiguille ». À supprimer là aussi une fois les visuels IA remplacés par des photos réelles.
+
+## D-127 — Exemple de pub vidéo, La Machine (23/12/2026)
+- Demande de David. 13,5 s, 1080 × 1920, `media/pub/la-machine-pub-verticale.mp4`. Montage maison à partir des visuels existants, son créé par programme (aucun droit musical), 0 crédit.
+- Ne pas diffuser en l'état : horloge et mouvement issus d'IA ; prix, 45 cm et rotation des engrenages à confirmer par l'agent.
