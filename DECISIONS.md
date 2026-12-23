@@ -1234,3 +1234,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - « 180 » compris comme la roue crantée noire à 180 ¥ (à confirmer).
 - A La Grande Roue 180 ¥ (965343254765, min 1 ; petites roues mois et jour) ; B La Roue argentée 180 ¥ (535333311701, min 1) ; C Le Grand Rouage 280 ¥ (1040127370396) ; D Le Coffre-fort 595 ¥ (923172009047) ; E L'Explorateur 415 ¥ (1079571518378) ; F Le Hublot riveté 588 ¥ (904854163275). Tous minimum 1.
 - Risque A et B : Invotis a vendu une horloge murale à engrenages dès 2010 ; ressemblance et droits sur le dessin à vérifier avant vente.
+
+## D-116 — Style « sculpture murale » demandé par David (n°170 du tri, 23/12)
+- D-115 reposait sur une mauvaise lecture (180 au lieu de 170). Style voulu : soleil, pétales, métal doré.
+- Candidates, choix David attendu : 1 L'Étoile bleue 115 ¥ (694061083619, min 5) ; 2 Le Soleil royal 108 ¥ (1095991561462, min 1, 15 pouces au titre ≈ 38 cm, à clarifier) ; 3 La Fleur bleue 85 ¥ (897910151965, min 1) ; 4 La Lune dorée 80 ¥ (1067365463484, min 1) ; 5 Le Dahlia noir 126,7 ¥ (1107401806569, min 2) ; 6 Les Constellations 95 ¥ (809808938545, min 1) ; 7 Le Paon 72 ¥ (592125636362, min 1) ; 8 Le Feu d'artifice 61 ¥ (727839920953, min 1).
+- Prix France (recherche web) : soleil doré 59 cm Table Passion 119 € (La Redoute) ; Solura 45 cm 58,16 € (Vente-unique).
+- Volume « horloge soleil » et proches : inconnu, à lire dans Semrush. Risque : tiges fines, casse au transport.
