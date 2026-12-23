@@ -191,3 +191,12 @@ Note de 1 à 5 par critère, chaque note sourcée. Une donnée inconnue vaut 2 e
 - [ ] Corriger Livraison / CGV / Confidentialité (origine et délai)
 - [ ] Articles chaleur : retirer les liens produits ou masquer
 - [ ] Refaire CAMPAGNE-SHOPPING.md
+
+## Boutique Grande Aiguille (D-122)
+- [x] Nom, logo, 22 fiches, collections, pages, thème non publié
+- [ ] David : envoyer le message aux 3 agents, puis confirmer prix, tailles, délai
+- [ ] David : vérifier le nom sur data.inpi.fr, acheter le domaine .fr
+- [ ] David : SIRET, adresse, e-mail, médiateur → CGV et mentions légales
+- [ ] Remplacer les images par de vraies photos, ajouter les vidéos des rouages
+- [ ] Archiver les produits de la fontaine avant de publier le thème
+- [ ] Publier le thème (accord explicite de David)

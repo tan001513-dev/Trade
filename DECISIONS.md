@@ -1279,3 +1279,13 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Prix affichés en France, rouages mobiles : Mon Horloge Murale 50 cm 219,90 € ; Deco-cadres 60 cm 145 € ; Maison d'un Rêve 88 cm 239 €. Sans preuve de volume. La Machine peut être testée à 99,90 € (coût livré max 36,2 €).
 - 1688 a affiché un contrôle anti-robot le 23/12 : recherche arrêtée, non contourné.
 - Tableau agent : feuille « Sizes » ajoutée (6 modèles × 3 tailles).
+
+## D-122 — Boutique « Grande Aiguille » construite (23/12/2026)
+- Nom validé par David. Logo dans `logo/` (`grande-aiguille-*`, `symbole-*`, `icone.*`). Disponibilité INPI : inconnue, à vérifier sur data.inpi.fr. Domaines grandeaiguille.fr et .com libres au 23/12 (RDAP).
+- Thème « Grande Aiguille - horloges » (206361035135), copie non publiée. Le thème en ligne (fontaine) n'a pas été modifié.
+- Créés dans Shopify : 22 produits, 6 collections, 2 menus (`horloges-principal`, `horloges-aide`), 4 pages (tailles, livraison, retours, la maison). Ils sont actifs sur le canal Boutique en ligne, donc accessibles par adresse ou recherche sur la boutique actuelle, qui n'a pas de mot de passe.
+- **Provisoire, à confirmer par l'agent** : tous les prix ; les tailles 50/60/80 cm de L'Orbite, La Planche et La Romaine claire ; le délai « 7 à 10 jours ouvrés » (réglage du thème) ; les matières lues sur les annonces.
+- **Diamètre inconnu, non affiché** : 3, 4, 7, 8, 9, 10, 11, 13, 14, 15, 18, 19, 20, 21.
+- Images : mises en scène par IA (mention en pied de page). À remplacer par les photos réelles de l'agent ou de l'échantillon avant l'ouverture.
+- Vidéos des rouages prêtes (`media/horloges/*-rouages.mp4`), non envoyées à Shopify : envoi refusé par une règle de permission.
+- CGV : la version en ligne parle d'accessoires pour animaux. À réécrire pour les horloges avant l'ouverture (identité, SIRET, médiateur).
