@@ -1221,3 +1221,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Aucun 5e style mural au-dessus de 1 000 recherches hors catalogue. Scandinave 420, dorée 260, miroir 240 : trop petits.
 - Entrées de menu à créer avec les 16 modèles : Originales (1 900, CPC 0,22) ; Grandes horloges (environ 3 000) si 58-60 cm confirmés ; Silencieuses (870) si l'agent confirme par modèle.
 - Un même modèle peut être dans plusieurs sections.
+
+## D-114 — Rayon « Premium » : 4 pièces, 17 à 20 (demande David, 23/12)
+- Le tri D-98 excluait les prix au-dessus de 140 ¥. Nouvelle lecture : 16 recherches 1688, 187 horloges entre 110 et 650 ¥.
+- 17 Le Grand Rouage 280 ¥ (1040127370396, min 1) ; 18 L'Explorateur 415 ¥ (1079571518378, min 1, engrenages métal selon le titre) ; 19 L'Olivier 220 ¥ (727232845223, min 2, 16 pouces ≈ 40 cm) ; 20 La Boussole 299 ¥ (881113005388, min 1). Tailles 17, 18, 20, poids et matières : inconnus.
+- Coût livré max (CPC 0,22) : 199,90 → 90,9 € à 1 % / 72,6 € à 0,5 % ; 249,90 → 118,3 / 99,9 ; 299,90 → 145,7 / 127,3. Retenir 0,5 % : prix élevé, conversion supposée plus basse.
+- Repères France (recherche web) : Fresco 60 cm engrenages mobiles 149 € (bol.com) ; engrenages verre noir 76 cm 119,99 € (ManoMano) ; La Redoute engrenages 493,90 €. Un modèle comparable à 120–150 € existe donc.
+- Écartés : 80 cm à 598–635 ¥ (port), minimum 5 ou plus.
+- Pub : vitrine d'abord, hors premier test sauf devis favorable. Tableau : `data/devis-agent-murales-premium.xlsx`.
