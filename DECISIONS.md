@@ -1338,3 +1338,13 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Demande de David : rotation subtile et logique. Chaque engrenage tourne sur un axe fixe ; voisins en sens inverse ; vitesses selon le nombre de dents (central 7°/s, petits 13 à 17°/s, grands 2,3°/s). Dents vérifiées : recouvrement sous 1 % d'une dent. Aiguille toujours par à-coups, calée sur les clics.
 - Matière prise sur 4 images IA (24 crédits). Moteur : `media/pub/moteur-film/`. Version engrenages fixes gardée : `media/pub/la-machine-film-engrenages-fixes.mp4`.
 - Disposition et nombre de dents ajustés pour un engrènement juste : ils diffèrent un peu du produit. À ne pas diffuser avant la vraie vidéo de l'agent.
+
+## D-133 — SEO refait et Merchant Center préparé (23/12/2026)
+- 22 fiches : titre et description Google, catégorie « Horloges murales », paragraphe « Où l'accrocher ». Aucune taille ni matière inventée.
+- 4 pages de vente sur des recherches mesurées : grandes (« horloge murale grande » 2 400/mois, D-86), noires (210), dorées (260), chiffres romains (170 + 30). Cinq modèles au plus. Un guide comparatif : `/pages/choisir-horloge-murale`.
+- Choix : pas de série d'articles IA. Une vidéo SEO transmise par David va dans le même sens (pages qui vendent plutôt que blog) ; avis d'un créateur, sans chiffres.
+- Technique, lu dans le code reçu par un navigateur : page déclarée en français (elle suivait la langue de la boutique, anglais), fil d'Ariane, politique de retour, prix par taille. Anciennes pages fontaine en « noindex » dans le nouveau thème. Robots des IA non bloqués.
+- 66 images produit étiquetées « créées par IA » ; l'étiquette reste après passage chez Shopify (testé).
+- Plan du site : ne contient pas encore les horloges, seulement les anciennes pages. À recontrôler.
+- Attente réaliste : domaine neuf, aucun lien entrant. Pas de trafic gratuit notable avant plusieurs mois (confiance 80 %). Merchant Center et fiches gratuites peuvent agir plus tôt.
+- Détail : `MERCHANT-CENTER.md`.
