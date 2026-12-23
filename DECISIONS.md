@@ -1289,3 +1289,5 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Images : mises en scène par IA (mention en pied de page). À remplacer par les photos réelles de l'agent ou de l'échantillon avant l'ouverture.
 - Vidéos des rouages prêtes (`media/horloges/*-rouages.mp4`), non envoyées à Shopify : envoi refusé par une règle de permission.
 - CGV : la version en ligne parle d'accessoires pour animaux. À réécrire pour les horloges avant l'ouverture (identité, SIRET, médiateur).
+- Contrôlé par capture : accueil (ordinateur, mobile), rayon Vintage, toutes les horloges (mobile), fiches L'Orbite (50 et 80 cm), La Machine, La Planche (mobile), guide des tailles, recherche, contact, panier vide. Non contrôlé : panier rempli, paiement.
+- La langue principale de la boutique est l'anglais alors que les textes sont en français : à passer en français dans Paramètres > Langues avant l'ouverture.
