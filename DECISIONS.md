@@ -1245,3 +1245,4 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Page privée « Tri des horloges » : https://claude.ai/artifact/CiZ4a3we51Rbq2XmBMELZm (slug 5ee1c749-4018-460c-aa49-41a601c9a9a0). Choix lisibles dans la collection `votes` (id = offre 1688, ok = validé, n = numéro du tri).
 - 236 cartes : 252 moins 16 (3 non-horloges, 4 copies de marque, 3 horloges à photo d'artiste, 3 gabarits vides, 3 à poser). Mêmes numéros que le tri D-98.
 - Le catalogue final sera refait à partir de ces choix. D-114 à D-116 en attente.
+- 23/12, demande David : tri par rayon. 9 rayons : Sculptures et soleils 28, Engrenages 46, Bois et métal 32, Design moderne 29, Grandes en métal 27, Vintage et rétro 16, Monde et arbre de vie 10, Cadrans classiques 23, Fantaisie et cuisine 25. Choix déjà faits conservés.
