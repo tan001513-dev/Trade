@@ -1198,3 +1198,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - L'Éclat (48, lumineuse) : alimentation et marquage CE à vérifier avant vente.
 - Exclus : enfant, numérique, coucou, cuisine, stickers.
 - Devis prioritaire : 1, 2, 6, 17, 25 et 41 L'Orbite. Pub toujours limitée à 5 modèles et 150 €.
+
+## D-110 — Catalogue final : 16 modèles, 4 par rayon, remplace D-104 et D-109 (23/12)
+- Bois et métal : 1 La Planche, 2 La Romaine claire, 3 Le Rondin, 4 Le Chevron. Industriel : 5 Le Mécanicien, 6 La Machine, 7 L'Atelier, 8 La Manufacture. Design moderne : 9 L'Orbite, 10 Le Grand Douze, 11 La Palme, 12 Le Croissant. Vintage et rétro : 13 L'Entrepôt, 14 La Vieille Ville, 15 Le Bronze, 16 Les Feuilles.
+- Nouvelle numérotation. Tous à 1 pièce minimum (page catalogue 1688). Liens : `data/devis-agent-16-horloges.xlsx`.
+- Choix = minimum 1, variété, style, prix concurrents ; ventes non prouvées.
+- Pub : 1, 2, 3, 5, 9 en premier, selon coût livré.
