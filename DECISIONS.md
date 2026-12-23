@@ -1307,3 +1307,6 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Autorisation de David. Vidéos de La Machine et de L'Horloger ajoutées en 2e position sur leurs fiches (statut prêt). Elles ont été générées par IA : à remplacer par une vraie vidéo de l'agent avant l'ouverture, le mouvement réel des engrenages est inconnu.
 - Lecture automatique sans son quand la vidéo est à l'écran, en boucle ; arrêt hors écran ; pas de lecture si le visiteur a réduit les animations ou l'a mise en pause (vérifié sur maquette locale). La colonne d'achat suit le défilement sur ces 2 fiches (non vérifié en défilement réel).
 - Thème enregistré, non publié. Les médias sont liés aux produits, donc visibles aussi sur la boutique actuelle.
+
+## D-126 — Mention sur les images retirée du pied de page (23/12/2026)
+- Demande de David. La mention reste sur la page « La maison Grande Aiguille ». À supprimer là aussi une fois les visuels IA remplacés par des photos réelles.
