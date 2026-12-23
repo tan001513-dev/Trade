@@ -1143,3 +1143,10 @@ Métal et bois : La Planche 1053645396297, La Romaine claire 738910707367, La Ro
 ## D-101 — Ajout de 5 vintage industriels au catalogue (15 modèles, 23/12)
 La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 1003209286558 (98 ¥, visé 119,90 €), La Roue dentée 970287212983 (54 ¥), L'Entrepôt 671489077431 (18 pouces ≈ 46 cm, envoi à l'unité annoncé, 75 ¥, visé 89,90 €, livré max 30,7 €), La Grange 668241061365 (32 ¥). (Annonces 1688.)
 - Le test pub reste à 3 modèles ; La Manufacture ressemble au modèle déjà vendu 89,90–109,90 € par Ma Petite Horlogerie.
+
+## D-102 — Catalogue refait : 15 modèles, remplace D-100 et D-101 (23/12)
+- Nouveau critère lu sur les pages catalogue 1688 : quantité minimum. 14 modèles sur 15 à 1 pièce ; La Verrière à 2.
+- Retirés : La Roue dentée (min 35), L'Horizon (2), La Grange (2), ancienne Manufacture 607380781917 (2). Bois ondulé écarté aussi (10).
+- Trio pub : 1 La Planche 1053645396297, 2 La Romaine claire 738910707367, 3 Le Mécanicien 1003209286558.
+- Autres : 4 L'Atelier 582088756646 ; 5 La Manufacture 560505172289 (58 cm, MDF au titre) ; 6 L'Atelier laiton 684817130346 ; 7 La Machine 985786200462 (18 pouces, 100+ vendues) ; 8 L'Entrepôt 671489077431 ; 9 Le Bronze 671622544540 ; 10 La Romaine foncée 866369968833 ; 11 La Vieille Ville 1016298791074 ; 12 Le Chevron 1054898643325 ; 13 La Gare 612437633235 (60 cm) ; 14 L'Éolienne 830250061225 ; 15 La Verrière 611067327567.
+- Ventes : affichées pour La Machine seulement ; les autres inconnues. Classement = minimum, style, variété, concurrence vue ; pas une preuve de ventes.
