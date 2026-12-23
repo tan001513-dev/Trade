@@ -1348,3 +1348,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Plan du site : ne contient pas encore les horloges, seulement les anciennes pages. À recontrôler.
 - Attente réaliste : domaine neuf, aucun lien entrant. Pas de trafic gratuit notable avant plusieurs mois (confiance 80 %). Merchant Center et fiches gratuites peuvent agir plus tôt.
 - Détail : `MERCHANT-CENTER.md`.
+
+## D-134 — Fiches : origine et garantie retirées des questions (23/12/2026)
+- Demande de David : phrase « entrepôt de notre partenaire en Chine » + suivi, et question « Est-elle garantie ? » supprimées des 22 fiches.
+- Conservé : la garantie légale de deux ans dans les CGV et la page Retours (information due au client) ; l'origine sur les pages Livraison et La maison.
