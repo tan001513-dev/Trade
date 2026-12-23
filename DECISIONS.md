@@ -1328,3 +1328,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Recherche : sur les horloges de ce type vendues ailleurs, les engrenages tournent mais sont décoratifs, avec leurs propres piles (souvent 2 AA pour eux, 1 AA pour l'heure), sans lien avec les aiguilles. Sources : résultats Amazon, Nerdtechy, Walmart. Castorama (46 cm) : un avis entend un peu le mécanisme engrenages activés.
 - Modèle exact (1688 985786200462) : page bloquée par une vérification, non contournée. Mouvement non prouvé. Questions pour l'agent : quels engrenages tournent, piles séparées, bruit, arrêt possible.
 - Les vidéos de la fiche La Machine, de L'Horloger et la pub verticale montrent encore des engrenages qui tournent : à ne pas diffuser avant la vraie vidéo.
+
+## D-131 — Fiche produit revue pour la conversion (23/12/2026)
+- Constat : trafic Google Shopping = arrivée directe sur la fiche, surtout sur téléphone. Corrigé dans le thème non publié : choix de quantité retiré, garanties placées sous le bouton, barre d'achat fixe sur téléphone, bloc « Avant de commander » (6 questions, faits déjà présents dans Livraison et Retours).
+- Reste bloquant : 14 fiches sur 22 sans diamètre ; La Machine et L'Horloger sans matière ; mentions légales, CGV, confidentialité avec champs vides ; aucune photo réelle ; délai 7 à 10 jours non confirmé ; paiements à vérifier.
+- Décidé : pas de faux avis, faux stock, compte à rebours ni prix barré.
