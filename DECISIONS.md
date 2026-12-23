@@ -1216,3 +1216,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-112 — Boutique 100 % horloges murales (décision David, 23/12)
 - Rayon « À poser » (17 à 20) retiré, D-111 annulée. Retour à D-110 : 16 modèles, 4 rayons, mêmes numéros.
 - Fichiers valables : catalogue-16-horloges.pdf et `data/devis-agent-16-horloges.xlsx`.
+
+## D-113 — Sections transversales proposées, sans nouveau produit (23/12)
+- Aucun 5e style mural au-dessus de 1 000 recherches hors catalogue. Scandinave 420, dorée 260, miroir 240 : trop petits.
+- Entrées de menu à créer avec les 16 modèles : Originales (1 900, CPC 0,22) ; Grandes horloges (environ 3 000) si 58-60 cm confirmés ; Silencieuses (870) si l'agent confirme par modèle.
+- Un même modèle peut être dans plusieurs sections.
