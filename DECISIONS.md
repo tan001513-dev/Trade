@@ -1071,3 +1071,9 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Plafond 34,0 € pour 89,90 € (1 % de conversion). Le 60 cm AliExpress passe de justesse avec port ; le 80 cm demande un prix de vente d'au moins 115 €.
 - CJdropshipping : vérification humaine, non contournée.
 - À confirmer : prix final, taxes d'import, délai, emballage.
+
+## D-90 — Horloge à chiffres romains : premier modèle candidat (photos David, 23/12)
+- Google, produits sponsorisés : Murs du Temps « Grande Horloge Chiffre Romain noir / 40 cm » 199 €, port gratuit, retours 30 j ; modèle proche chez Leroy Merlin 256,99 €.
+- AliExpress, modèle visuellement identique : 29,99 € TVA incluse, droits de douane en plus, 4,9/5, 9 avis fournisseur, 96 ventes environ, 0 avis français. Taille, port et délai non visibles.
+- 199 € est un prix affiché, sans preuve de volume vendu. Repère inverse : 60 cm métal à 79,99–89,99 € chez Vente-unique.
+- Hypothèse livrée 33 € (3 € de droits supposés), CPC 0,18, 1 % de conversion : reste par vente 7,8 € à 89,90 ; 14,4 € à 99,90 ; 27,5 € à 119,90.
