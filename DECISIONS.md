@@ -1156,3 +1156,10 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - En réserve : Wiio (~4,5, 462 avis) et SourcinBox (4,5, 149 avis), avis partagés.
 - Limite : chiffres issus d'extraits de recherche, pages non ouvertes (hôtes bloqués) ; Trustpilot à revérifier par David.
 - Portefeuille prépayé : recharger seulement le montant d'une commande.
+
+## D-104 — Catalogue élargi à 40 modèles, remplace D-102 (23/12)
+- Décision David : pas de limite à 15, tous les bons modèles. Retenu : 40 sur 252, tri visuel (style loft), minimum ≤ 2 pièces ou inconnu (4 modèles : La Scierie, La Roue dentée, La Turbine, La Sangle), sans doublon évident.
+- Écartés aussi : copies visibles de marques ou designs connus (cadran type Rolex, Bape, horloges type Nelson et Nomon).
+- Liste et liens : `data/devis-agent-horloges.xlsx`, à remplir par l'agent.
+- Agent : David cherche sur Fiverr. Paiement dans Fiverr seulement.
+- Un modèle entre en boutique si son coût livré respecte la règle D-34. Pub : même budget (150 € d'arrêt), jugée au niveau de la boutique ; 3 à 5 modèles poussés, le reste à enchère plus basse.
