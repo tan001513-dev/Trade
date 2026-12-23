@@ -1246,3 +1246,15 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - 236 cartes : 252 moins 16 (3 non-horloges, 4 copies de marque, 3 horloges à photo d'artiste, 3 gabarits vides, 3 à poser). Mêmes numéros que le tri D-98.
 - Le catalogue final sera refait à partir de ces choix. D-114 à D-116 en attente.
 - 23/12, demande David : tri par rayon. 9 rayons : Sculptures et soleils 28, Engrenages 46, Bois et métal 32, Design moderne 29, Grandes en métal 27, Vintage et rétro 16, Monde et arbre de vie 10, Cadrans classiques 23, Fantaisie et cuisine 25. Choix déjà faits conservés.
+
+## D-118 — Choix sur preuves de vente, 12 horloges, 3 rayons (demande David, 23/12)
+- Tri par balayage arrêté : le goût de David ne prouve pas la vente. 5 horloges maximum par rayon.
+- Preuves (recherche web ; prix et nombres d'avis variables selon la date, pages non lues en direct) :
+  - Maisons du Monde, rouages : Roby 70 cm 79,99 €, 170 avis ; Plano 68-70 cm 69,99 €, 81 ; Josh 79 cm, 59 ; Wayne 119 €, 49 ; Yonkers 80 cm 109 €, 44. Total 403.
+  - Leroy Merlin : Mécanisme doré 80 cm, rouages qui tournent, 179 €, 123 avis, note 3,5/5.
+  - Maisons du Monde, autres : Mécano 60 cm 29,99 €, 250 à 294 avis ; Hamra cercles dorés 60 cm 29,99 €, 224 ; Texas 88 cm, 127 ; Dubai soleil doré 60 cm 36,99 €, 105 ; Durban carte du monde 69,99 €, 48 ; Edvin bois 100 cm, 33.
+- Lecture : au-dessus de 60 €, les rouages sont le style le mieux prouvé. Cela corrige D-108 (« 0 engrenage »), limité à 3 petites boutiques. Métal noir simple et cercles dorés : très demandés mais à 29,99 €, coût livré max trop bas. Limite : avis = ventes de grandes enseignes, pas d'une boutique inconnue.
+- Mécontentement récurrent : mécanisme qui grince ou s'arrête, aiguilles fragiles ou peu lisibles. À contrôler sur l'échantillon.
+- Catalogue : À rouages 1 La Machine, 2 Le Grand Mécanisme (989123472392, 71 cm métal, 168 ¥, min 5), 3 L'Horloger (1043936541712), 4 Le Gousset (1056646125482, 199 ¥), 5 La Manufacture. Métal et bois 6 Le Globe (1016412140436), 7 La Parisienne (644871501549, 1 000+ vendues, min 2), 8 L'Orbite, 9 La Planche. Soleils et fleurs 10 L'Étoile bleue (min 5), 11 La Fleur bleue, 12 Le Soleil royal.
+- « Rouages qui tournent » = titre usine, à confirmer par l'agent.
+- Remplace D-110 à D-117. Tableau : `data/devis-agent-12-valeurs-sures.xlsx`. Pub en premier : 1, 2, 3, selon coût livré.
