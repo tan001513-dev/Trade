@@ -1129,3 +1129,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Correction D-97 : l'annonce 605721945036 (78 ¥) n'existe plus (redirection 404 sur m.1688.com).
 - Correction D-97 : AliExpress réglé sur la France affiche surtout 52,69–79,69 € pour une 60 cm métal ; les moins chères 37,79 et 40,59 € (prix d'appel, port non lu). La fourchette 26–35 € était trop optimiste. 1688 + agent (32–40 € au poids réel) redevient compétitif.
 - Accès : AliExpress a demandé une vérification sur 5 pages sur 6 ensuite ; arrêt, non contourné.
+
+## D-99 — Ligne loft confirmée, 3 modèles (23/12)
+- 1 Engrenages noirs 55 ¥ (1688 offer/582088756646 ; titre : grande taille, métal, LOFT industriel, envoi à l'unité) ; 2 planche de bois 69 ¥ (1053645396297) ; 3 romaine bois clair 49 ¥ (738910707367).
+- Écartés : bois ondulé (style nature/bohème), carte du monde (concurrencée).
+- Agent privé : option ouverte. Même devis à demander à CJ et à 2 agents ; aucun paiement avant devis écrit et échantillon. Délais annoncés par un blog commercial : 20–45 jours en standard, à faire confirmer (limite David : 7–8 jours).
