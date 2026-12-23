@@ -1045,3 +1045,9 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Restent 3 : sacoche vélo (5 400 ; 0,11 €), table puzzle + tapis (4 400 + 2 900 ; 0,09 €), horloge murale (14 800 ; 0,18 €).
 - Coût livré max (D-34, conversion 1 %) : sacoche à 59,90 € → 23,4 € ; table puzzle à 89,90 € → 41,5 € ; horloge à 49,90 € → 12,1 €.
 - Prochaine étape : déclinaisons dans Keyword Magic Tool, puis concurrents et prix fournisseur livré.
+
+## D-86 — Horloge murale passe devant la sacoche vélo (23/12)
+- Demande (captures David) : horloge 14 800 + « design » 3 600 + « grande » 2 400, CPC 0,18, creux ≈ 55 % du pic. Sacoche 5 400 + guidon 1 900 (hors doublons et Decathlon), CPC 0,11, saison de mai à octobre environ. Totaux bruts Semrush (148 200 et 72 700) non retenus : doublons, marques, hors sujet.
+- Grand format 60 cm métal vendu 79,99–89,99 € (Vente-unique, Kaufland). Prix visé 79,90 € → coût livré max 28,5 € à 1 % de conversion, 43,5 € à 2 %.
+- Boutiques spécialisées trouvées : murs-du-temps.com, horlogedesign.fr, horlogerducoin.com, cotehorloge.com, ma-petite-horlogerie.com. Âge et revenu inconnus : à vérifier sur Brandsearch.
+- Inconnu : prix usine d'une 60 cm métal, transport d'un colis encombrant, casse.
