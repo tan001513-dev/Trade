@@ -1265,3 +1265,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - 17 des 21 validées par David dans le tri ; 2, 4, 10 et 21 non soumises ou non triées.
 - Demande par rayon (Semrush) : design 4 500, bois 3 430, vintage et rétro 2 090. Ventes prouvées seulement pour le style rouages ; moderne, vintage et bois reposent sur les recherches et parfois sur les ventes usine.
 - Devis prioritaire : 1, 2, 3, 6, 11, 15. Pub : 5 modèles maximum, selon coût livré. Tableau : `data/devis-agent-21-horloges.xlsx`.
+
+## D-120 — Catalogue à 22 horloges, noir et blanc cassé ajoutés (demande David, 23/12)
+- Remplace la liste de D-119. Entrées : 4 Le Rouage blanc (1058783640184, 99 ¥, plastique, à la place du Gousset), 14 L'Ivoire (849973572336, 58 ¥), 22 La Marguerite (1082184330156, 65 ¥, 60 cm au titre, à la place du Soleil royal).
+- Rayons : À rouages 1-5, Design moderne 6-10, Vintage et rétro 11-15, Bois et métal 16-19, Soleils et fleurs 20-22.
+- « Horloge noire » 210 recherches/mois ; blanc cassé inconnu : filtre de couleur, pas de rayon. Finition mate à confirmer.
+- Devis prioritaire : 1, 2, 3, 6, 11, 16. Tableau : `data/devis-agent-22-horloges.xlsx`.
