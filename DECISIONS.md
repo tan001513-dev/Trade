@@ -1087,3 +1087,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Ma Petite Horlogerie : bois/nordique 20 (médiane 79,90), numérique 14 (69,90), sticker/miroir/3D 10 dont 9 dans le top 40 (44,90), industriel/engrenage/romain 10 (76,90), cuisine/salle de bain 10 (54,90), coucou 2. Biais : le nombre dépend aussi de la taille du catalogue.
 - Présence en meilleures ventes : industriel/engrenages chez 5 (Murs du Temps, Horloge Design, Ma Petite Horlogerie, La Belle Horloge, Mon Horloge Murale) ; bois/scandinave chez 5 (Mon Horloge Murale, Horloge Design, Temps des Horloges, Côté Horloge, Ma Petite Horlogerie).
 - Proposition : regrouper les deux en « loft : métal noir et bois », 60 cm. Inconnu : volumes « horloge murale bois » et « scandinave ».
+
+## D-93 — Style loft (métal noir + bois) : demande validée (Semrush France, captures du 23/12)
+- Bois : horloge bois 1 600 (0,25) + murale bois 1 300 (0,22) + scandinave 210 + murale scandinave 210 + grande murale bois 110 = 3 430 (seuil fixé : 3 000). Variantes « en bois » et pluriels non comptées.
+- Style complet : industriel/vintage 4 050 + bois 3 430 + noire 480 + loft 20 + bois et métal 10 = 7 990. Avec grande 2 400, géante 260, salon 260 = 10 910, sans « design » (3 600) ni « moderne » (590).
+- « loft » n'est pas un mot recherché : ambiance seulement, titres en bois / vintage / industrielle.
+- CPC retenu 0,22 : coût livré max 36,2 € à 99,90 et 47,1 € à 119,90 (1 %).
+- Reste à valider : 3 modèles sous ces plafonds.
