@@ -1240,3 +1240,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Candidates, choix David attendu : 1 L'Étoile bleue 115 ¥ (694061083619, min 5) ; 2 Le Soleil royal 108 ¥ (1095991561462, min 1, 15 pouces au titre ≈ 38 cm, à clarifier) ; 3 La Fleur bleue 85 ¥ (897910151965, min 1) ; 4 La Lune dorée 80 ¥ (1067365463484, min 1) ; 5 Le Dahlia noir 126,7 ¥ (1107401806569, min 2) ; 6 Les Constellations 95 ¥ (809808938545, min 1) ; 7 Le Paon 72 ¥ (592125636362, min 1) ; 8 Le Feu d'artifice 61 ¥ (727839920953, min 1).
 - Prix France (recherche web) : soleil doré 59 cm Table Passion 119 € (La Redoute) ; Solura 45 cm 58,16 € (Vente-unique).
 - Volume « horloge soleil » et proches : inconnu, à lire dans Semrush. Risque : tiges fines, casse au transport.
+
+## D-117 — Tri par balayage des 252 horloges (demande David, 23/12)
+- Page privée « Tri des horloges » : https://claude.ai/artifact/CiZ4a3we51Rbq2XmBMELZm (slug 5ee1c749-4018-460c-aa49-41a601c9a9a0). Choix lisibles dans la collection `votes` (id = offre 1688, ok = validé, n = numéro du tri).
+- 236 cartes : 252 moins 16 (3 non-horloges, 4 copies de marque, 3 horloges à photo d'artiste, 3 gabarits vides, 3 à poser). Mêmes numéros que le tri D-98.
+- Le catalogue final sera refait à partir de ces choix. D-114 à D-116 en attente.
