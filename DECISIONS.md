@@ -1094,3 +1094,7 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - « loft » n'est pas un mot recherché : ambiance seulement, titres en bois / vintage / industrielle.
 - CPC retenu 0,22 : coût livré max 36,2 € à 99,90 et 47,1 € à 119,90 (1 %).
 - Reste à valider : 3 modèles sous ces plafonds.
+
+## D-94 — Aperçu boutique loft (23/12)
+- Image d'ambiance générée (`media/horloges/hero-loft.jpg`), 18 crédits Kie, solde 327,97. Elle montre une horloge inventée, trop grande pour une 60 cm (environ 120 cm face au canapé) : à refaire avec le vrai produit avant publication.
+- Aperçu et planche envoyés à David, non publiés : les photos produits viennent d'un concurrent et servent au choix seulement.
