@@ -1318,3 +1318,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-128 — Film cinéma La Machine et preuve des engrenages mobiles (23/12/2026)
 - Film 21,5 s, 1920 × 1080, `media/pub/la-machine-film-cinema.mp4` : 4 plans IA (Kie : images puis Kling 2.5 Turbo), son créé par programme. 282 crédits (801,97 → 519,97). Défauts retirés au montage : reflet rouge, couronne inventée. À ne pas diffuser avant contrôle du produit réel : matière, finition et mouvement viennent de l'IA.
 - Engrenages mobiles : source = titres des annonces 1688 (pas Alibaba). La Machine « 动态转动 » (dynamique, tournant) ; L'Horloger « 可旋转动态齿轮 » (engrenages dynamiques rotatifs) ; Le Rouage blanc « 转动齿轮 » (engrenages tournants) ; Le Grand Mécanisme « 动态齿轮 » (engrenages dynamiques). La Manufacture : fixe. Aucune vidéo réelle vue ; nombre d'engrenages qui tournent et vitesse : inconnus.
+
+## D-129 — Son du film La Machine refait (23/12/2026)
+- Demande de David : entendre les clics, ambiance intrigante. Clics à 2 par seconde au premier plan, cliquetis d'engrenages sur les plans 1 et 3, grave et boîte à musique en fond, silence puis un dernier clic sur le nom. Son créé par programme (`media/pub/la-machine-film-son.py`), 0 crédit, aucun droit musical.
+- Le bruit réel de l'horloge est inconnu. Ne pas écrire « silencieuse » à côté de ce film, et ne pas le diffuser si l'agent confirme un mécanisme silencieux sans le préciser au client.
