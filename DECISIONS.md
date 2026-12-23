@@ -1051,3 +1051,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Grand format 60 cm métal vendu 79,99–89,99 € (Vente-unique, Kaufland). Prix visé 79,90 € → coût livré max 28,5 € à 1 % de conversion, 36,0 € à 2 %.
 - Boutiques spécialisées trouvées : murs-du-temps.com, horlogedesign.fr, horlogerducoin.com, cotehorloge.com, ma-petite-horlogerie.com. Âge et revenu inconnus : à vérifier sur Brandsearch.
 - Inconnu : prix usine d'une 60 cm métal, transport d'un colis encombrant, casse.
+
+## D-87 — Boutiques d'horloges : best-sellers relevés (23/12)
+- Brandsearch (estimations, 2 crédits, quota épuisé jusqu'au 26/12) : murs-du-temps.com, créée vers 02/2023, 8 915 visites/mois, 17,7–32,1 k€/mois, +93 % sur 90 j, 41 % recherche naturelle, 15 % recherche payante. horlogedesign.fr, créée vers 03/2025, 4 508 visites, 10,9–19,8 k€/mois, −59 % sur 90 j, 31 % recherche payante. Aucune pub Meta active.
+- Critère « 2 boutiques de plus d'un an avec revenu » : rempli sur estimations. Il s'agit de chiffre d'affaires, pas de bénéfice, et la fourchette paraît haute : 8 915 visites × 1 % × 80 € ≈ 7,1 k€.
+- Tri popularité Ma Petite Horlogerie : 1 autocollante 44,90 ; 2 et 3 modèles 3D ; 6 zodiacale 114,90 ; 8 vintage à engrenages 89,90–109,90.
+- Meilleures ventes déclarées : Murs du Temps (coucou, engrenages dorés, 3D), Horloge Design (engrenages métalliques 40 cm 119,90). Pages non lues en direct : contrôle anti-robot, non contourné ; source = extraits de recherche.
+- Choix à chiffrer : horloge à engrenages, 89,90 € → coût livré max 34,0 € à 1 % de conversion, CPC 0,18. Autocollante 44,90 € → 9,4 €.
