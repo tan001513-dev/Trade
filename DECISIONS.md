@@ -1314,3 +1314,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-127 — Exemple de pub vidéo, La Machine (23/12/2026)
 - Demande de David. 13,5 s, 1080 × 1920, `media/pub/la-machine-pub-verticale.mp4`. Montage maison à partir des visuels existants, son créé par programme (aucun droit musical), 0 crédit.
 - Ne pas diffuser en l'état : horloge et mouvement issus d'IA ; prix, 45 cm et rotation des engrenages à confirmer par l'agent.
+
+## D-128 — Film cinéma La Machine et preuve des engrenages mobiles (23/12/2026)
+- Film 21,5 s, 1920 × 1080, `media/pub/la-machine-film-cinema.mp4` : 4 plans IA (Kie : images puis Kling 2.5 Turbo), son créé par programme. 282 crédits (801,97 → 519,97). Défauts retirés au montage : reflet rouge, couronne inventée. À ne pas diffuser avant contrôle du produit réel : matière, finition et mouvement viennent de l'IA.
+- Engrenages mobiles : source = titres des annonces 1688 (pas Alibaba). La Machine « 动态转动 » (dynamique, tournant) ; L'Horloger « 可旋转动态齿轮 » (engrenages dynamiques rotatifs) ; Le Rouage blanc « 转动齿轮 » (engrenages tournants) ; Le Grand Mécanisme « 动态齿轮 » (engrenages dynamiques). La Manufacture : fixe. Aucune vidéo réelle vue ; nombre d'engrenages qui tournent et vitesse : inconnus.
