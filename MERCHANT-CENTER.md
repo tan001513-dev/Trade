@@ -12,12 +12,14 @@ Ne pas envoyer la boutique à Google avant la fin de la partie 1. Une suspension
 | Paiements activés | David | à vérifier |
 | Langue principale de la boutique en français | David | encore en anglais dans Shopify |
 | Vraies photos des horloges envoyées à Google | agent | manque |
-| Diamètre et matière de chaque horloge envoyée | agent | 7 fiches complètes sur 22 |
-| Délai de livraison confirmé | agent | manque |
+| Diamètre et matière de chaque horloge envoyée | agent | 4 fiches complètes sur 22 |
+| Délai de livraison confirmé | agent | manque ; si ce n'est pas 7 à 10 jours, changer le site ET le réglage de livraison du marché France |
 | Code-barres (GTIN) : l'usine en a-t-elle un ? | agent | inconnu |
 | Produits et pages « fontaine » retirés, thème Grande Aiguille en ligne | Claude, après accord de David | en attente |
 
-Fiches complètes (taille et matière) : L'Orbite, La Planche, La Romaine claire, La Marguerite, Le Grand Mécanisme, La Manufacture, L'Entrepôt. Ce sont les premières à envoyer.
+Fiches complètes (taille et matière lues dans l'annonce) : La Marguerite, Le Grand Mécanisme, La Manufacture, L'Entrepôt. Ce sont les premières à envoyer. L'Orbite, La Planche et La Romaine claire suivront si l'agent confirme 50, 60 et 80 cm.
+
+Fait côté boutique : catégorie Google des 22 fiches (catégorie standard de Shopify), images IA étiquetées, pages Livraison, Retours et Contact, livraison au paiement alignée sur le site (Standard offerte dès 60 €, 7 à 10 jours ; Express désactivée).
 
 ## 2. Créer le compte (David, 15 minutes environ)
 

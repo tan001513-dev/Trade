@@ -1358,3 +1358,13 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - **À confirmer avant toute vente** : les 50/60/80 cm de ces trois modèles viennent de nous, aucune annonce fournisseur ne les prouve. Les autres tailles viennent du titre de l'annonce.
 - 14 fiches sans diamètre : rien dans les titres 1688 ni sur les photos principales. Alibaba lu par recherche web seulement (site bloqué ici) : tailles de modèles ressemblants, chez d'autres vendeurs, donc non reportées sur le site. Repères : mappemonde 60 cm ; chiffres romains ajourés 40/47/60/80 cm ; double cercle doré 60 cm.
 - Devis agent : tailles demandées aussi pour Le Grand Douze, Le Globe, Le Bronze et La Romaine claire.
+
+## D-136 — Images de salon refaites, livraison au paiement corrigée (23/12/2026)
+- Demande de David : image de L'Étoile bleue mal faite. Causes : mur en biais et horloge de face, horloge trop grande pour le canapé, ombre dure. Refaite, avec La Fleur bleue et L'Entrepôt qui avaient le même défaut d'échelle. L'Entrepôt reste montré en gros plan. 72 crédits Kie (483,97 → 411,97 ; 4 images, dont une non utilisée). La taille réelle de L'Étoile et de La Fleur est inconnue : image faite pour environ 70 et 60 cm, à revoir après la réponse de l'agent.
+- Bouton « fermer » des photos agrandies : presque invisible, passé en crème.
+- Paiement : il annonçait Standard en 3 à 5 jours et Express en 1 à 2 jours à 10,99 €, restes de l'ancienne boutique. Le site annonce 7 à 10 jours. Corrigé dans le marché France : Standard 7 à 10 jours, offerte dès 60 € ; Express désactivée. Le délai reste à confirmer par l'agent.
+- SEO : 42 pages lues comme un robot (22 fiches, 10 collections, accueil, 9 pages). Titre, description, titre principal, textes d'images et données structurées présents partout ; aucun lien interne cassé. Seules les mentions légales, CGV et confidentialité ont des champs vides.
+- Plan du site Shopify : ne contient toujours pas les horloges ce jour. À recontrôler avant Search Console.
+- Champs « mm-google-shopping » non ajoutés : un éditeur tiers les dit abandonnés depuis 12/2024 et des marchands signalent des conflits. La catégorie standard de Shopify est déjà remplie.
+- Sauvegarde des 22 fiches : `data/fiches-horloges-23-12.json`.
+- David envoie le devis aux agents le 24/12.
