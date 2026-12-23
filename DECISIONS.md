@@ -1058,3 +1058,9 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Tri popularité Ma Petite Horlogerie : 1 autocollante 44,90 ; 2 et 3 modèles 3D ; 6 zodiacale 114,90 ; 8 vintage à engrenages 89,90–109,90.
 - Meilleures ventes déclarées : Murs du Temps (coucou, engrenages dorés, 3D), Horloge Design (engrenages métalliques 40 cm 119,90). Pages non lues en direct : contrôle anti-robot, non contourné ; source = extraits de recherche.
 - Choix à chiffrer : horloge à engrenages, 89,90 € → coût livré max 34,0 € à 1 % de conversion, CPC 0,18. Autocollante 44,90 € → 9,4 €.
+
+## D-88 — Sous-niches d'horloges mesurées (Semrush France, captures du 23/12)
+- Déco mur (design 3 600, grande 2 400, vintage 1 900, industrielle 880, murale industrielle 720, engrenage 390, géante 260, salon 260, murale engrenage 90, chiffre romain 70) = 10 570 ; CPC 0,15–0,30. Seul usage au-dessus de 10 000, de peu.
+- Coucou 4 400 + moderne 1 900 + suisse 1 000 = 7 300. Numérique 5 400 + 1 600 + led 320 = 7 320. Seniors 880 + 480 + 210 = 1 570. Engrenage seul 480. Cuisine 880, enfant 880, salle de bain 590.
+- Correction de D-87 : l'engrenage est un modèle parmi d'autres, trop petit pour porter la boutique. Angle retenu : grande horloge déco, plusieurs styles.
+- Repère : 10 €/jour à 0,19 € ≈ 1 580 clics/mois, soit 15 % des 10 570 recherches ou 6 % avec « horloge murale » (14 800). Le mot général est nécessaire, avec une clientèle qui compare à des modèles de 22–48 €.
