@@ -1112,3 +1112,12 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Coût estimé TTC si la remise s'applique au prix public : engrenages 33,6 à 40,3 ; lignes 35 à 42 ; romaine noire 41,3 à 49,6 ; bois 46,2 à 55,4.
 - Alerte : à prix de marché (60 à 70 €), coût max D-34 à 1 % = 14,3 à 19,7 €. Le loft ne tient que si le client accepte 99,90 € et plus pour un produit visible à 48–66 €. Estimation de rentabilité ramenée d'une chance sur trois à une sur cinq environ (jugement).
 - Sunsky (58 cm bois 13,62 $, 2,31 kg, carton 63 × 6 × 60 ; 60 cm fer 15,33 $) et BigBuy : vérification anti-robot, non contournée. Port Sunsky inconnu.
+
+## D-97 — 1688 / Taobao : horloge peu chère, port décisif (recherche web, 23/12)
+- Modèle 60 cm métal, 2 coloris, https://detail.1688.com/offer/605721945036.html : 78 ¥ (2–9 pièces), 75 (10–29), 72 (30+), envoi à l'unité annoncé, colis 62,5 × 6,3 × 64 cm, 2,8 kg. Lu dans un extrait de recherche, pas sur la page. Environ 9,6 € (à 8,1 ¥/€).
+- Port agent vers l'UE, droits inclus, un seul prestataire (BuyChinaMade) : 8,4–11,6 $/kg par avion ; mer dès 2,8 $/kg à partir de 21 kg.
+- Coût livré estimé (0,87 €/$ et 2 € de frais agent supposés) : 32–40 € au poids réel (2,8 kg), 42–54 € au volume (4,2 kg, diviseur 6000). Plafond 36,2 € à 99,90 et 47,1 € à 119,90.
+- Comparaison : AliExpress 60 cm métal relevé à 26–29,50 €, parfois + 4,45–5,10 € de port (D-89). À l'unité, AliExpress reste moins cher.
+- Hors lot de 5+ par mer (environ 20 €, 35–50 jours), 1688 ne règle pas le coût ; stock refusé (D-56).
+- Douane : 3 € par catégorie d'article (≤ 150 €) depuis le 01/07/2026, frais de traitement 2 € depuis le 01/11/2026, TVA en plus.
+- Horloge démontable en petit carton : aucune trouvée.
