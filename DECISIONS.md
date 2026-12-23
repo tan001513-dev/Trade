@@ -1064,3 +1064,10 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - Coucou 4 400 + moderne 1 900 + suisse 1 000 = 7 300. Numérique 5 400 + 1 600 + led 320 = 7 320. Seniors 880 + 480 + 210 = 1 570. Engrenage seul 480. Cuisine 880, enfant 880, salle de bain 590.
 - Correction de D-87 : l'engrenage est un modèle parmi d'autres, trop petit pour porter la boutique. Angle retenu : grande horloge déco, plusieurs styles.
 - Repère : 10 €/jour à 0,19 € ≈ 1 580 clics/mois, soit 15 % des 10 570 recherches ou 6 % avec « horloge murale » (14 800). Le mot général est nécessaire, avec une clientèle qui compare à des modèles de 22–48 €.
+
+## D-89 — Niche horloge : grande horloge déco de salon, 60 cm et plus (23/12)
+- Prix fournisseurs relevés par recherche web (extraits, dates incertaines, à confirmer dans un panier livré en France) : AliExpress FR 60 cm métal 26,08–29,47 €, 40,73 €, jusqu'à 60,44 € ; prix d'appel 15,19 € ; port parfois 4,45–5,10 € ; 80 cm 47,58–60,56 € ; délai de 15 jours sur certaines annonces.
+- Alibaba 60 cm engrenages : 8,06–8,58 € pièce (min. 2) mais 69,41 € de port par pièce, soit environ 78 € : trop cher à l'unité.
+- Plafond 34,0 € pour 89,90 € (1 % de conversion). Le 60 cm AliExpress passe de justesse avec port ; le 80 cm demande un prix de vente d'au moins 115 €.
+- CJdropshipping : vérification humaine, non contournée.
+- À confirmer : prix final, taxes d'import, délai, emballage.
