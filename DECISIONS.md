@@ -1291,3 +1291,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - CGV : la version en ligne parle d'accessoires pour animaux. À réécrire pour les horloges avant l'ouverture (identité, SIRET, médiateur).
 - Contrôlé par capture : accueil (ordinateur, mobile), rayon Vintage, toutes les horloges (mobile), fiches L'Orbite (50 et 80 cm), La Machine, La Planche (mobile), guide des tailles, recherche, contact, panier vide. Non contrôlé : panier rempli, paiement.
 - La langue principale de la boutique est l'anglais alors que les textes sont en français : à passer en français dans Paramètres > Langues avant l'ouverture.
+
+## D-123 — Site en marron (23/12/2026)
+- Demande de David : le marron domine sur le site, les murs des photos gardent leurs couleurs.
+- Fond #4B3225, surface #5C4030, bandes #6A4531, bandeau et pied de page #2E1D15, texte crème #F6EDE4, boutons crème.
