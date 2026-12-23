@@ -1212,3 +1212,7 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Prix vus (recherche web) : simples 22,99–39,90 ; bois et béton 59. Prix d'une horloge à poser à engrenages : inconnu.
 - Numéros 1 à 16 inchangés. Ajouts : 17 Le Bistrot doré (78 ¥, min 2), 18 Le Guéridon (98 ¥, min 2), 19 Le Cadre (101 ¥, min 1), 20 La Malle (81 ¥, min 1). Quatre modèles à engrenages écartés (minimum 5 ou 6). Taille et poids inconnus.
 - Pub : rayon hors premier test sauf si coût livré sous le plafond. Tableau : `data/devis-agent-20-horloges.xlsx`.
+
+## D-112 — Boutique 100 % horloges murales (décision David, 23/12)
+- Rayon « À poser » (17 à 20) retiré, D-111 annulée. Retour à D-110 : 16 modèles, 4 rayons, mêmes numéros.
+- Fichiers valables : catalogue-16-horloges.pdf et `data/devis-agent-16-horloges.xlsx`.
