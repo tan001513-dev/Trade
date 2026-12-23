@@ -1172,5 +1172,5 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-106 — Mots précis d'horloges, haut du tableau (Semrush France, 23/12)
 - Relevé : `data/semrush/horloges_precis_2026-12-23.csv`. Principaux : murale originale 1 900 (0,22), silencieuse 480 + 390, de gare 480, tailles 50/60/80 cm 630, dorée 260, steampunk 260, bois et noir 210 + 70.
 - Correction D-105 : « horloge steampunk » 260 et « horloge de gare » 480 ; seules les formes avec « murale » sont à 20.
-- Hors silencieuse, gare, ancienne, atelier et campagne (intention floue) : environ 4 900 recherches en plus des 10 910 de style, soit près de 16 000, au niveau de « horloge murale » (14 800). Recouvrement possible entre variantes proches.
+- Hors silencieuse, gare, ancienne, atelier et campagne (intention floue) : 5 080 recherches en plus des 10 910 de style, soit près de 16 000, au niveau de « horloge murale » (14 800). Recouvrement possible entre variantes proches.
 - 5 modèles à pousser : 1, 2, 17, 19, 25 (numéros D-104), sous réserve du coût livré. « Silencieuse » dans les titres seulement si l'agent confirme.
