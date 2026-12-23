@@ -1271,3 +1271,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Rayons : À rouages 1-5, Design moderne 6-10, Vintage et rétro 11-15, Bois et métal 16-19, Soleils et fleurs 20-22.
 - « Horloge noire » 210 recherches/mois ; blanc cassé inconnu : filtre de couleur, pas de rayon. Finition mate à confirmer.
 - Devis prioritaire : 1, 2, 3, 6, 11, 16. Tableau : `data/devis-agent-22-horloges.xlsx`.
+
+## D-121 — Tailles au choix et grands formats (idée David, 23/12)
+- Oui aux tailles au choix, prix par taille, sur 2 ou 3 tailles. Coût livré max (CPC 0,22, CR 1 %, marge comprise) : 59,90 → 14,3 € ; 89,90 → 30,7 ; 129,90 → 52,6. Prix de vente à fixer après devis.
+- 80 cm à rouages mobiles sur Alibaba (extraits de recherche) : 40,80–51,44 $ (min 2), 43,60–46 $ ; colis 80 × 80 × 16 cm et 8 kg sur une annonce de grande horloge à rouages (minimum 100). Une annonce dit « patented » : droits à vérifier.
+- Poids volumétrique ÷ 6 000 : 17 kg pour ce colis ; environ 5,6 kg pour une 80 cm plate (colis supposé 82 × 82 × 5). Les géantes épaisses ont donc peu de chances de passer. Vaut aussi pour Le Grand Mécanisme (71 cm).
+- Prix affichés en France, rouages mobiles : Mon Horloge Murale 50 cm 219,90 € ; Deco-cadres 60 cm 145 € ; Maison d'un Rêve 88 cm 239 €. Sans preuve de volume. La Machine peut être testée à 99,90 € (coût livré max 36,2 €).
+- 1688 a affiché un contrôle anti-robot le 23/12 : recherche arrêtée, non contourné.
+- Tableau agent : feuille « Sizes » ajoutée (6 modèles × 3 tailles).
