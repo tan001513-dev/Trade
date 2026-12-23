@@ -1322,3 +1322,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-129 — Son du film La Machine refait (23/12/2026)
 - Demande de David : entendre les clics, ambiance intrigante. Clics à 2 par seconde au premier plan, cliquetis d'engrenages sur les plans 1 et 3, grave et boîte à musique en fond, silence puis un dernier clic sur le nom. Son créé par programme (`media/pub/la-machine-film-son.py`), 0 crédit, aucun droit musical.
 - Le bruit réel de l'horloge est inconnu. Ne pas écrire « silencieuse » à côté de ce film, et ne pas le diffuser si l'agent confirme un mécanisme silencieux sans le préciser au client.
+
+## D-130 — Film La Machine : engrenages immobiles, aiguille par à-coups (23/12/2026)
+- Demande de David : seules les aiguilles bougent, car le mouvement réel des engrenages n'est pas vérifié. Film refait à partir des 4 images fixes : caméra et lumière en mouvement, grande aiguille qui avance d'un cran à chaque clic. Cliquetis d'engrenages retiré du son. 12 crédits Kie (2 images sans aiguilles).
+- Recherche : sur les horloges de ce type vendues ailleurs, les engrenages tournent mais sont décoratifs, avec leurs propres piles (souvent 2 AA pour eux, 1 AA pour l'heure), sans lien avec les aiguilles. Sources : résultats Amazon, Nerdtechy, Walmart. Castorama (46 cm) : un avis entend un peu le mécanisme engrenages activés.
+- Modèle exact (1688 985786200462) : page bloquée par une vérification, non contournée. Mouvement non prouvé. Questions pour l'agent : quels engrenages tournent, piles séparées, bruit, arrêt possible.
+- Les vidéos de la fiche La Machine, de L'Horloger et la pub verticale montrent encore des engrenages qui tournent : à ne pas diffuser avant la vraie vidéo.
