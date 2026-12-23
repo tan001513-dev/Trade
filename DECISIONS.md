@@ -1295,3 +1295,10 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-123 — Site en marron (23/12/2026)
 - Demande de David : le marron domine sur le site, les murs des photos gardent leurs couleurs.
 - Fond #4B3225, surface #5C4030, bandes #6A4531, bandeau et pied de page #2E1D15, texte crème #F6EDE4, boutons crème.
+
+## D-124 — Essai au mur « avec ou sans » (23/12/2026)
+- Demande de David. Sur les 22 fiches : le visiteur ajoute une photo de son mur, glisse une ligne verticale, déplace l'horloge et règle la taille. La photo reste dans son navigateur.
+- Diamètre provisoire renseigné (8 fiches) : horloge dessinée à l'échelle selon la largeur de mur indiquée par le visiteur. Diamètre inconnu (14 fiches) : curseur de taille libre, mention « sans échelle réelle ».
+- 22 images détourées dans `media/pose/`, envoyées dans Shopify (Contenu > Fichiers, `pose-<fiche>.webp`). Coût : 22 crédits Kie (823,97 → 801,97). Elles viennent des visuels IA : à refaire avec les photos réelles.
+- Contrôlé : ligne, déplacement, ajout de photo, fichier invalide, clavier, souris et tactile sur une maquette locale ; affichage dans la boutique par capture (L'Orbite, La Machine, La Parisienne). Non contrôlé : manipulation dans la boutique même, sur un vrai téléphone.
+- Thème enregistré, non publié.
