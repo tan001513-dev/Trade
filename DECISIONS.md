@@ -1204,3 +1204,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Nouvelle numérotation. Tous à 1 pièce minimum (page catalogue 1688). Liens : `data/devis-agent-16-horloges.xlsx`.
 - Choix = minimum 1, variété, style, prix concurrents ; ventes non prouvées.
 - Pub : 1, 2, 3, 5, 9 en premier, selon coût livré.
+
+## D-111 — 5e rayon « À poser », catalogue à 20 (Semrush, capture David, 23/12)
+- Volumes : à poser 720 (CPC 0,13), de table 390 (0,24), de cheminée 170 (0,16) = 1 280, CPC pondéré 0,17. Seuil fixé avant lecture (1 000, CPC < 0,25) : passé.
+- Refusés : balancier 320 + 50 + 30 = 400 ; extérieur 260 + 40 + 40 = 340 ; miroir 170 + 70 = 240. Mon hypothèse « balancier prometteur » était fausse.
+- Coût livré max (CPC 0,17, 1 %) : 59,90 → 18,4 € ; 69,90 → 23,9 ; 79,90 → 29,4.
+- Prix vus (recherche web) : simples 22,99–39,90 ; bois et béton 59. Prix d'une horloge à poser à engrenages : inconnu.
+- Numéros 1 à 16 inchangés. Ajouts : 17 Le Bistrot doré (78 ¥, min 2), 18 Le Guéridon (98 ¥, min 2), 19 Le Cadre (101 ¥, min 1), 20 La Malle (81 ¥, min 1). Quatre modèles à engrenages écartés (minimum 5 ou 6). Taille et poids inconnus.
+- Pub : rayon hors premier test sauf si coût livré sous le plafond. Tableau : `data/devis-agent-20-horloges.xlsx`.
