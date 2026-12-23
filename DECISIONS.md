@@ -1134,3 +1134,8 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 - 1 Engrenages noirs 55 ¥ (1688 offer/582088756646 ; titre : grande taille, métal, LOFT industriel, envoi à l'unité) ; 2 planche de bois 69 ¥ (1053645396297) ; 3 romaine bois clair 49 ¥ (738910707367).
 - Écartés : bois ondulé (style nature/bohème), carte du monde (concurrencée).
 - Agent privé : option ouverte. Même devis à demander à CJ et à 2 agents ; aucun paiement avant devis écrit et échantillon. Délais annoncés par un blog commercial : 20–45 jours en standard, à faire confirmer (limite David : 7–8 jours).
+
+## D-100 — Catalogue loft de 10 modèles (23/12)
+Métal et bois : La Planche 1053645396297, La Romaine claire 738910707367, La Romaine foncée 866369968833, L'Horizon 745887320074, Le Chevron 1054898643325. Engrenages : L'Atelier 582088756646, L'Atelier laiton 684817130346. Métal noir : La Gare 612437633235 (60 cm au titre), La Verrière 611067327567, L'Éolienne 830250061225. (Numéros d'annonces 1688.)
+- Prix visé 99,90 € (coût livré max 36 €), sauf L'Horizon et L'Éolienne 119,90 € (47 €).
+- Test pub avec 3 modèles : La Planche, La Romaine claire, L'Atelier. PDF envoyé à David, non versé au dépôt (photos fournisseurs).
