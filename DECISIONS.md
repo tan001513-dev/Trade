@@ -1182,3 +1182,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Aucun engrenage dans les deux top 8. Cercle noir + bois présent à 159,99 (proche de La Planche et du Rondin).
 - Vintage imprimé présent chez les deux (34,90–44,90) : coût livré max D-34 à CPC 0,22 et 1 % = 0,6 € à 34,90 et 6,0 € à 44,90. Refusé.
 - Pub : L'Atelier laiton (19) remplacé par Le Rondin (6). À pousser : 1, 2, 6, 17, 25. Prix de La Planche et du Rondin : tester 119,90 si la taille est de 58–60 cm.
+
+## D-108 — Ma Petite Horlogerie (captures Brandsearch de David, 23/12)
+- 4 ans, WooCommerce, 947 produits, 9,1 k visites/mois (+41 % en novembre), 17,2–31,2 k$/mois estimés, pubs Google 2 → 4 (31/08), 0 pub Meta. Contrôle : 9,1 k × 1 % × 40 € ≈ 3,6 k€.
+- 8 produits en « Bestsellers », sans rang affiché (fiabilité faible) : 4 horloges enfant 27,90–43,90 ; 2 minuteurs visuels 28,90–39,90 ; réveil laser 77,90 ; horloge voiture 22,90. Aucun métal + bois ni engrenage. Contredit le tri popularité du site (D-87).
+- Bilan 3 boutiques, 24 best-sellers : 3 proches du loft (tous Horloge Avenue, 159,99–214,90), 0 engrenage. La vente du loft reste non prouvée ; appuis = volumes de recherche et prix affichés.
+- Horloge enfant : toujours NON (D-91) ; coût livré max 1,1 € à 35,90 et 5,5 € à 43,90 (CPC 0,22, 1 %).
+- Chance de rentabilité estimée : environ 1 sur 5 (jugement). Suite : devis, échantillon, test pub plafonné à 150 €.
+- Sources de trafic introuvables par David : à lire le 27/12 (tâche programmée).
