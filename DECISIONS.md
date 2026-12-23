@@ -1098,3 +1098,9 @@ Prix fournisseurs lus dans des extraits de recherche, hors port/TVA/droits, souv
 ## D-94 — Aperçu boutique loft (23/12)
 - Image d'ambiance générée (`media/horloges/hero-loft.jpg`), 18 crédits Kie, solde 327,97. Elle montre une horloge inventée, trop grande pour une 60 cm (environ 120 cm face au canapé) : à refaire avec le vrai produit avant publication.
 - Aperçu et planche envoyés à David, non publiés : les photos produits viennent d'un concurrent et servent au choix seulement.
+
+## D-95 — N° 6 engrenages : modèle trouvé sur Alibaba (capture David, 23/12)
+- Fuzhou Bolide Home Accessories : 7,50–18,81 €, min. 2 pièces, 4,9/5 (16 avis), 3 ans, −20 € sur l'expédition. Variante cuivrée 7,34–18,43 €.
+- Fuzhou Farway : 5,58–7,19 €, min. 2, « livré avant le 25 mars » (trop long). Heze Forward 12,10–18,81 €, min. 10. Farway 58 cm « MDF bois » 12,47 €, min. 100.
+- Annonces en bois / MDF : ne pas écrire « métal » avant confirmation de la matière.
+- Port, taxes, taille correspondant au prix : inconnus. À 18,81 € l'horloge, port + taxes ≤ 17,4 € pour tenir 36,2 €. Port vu avant sur Alibaba pour une 60 cm : 69,41 € pièce.
