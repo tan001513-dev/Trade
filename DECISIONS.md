@@ -1229,3 +1229,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Repères France (recherche web) : Fresco 60 cm engrenages mobiles 149 € (bol.com) ; engrenages verre noir 76 cm 119,99 € (ManoMano) ; La Redoute engrenages 493,90 €. Un modèle comparable à 120–150 € existe donc.
 - Écartés : 80 cm à 598–635 ¥ (port), minimum 5 ou plus.
 - Pub : vitrine d'abord, hors premier test sauf devis favorable. Tableau : `data/devis-agent-murales-premium.xlsx`.
+
+## D-115 — Pièces spectaculaires proposées, choix David attendu (23/12)
+- « 180 » compris comme la roue crantée noire à 180 ¥ (à confirmer).
+- A La Grande Roue 180 ¥ (965343254765, min 1 ; petites roues mois et jour) ; B La Roue argentée 180 ¥ (535333311701, min 1) ; C Le Grand Rouage 280 ¥ (1040127370396) ; D Le Coffre-fort 595 ¥ (923172009047) ; E L'Explorateur 415 ¥ (1079571518378) ; F Le Hublot riveté 588 ¥ (904854163275). Tous minimum 1.
+- Risque A et B : Invotis a vendu une horloge murale à engrenages dès 2010 ; ressemblance et droits sur le dessin à vérifier avant vente.
