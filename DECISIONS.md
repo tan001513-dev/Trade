@@ -1150,3 +1150,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Trio pub : 1 La Planche 1053645396297, 2 La Romaine claire 738910707367, 3 Le Mécanicien 1003209286558.
 - Autres : 4 L'Atelier 582088756646 ; 5 La Manufacture 560505172289 (58 cm, MDF au titre) ; 6 L'Atelier laiton 684817130346 ; 7 La Machine 985786200462 (18 pouces, 100+ vendues) ; 8 L'Entrepôt 671489077431 ; 9 Le Bronze 671622544540 ; 10 La Romaine foncée 866369968833 ; 11 La Vieille Ville 1016298791074 ; 12 Le Chevron 1054898643325 ; 13 La Gare 612437633235 (60 cm) ; 14 L'Éolienne 830250061225 ; 15 La Verrière 611067327567.
 - Ventes : affichées pour La Machine seulement ; les autres inconnues. Classement = minimum, style, variété, concurrence vue ; pas une preuve de ventes.
+
+## D-103 — Préférence David : agent privé (23/12)
+- À consulter : HyperSKU (Trustpilot ~283 avis, note ~4,8 à confirmer ; fiche Shopify : pas de minimum ; page FR : 5–12 jours ; un avis tiers contredit : 500 pièces) et FFOrder (Trustpilot 4,8, ~87 avis ; délais France non documentés). CJ gardé comme prix de comparaison.
+- En réserve : Wiio (~4,5, 462 avis) et SourcinBox (4,5, 149 avis), avis partagés.
+- Limite : chiffres issus d'extraits de recherche, pages non ouvertes (hôtes bloqués) ; Trustpilot à revérifier par David.
+- Portefeuille prépayé : recharger seulement le montant d'une commande.
