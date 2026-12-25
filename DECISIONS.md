@@ -1387,3 +1387,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - **Marques déposées : inconnu.** INPI refuse les robots (403) et TMview s'affiche vide ici. David doit chercher sur data.inpi.fr, classes 14 et 35.
 - Langue principale de la boutique : toujours anglais ; aucune commande Shopify disponible ici pour la changer.
 - David a un SIRET, à transmettre. Vérifier que l'activité déclarée couvre la vente en ligne de marchandises.
+
+## D-140 — Détails de conversion (25/12/2026)
+- Constat : le thème « Grande Aiguille - horloges » est désormais le thème en ligne (rôle MAIN). Claude ne l'a pas publié. Les mentions légales, CGV et confidentialité ont encore des champs vides. 0 commande.
+- Enregistré, en attente de publication : bandeau cookies aux couleurs du site et plus petit sur téléphone (413 px de haut mesurés avant, 327 avant un dernier resserrement) ; prix et bouton d'achat avant la description sur téléphone ; date d'arrivée estimée calculée en jours ouvrés depuis le réglage de délai ; panier : « Taxes et expédition calculées au paiement » remplacé par livraison offerte, date, retour, casse ; « Total estimé » devient « Total ».
+- Sources Baymard : 40 % des acheteurs interrogés ont déjà abandonné à cause de frais ajoutés au paiement ; 42 % cherchent la taille sur les photos ; 43 % des sites n'affichent pas les frais de port sur la fiche.
+- Espacements : 31 valeurs différentes ramenées à une échelle 8, 13, 21, 34, 55, 89 px (idée de David, suite de Fibonacci), plus quelques petits réglages sous 6 px. Aucun effet mesuré sur les ventes ; le gain visé est la régularité.
+- Bandeau cookies encore en anglais, même sur /fr : texte à changer dans l'admin Shopify. Paiement réel non testé ici.
+- Date estimée fondée sur 7 à 10 jours ouvrés, délai toujours non confirmé par un agent.
