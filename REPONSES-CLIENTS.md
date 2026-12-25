@@ -42,6 +42,24 @@ Bonjour [prénom],
 Votre horloge est-elle bien installée ? Si vous avez une minute, votre avis nous aide, qu'il soit bon ou mauvais : [lien]. Et si quelque chose ne va pas, répondez à ce message.
 David, Grande Aiguille
 
+## E-mail de panier abandonné (un seul envoi, 10 heures après)
+À coller dans Shopify quand la boutique peut livrer. Laisser le bouton et la photo ajoutés par Shopify.
+
+**Objet :** Votre horloge est toujours dans votre panier
+**Aperçu :** Livraison offerte et 14 jours pour changer d'avis.
+
+Bonjour,
+Vous avez laissé une horloge dans votre panier. Elle y est encore.
+
+Vous hésitez sur la taille ? Prenez votre mur en photo : la fiche produit vous montre l'horloge en place, à l'échelle quand son diamètre est indiqué.
+
+La livraison est offerte en France métropolitaine, et vous avez 14 jours après réception pour changer d'avis. Si elle arrive abîmée, elle est remplacée ou remboursée.
+
+**Bouton :** Reprendre mon panier
+
+Une question ? Répondez à ce message, je vous lis.
+David, Grande Aiguille
+
 ---
 
 # Deuxième message aux agents (les 2 ou 3 meilleurs)
