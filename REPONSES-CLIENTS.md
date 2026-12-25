@@ -29,7 +29,7 @@ David, Grande Aiguille
 
 ## Quelle taille choisir ?
 Bonjour [prénom],
-Pouvez-vous me donner la largeur du meuble placé dessous ? Le repère : une horloge entre un tiers et la moitié de cette largeur. Vous pouvez aussi m'envoyer une photo du mur, je vous dis ce que j'en pense.
+Pouvez-vous me donner la largeur du meuble placé dessous ? Le repère de notre guide : l'horloge, seule ou avec des cadres autour, occupe environ les deux tiers de cette largeur. Vous pouvez aussi m'envoyer une photo du mur, je vous dis ce que j'en pense.
 David, Grande Aiguille
 
 ## D'où viennent vos horloges ?
