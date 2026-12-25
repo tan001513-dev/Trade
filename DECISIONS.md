@@ -1372,3 +1372,10 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 ## D-137 — Plaquette des 252 horloges 1688 (23/12/2026)
 - Demande de David : aperçu de tout le relevé. 249 annonces sur 252 sont des horloges (2 plantes et 1 lit retirés) ; ajout de 3 modèles choisis trouvés dans d'autres recherches, soit 252. Fichier : `catalogue/plaquette-horloges-1688.pdf`, numéros dans `data/plaquette-horloges-numeros.json`.
 - Classement fait à l'œil. Prix : relevé du 23/12, 8,1 CNY pour 1 €, sans livraison. Taille affichée seulement si elle est dans le titre de l'annonce. 7 modèles à éviter (marques, artistes, personnages).
+
+## D-138 — Travail d'attente : campagne, comparateur, service client (25/12/2026)
+- Devis envoyés aux agents par David, réponses attendues.
+- `GOOGLE-ADS-HORLOGES.md` : réglages Shopping, mots à bloquer, règle d'arrêt à 150 €, annonces texte pour plus tard. Budget choisi avec David : 10 €/jour 3 jours, puis 15 €. Rien n'est lancé.
+- `scripts/compare_agents.py` : compare les devis avec la règle D-34 (testé sur des lignes fictives).
+- `REPONSES-CLIENTS.md` : 8 réponses types et deuxième message aux agents.
+- Plan du site : contient désormais les 22 horloges.
