@@ -1395,3 +1395,8 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Espacements : 31 valeurs différentes ramenées à une échelle 8, 13, 21, 34, 55, 89 px (idée de David, suite de Fibonacci), plus quelques petits réglages sous 6 px. Aucun effet mesuré sur les ventes ; le gain visé est la régularité.
 - Bandeau cookies encore en anglais, même sur /fr : texte à changer dans l'admin Shopify. Paiement réel non testé ici.
 - Date estimée fondée sur 7 à 10 jours ouvrés, délai toujours non confirmé par un agent.
+
+## D-141 — Changements de conversion publiés (25/12/2026)
+- Accord explicite de David. Thème « Grande Aiguille - horloges » republié et contrôlé en ligne : 8 pages répondent, bandeau, date estimée et panier corrects sur téléphone et ordinateur.
+- Bouton d'achat sur téléphone : de 1 033 à 873 px du haut de la page. Bandeau cookies : de 413 à 324 px de haut.
+- Paiement réel non testé.
