@@ -1406,3 +1406,6 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Signes « : », « ; » et « ? » seuls en début de ligne corrigés dans le thème, enregistré, en attente de publication.
 - Constat : fontaine-eau-chat-inox et filtres-fontaine-lot-6 toujours actifs ; la fontaine peut encore être commandée et sort dans la recherche du site. Archivage à valider par David.
 - Adresse pro conseillée : contact@grandeaiguille.fr via OVH, après vérification INPI.
+
+## D-143 — Fontaine et filtres archivés, ponctuation publiée (25/12/2026)
+- Accord explicite de David. Les deux produits sont archivés (réversible) ; il reste 22 produits actifs, tous des horloges. Correction de ponctuation publiée sur « Grande Aiguille - horloges ».
