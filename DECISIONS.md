@@ -1400,3 +1400,9 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - Accord explicite de David. Thème « Grande Aiguille - horloges » republié et contrôlé en ligne : 8 pages répondent, bandeau, date estimée et panier corrects sur téléphone et ordinateur.
 - Bouton d'achat sur téléphone : de 1 033 à 873 px du haut de la page. Bandeau cookies : de 413 à 324 px de haut.
 - Paiement réel non testé.
+
+## D-142 — E-mail de panier abandonné et ponctuation (25/12/2026)
+- E-mail de panier abandonné rédigé dans `REPONSES-CLIENTS.md`, non activé.
+- Signes « : », « ; » et « ? » seuls en début de ligne corrigés dans le thème, enregistré, en attente de publication.
+- Constat : fontaine-eau-chat-inox et filtres-fontaine-lot-6 toujours actifs ; la fontaine peut encore être commandée et sort dans la recherche du site. Archivage à valider par David.
+- Adresse pro conseillée : contact@grandeaiguille.fr via OVH, après vérification INPI.
