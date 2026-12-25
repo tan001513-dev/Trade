@@ -1379,3 +1379,11 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 - `scripts/compare_agents.py` : compare les devis avec la règle D-34 (testé sur des lignes fictives).
 - `REPONSES-CLIENTS.md` : 8 réponses types et deuxième message aux agents.
 - Plan du site : contient désormais les 22 horloges.
+
+## D-139 — Nom « Grande Aiguille » : vérifications (25/12/2026)
+- Domaines grandeaiguille.fr, grande-aiguille.fr et grandeaiguille.com : libres (registres AFNIC et Verisign, code 404).
+- Annuaire officiel des entreprises : 25 premiers résultats sur 166 lus. Seule société au même nom : LA GRANDE AIGUILLE, Thairé, code 01.11Z (culture de céréales). Aucune dans l'horlogerie parmi ces résultats.
+- Recherche web : aucune boutique ni marque d'horloges à ce nom trouvée.
+- **Marques déposées : inconnu.** INPI refuse les robots (403) et TMview s'affiche vide ici. David doit chercher sur data.inpi.fr, classes 14 et 35.
+- Langue principale de la boutique : toujours anglais ; aucune commande Shopify disponible ici pour la changer.
+- David a un SIRET, à transmettre. Vérifier que l'activité déclarée couvre la vente en ligne de marchandises.
