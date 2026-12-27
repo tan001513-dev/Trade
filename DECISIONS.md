@@ -1409,3 +1409,22 @@ La Manufacture 607380781917 (60 cm au titre, 62 ¥), Le Mécanicien 100320928655
 
 ## D-143 — Fontaine et filtres archivés, ponctuation publiée (25/12/2026)
 - Accord explicite de David. Les deux produits sont archivés (réversible) ; il reste 22 produits actifs, tous des horloges. Correction de ponctuation publiée sur « Grande Aiguille - horloges ».
+
+## D-144 — Concurrents : sources de trafic et meilleures ventes (Brandsearch, 27/12/2026)
+Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier.com absente de la base.
+
+| Boutique | Visites/mois | 90 j | Revenu estimé/mois | Google payant | Google naturel | Annonces Google |
+|---|---|---|---|---|---|---|
+| ma-petite-horlogerie.com | 9 063 | +309 % | 17,2–31,2 k€ | 14,7 % | 31,7 % | 3 |
+| murs-du-temps.com | 8 915 | +93 % | 17,7–32,1 k€ | 15,2 % | 40,8 % | 77 |
+| cotehorloge.com | 4 917 | +100 % | 4,6–8,4 k€ | 2,7 % | 27,8 % | 11 |
+| horlogedesign.fr | 4 508 | −59 % | 10,9–19,8 k€ | 30,5 % | 16,5 % | 100 |
+| votre-horloge-murale.com | 3 929 | −42 % | 6,1–11,1 k€ | 7,9 % | 45,9 % | 0 |
+| horlogeavenue.com | 1 304 | −57 % | 3,8–6,9 k€ | 1,7 % | 25,0 % | 0 |
+
+- 0 pub Meta active chez les six.
+- Meilleures ventes horlogedesign.fr : engrenages métalliques 119,90 (4e) et engrenage vintage 74,90 (7e) ; chiffres romains 49,90 et 84,90 ; bois 64,90 et 69,90. Corrige le constat « 0 engrenage » de D-108.
+- murs-du-temps.com : bois design 79,90 (4e), cercle prestige 139 (5e), anneaux luxe 159 (7e), grande chiffres romains 199 (8e), nordique bois massif 129 (9e). Deux réveils en tête.
+- votre-horloge-murale.com : surtout réveils, numérique et petits prix ; presque rien de commun avec nous.
+- Limites : ordre « meilleures ventes » lu sur la boutique, sans quantités ; ressemblance jugée sur les titres, photos non comparées.
+- Conclusion : rouages, chiffres romains et bois ont chacun un appui concurrent. Pousser d'abord ces trois styles si les coûts livrés passent. La boutique la plus proche dépend le plus de Google payant et recule : garder l'arrêt à 150 €.
