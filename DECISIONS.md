@@ -1428,3 +1428,6 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - votre-horloge-murale.com : surtout réveils, numérique et petits prix ; presque rien de commun avec nous.
 - Limites : ordre « meilleures ventes » lu sur la boutique, sans quantités ; ressemblance jugée sur les titres, photos non comparées.
 - Conclusion : rouages, chiffres romains et bois ont chacun un appui concurrent. Pousser d'abord ces trois styles si les coûts livrés passent. La boutique la plus proche dépend le plus de Google payant et recule : garder l'arrêt à 150 €.
+
+## D-145 — Veille concurrentielle quotidienne (27/12/2026)
+- Demande de David : tous les jours vers 10 h. Six boutiques suivies, 40 crédits Brandsearch au plus par jour, 70 le lundi. Relevés dans `data/veille/`. Message d'une phrase s'il n'y a rien de nouveau.
