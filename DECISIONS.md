@@ -1444,3 +1444,7 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - France, boutiques créées depuis juin 2025, en hausse. Google (30 lues sur 46) : mode 12, maison et jardin 4, électronique 4, jouets 2. Facebook (20 lues sur 60) : santé et compléments 7, beauté 7.
 - Limite : trafic mesuré autour de Noël, donc gonflé pour cadeaux, jouets et déco de Noël. Marges et rentabilité inconnues.
 - Décision : aucune nouvelle boutique avant le résultat du test horloges. Meilleure piste de secours : luminaires (panier élevé, Google, acheteur proche).
+
+## D-148 — Une seule veille, tous les jours à 9 h 34 (27/12/2026)
+- Demande de David : la veille « ce qui scale » passe de hebdomadaire à quotidienne, en même temps que les concurrents. Les deux sont fusionnées en un message ; la tâche du jeudi est supprimée. Remplace les rythmes de D-145, D-146 et D-147.
+- Budget : 100 crédits Brandsearch par jour au plus, 130 le lundi, soit environ 3 100 par mois sur 5 000.
