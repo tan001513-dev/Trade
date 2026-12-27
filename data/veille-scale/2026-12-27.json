@@ -304,46 +304,6 @@
     "2025-09"
    ],
    [
-    "nineheat.com",
-    69203,
-    590.1,
-    100,
-    92,
-    0,
-    125.64,
-    "2026-06"
-   ],
-   [
-    "lounelle.com",
-    103120,
-    133.71,
-    772.64,
-    56,
-    0,
-    69.89,
-    "2026-06"
-   ],
-   [
-    "jetta.fr",
-    119612,
-    16.26,
-    134.91,
-    1000,
-    0,
-    52.57,
-    "2026-03"
-   ],
-   [
-    "claraboston.com",
-    77647,
-    30.21,
-    4786.53,
-    39,
-    0,
-    63.14,
-    "2026-03"
-   ],
-   [
     "bebeetbambin.fr",
     140918,
     93.83,
@@ -428,28 +388,88 @@
     1
    ],
    [
-    "Legging Luveon",
-    "luveon.com",
-    39.9,
-    159,
-    1236,
-    3
-   ],
-   [
-    "Pantalon confort japonais",
-    "kirakuco.com",
-    48.55,
-    78,
-    11,
-    4
-   ],
-   [
     "Réveil vibrant",
     "fitsleeps.com",
     49,
     45,
     3412,
     0
+   ]
+  ]
+ },
+ "lancees_il_y_a_un_an_google_hors_mode": {
+  "colonnes": [
+   "id",
+   "vend",
+   "visites",
+   "croissance 180 j",
+   "google payant %",
+   "prix moyen EUR",
+   "produits"
+  ],
+  "lignes": [
+   [
+    "casemira.com",
+    "tapis",
+    127204,
+    3775.81,
+    12.39,
+    1067.34,
+    1719
+   ],
+   [
+    "tiny-thinkers.fr",
+    "jouets éducatifs",
+    27808,
+    29171.58,
+    58.88,
+    49.95,
+    23
+   ],
+   [
+    "monpetitcurieux.fr",
+    "coloriage enfant",
+    26574,
+    193.25,
+    24.69,
+    34.29,
+    3
+   ],
+   [
+    "rideauxparis.com",
+    "rideaux",
+    21011,
+    2334.65,
+    39.27,
+    74.27,
+    634
+   ],
+   [
+    "shop.francecarplay.fr",
+    "écrans de voiture",
+    18462,
+    184.29,
+    12.16,
+    219.99,
+    562
+   ],
+   [
+    "maison-stickers-muraux.com",
+    "stickers muraux",
+    9486,
+    356.06,
+    21.04,
+    35.07,
+    324
+   ],
+   [
+    "dog-trotter.fr",
+    "voyage et transport chien",
+    9406,
+    null,
+    30.89,
+    55.84,
+    43
    ]
   ]
  }

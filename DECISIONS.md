@@ -1457,3 +1457,8 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Modèle le plus proche du nôtre : rideauxparis.com, dropshipping, une seule famille de produits, 634 produits, 74,27 € de prix moyen, 39 % de Google payant, 26 % de Google naturel.
 - Trafic passé recalculé depuis les taux de croissance : la montée arrive surtout après 6 mois. Rentabilité inconnue.
 - Conséquence : le test à 150 € dit si les horloges se vendent, il ne prédit pas une explosion. Ne pas juger le SEO avant 6 mois.
+
+## D-150 — Plus de mode dans la veille (27/12/2026)
+- Demande de David : la mode est exclue de toutes les recherches et réponses. Santé et beauté exclues aussi (promesses risquées).
+- Boutiques créées il y a un an, hors mode, santé et beauté, au moins 12 % de Google payant, plus de 4 000 visites et en hausse : 17 trouvées. Relevé dans `data/veille-scale/2026-12-27.json`.
+- Les plus petites et spécialisées : Rideaux Paris, Tiny Thinkers, Mon Petit Curieux, Maison Stickers Muraux, Dog Trotter. Point commun : une seule famille de produits.
