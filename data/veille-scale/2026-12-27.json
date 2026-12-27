@@ -259,5 +259,198 @@
    "ronde 24 pouces argent gris",
    379.99
   ]
- ]
+ ],
+ "toutes_niches": {
+  "google_fr_30_boutiques_par_niche": {
+   "mode": 12,
+   "maison et jardin": 4,
+   "électronique": 4,
+   "jouets": 2,
+   "santé": 2,
+   "café": 1,
+   "matcha": 1,
+   "animaux": 1,
+   "outillage": 1,
+   "sans niche": 2
+  },
+  "facebook_fr_20_boutiques_par_niche": {
+   "santé et compléments": 7,
+   "beauté": 7,
+   "bijoux": 2,
+   "mode": 1,
+   "jouets": 1,
+   "cuisine": 1,
+   "livres": 1
+  },
+  "boutiques_colonnes": [
+   "id",
+   "visites",
+   "croissance 30 j",
+   "croissance 90 j",
+   "annonces Google",
+   "pubs Meta",
+   "prix moyen EUR",
+   "créée"
+  ],
+  "boutiques": [
+   [
+    "lasoralumiere.fr",
+    116567,
+    447.01,
+    996.38,
+    81,
+    0,
+    67.29,
+    "2025-09"
+   ],
+   [
+    "nineheat.com",
+    69203,
+    590.1,
+    100,
+    92,
+    0,
+    125.64,
+    "2026-06"
+   ],
+   [
+    "lounelle.com",
+    103120,
+    133.71,
+    772.64,
+    56,
+    0,
+    69.89,
+    "2026-06"
+   ],
+   [
+    "jetta.fr",
+    119612,
+    16.26,
+    134.91,
+    1000,
+    0,
+    52.57,
+    "2026-03"
+   ],
+   [
+    "claraboston.com",
+    77647,
+    30.21,
+    4786.53,
+    39,
+    0,
+    63.14,
+    "2026-03"
+   ],
+   [
+    "bebeetbambin.fr",
+    140918,
+    93.83,
+    375.42,
+    51,
+    68,
+    22.6,
+    "2025-10"
+   ],
+   [
+    "tiny-thinkers.fr",
+    27808,
+    134.69,
+    572.83,
+    81,
+    0,
+    49.95,
+    "2026-01"
+   ],
+   [
+    "maisonvalois.fr",
+    26608,
+    35.63,
+    2297.12,
+    18,
+    0,
+    518.48,
+    "2026-06"
+   ],
+   [
+    "flexi-pro.fr",
+    70310,
+    488.91,
+    539.88,
+    16,
+    45,
+    96.71,
+    "2025-09"
+   ],
+   [
+    "petounet.com",
+    25865,
+    -8.36,
+    98.23,
+    86,
+    0,
+    31.09,
+    "2025-06"
+   ]
+  ],
+  "produits_colonnes": [
+   "titre",
+   "boutique",
+   "prix USD",
+   "vendeurs",
+   "pubs lancées 30 j (boutique)",
+   "nouveaux vendeurs 30 j"
+  ],
+  "produits": [
+   [
+    "Tableau d'activités Montessori",
+    "toddla.co",
+    39.99,
+    25,
+    617,
+    2
+   ],
+   [
+    "Culottes d'apprentissage enfant",
+    "upairy.com",
+    39,
+    30,
+    599,
+    12
+   ],
+   [
+    "Bandeau écouteurs pour dormir",
+    "snoozeband.co.uk",
+    50.79,
+    5,
+    26,
+    1
+   ],
+   [
+    "Legging Luveon",
+    "luveon.com",
+    39.9,
+    159,
+    1236,
+    3
+   ],
+   [
+    "Pantalon confort japonais",
+    "kirakuco.com",
+    48.55,
+    78,
+    11,
+    4
+   ],
+   [
+    "Réveil vibrant",
+    "fitsleeps.com",
+    49,
+    45,
+    3412,
+    0
+   ]
+  ]
+ }
 }

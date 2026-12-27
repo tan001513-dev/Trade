@@ -1438,3 +1438,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Déco française portée par Google : 19 boutiques trouvées, 15 lues, dont 7 de luminaires. Idée notée, pas ouverte.
 - Aucune horloge murale ne remonte en phase « scaling » dans la recherche de produits ; ces données viennent des pubs Meta et TikTok, donc ne voient pas Google Shopping.
 - Décision : garder les horloges. Faire confirmer en priorité par l'agent le mouvement réel des engrenages et la taille de La Machine et du Grand Mécanisme.
+
+## D-147 — Vision d'ensemble toutes niches (Brandsearch, 27/12/2026)
+- Précision de David : la veille du jeudi couvre toutes les niches. Tâche mise à jour, 90 crédits au plus.
+- France, boutiques créées depuis juin 2025, en hausse. Google (30 lues sur 46) : mode 12, maison et jardin 4, électronique 4, jouets 2. Facebook (20 lues sur 60) : santé et compléments 7, beauté 7.
+- Limite : trafic mesuré autour de Noël, donc gonflé pour cadeaux, jouets et déco de Noël. Marges et rentabilité inconnues.
+- Décision : aucune nouvelle boutique avant le résultat du test horloges. Meilleure piste de secours : luminaires (panier élevé, Google, acheteur proche).
