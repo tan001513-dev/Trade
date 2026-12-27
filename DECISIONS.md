@@ -1462,3 +1462,4 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Demande de David : la mode est exclue de toutes les recherches et réponses. Santé et beauté exclues aussi (promesses risquées).
 - Boutiques créées il y a un an, hors mode, santé et beauté, au moins 12 % de Google payant, plus de 4 000 visites et en hausse : 17 trouvées. Relevé dans `data/veille-scale/2026-12-27.json`.
 - Les plus petites et spécialisées : Rideaux Paris, Tiny Thinkers, Mon Petit Curieux, Maison Stickers Muraux, Dog Trotter. Point commun : une seule famille de produits.
+- Ajout de David : nourriture, compléments et cosmétiques exclus aussi de la veille.
