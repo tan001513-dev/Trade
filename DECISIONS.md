@@ -1431,3 +1431,10 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 
 ## D-145 — Veille concurrentielle quotidienne (27/12/2026)
 - Demande de David : tous les jours vers 10 h. Six boutiques suivies, 40 crédits Brandsearch au plus par jour, 70 le lundi. Relevés dans `data/veille/`. Message d'une phrase s'il n'y a rien de nouveau.
+
+## D-146 — Veille « ce qui scale », chaque jeudi (27/12/2026)
+- Demande de David. Hebdomadaire : les données de trafic bougent peu d'un jour à l'autre. 70 crédits Brandsearch au plus. Relevés dans `data/veille-scale/`.
+- The Gears Clock (thegearsclock.com, prix en dollars, trafic France parmi ses marchés ou portée estimée) : 30 495 visites/mois, +54 % sur 90 jours, 100 annonces Google. Ses 10 meilleures ventes sont toutes à engrenages, de 115,99 à 759,99 $ ; 24 pouces (61 cm) à 280,99 $. Meilleur appui à ce jour pour nos horloges à rouages. Limites : marché surtout hors France probable, qualité et mécanisme réels non comparés, ses titres annoncent des engrenages qui tournent vraiment.
+- Déco française portée par Google : 19 boutiques trouvées, 15 lues, dont 7 de luminaires. Idée notée, pas ouverte.
+- Aucune horloge murale ne remonte en phase « scaling » dans la recherche de produits ; ces données viennent des pubs Meta et TikTok, donc ne voient pas Google Shopping.
+- Décision : garder les horloges. Faire confirmer en priorité par l'agent le mouvement réel des engrenages et la taille de La Machine et du Grand Mécanisme.

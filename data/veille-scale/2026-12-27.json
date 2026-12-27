@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-27",
+ "source": "Brandsearch",
+ "horloges": [
+  {
+   "id": "thegearsclock.com",
+   "visites": 30495,
+   "croissance_30j": 38.58,
+   "croissance_90j": 53.64,
+   "google_payant": 9.35,
+   "annonces_google": 100,
+   "prix_moyen": "220.82 USD",
+   "creee": "2021-11"
+  },
+  {
+   "id": "horlogerie4you.fr",
+   "visites": 14843,
+   "croissance_30j": -20.85,
+   "croissance_90j": 52.08,
+   "google_payant": 10.52,
+   "annonces_google": 200,
+   "prix_moyen": "208.65 EUR",
+   "creee": null
+  },
+  {
+   "id": "murs-du-temps.com",
+   "visites": 8915,
+   "croissance_30j": 63.52,
+   "croissance_90j": 92.92,
+   "google_payant": 15.24,
+   "annonces_google": 77,
+   "prix_moyen": "110.39 EUR",
+   "creee": "2023-02"
+  },
+  {
+   "id": "wclocks.com",
+   "visites": 6587,
+   "croissance_30j": 52.48,
+   "croissance_90j": 49.37,
+   "google_payant": 8.64,
+   "annonces_google": 2,
+   "prix_moyen": "298.66 USD",
+   "creee": "2020-05"
+  }
+ ],
+ "deco_google_fr": [
+  {
+   "id": "lumixia.fr",
+   "visites": 11498,
+   "croissance_30j": 844.78,
+   "croissance_90j": 2346.38,
+   "google_payant": 22.89,
+   "annonces_google": 30,
+   "prix_moyen": "45.58 EUR",
+   "creee": "2025-05"
+  },
+  {
+   "id": "luminaire-paris.store",
+   "visites": 5687,
+   "croissance_30j": 195.89,
+   "croissance_90j": 1175.11,
+   "google_payant": 19.75,
+   "annonces_google": 25,
+   "prix_moyen": "304.47 EUR",
+   "creee": "2025-08"
+  },
+  {
+   "id": "maison-stickers-muraux.com",
+   "visites": 9486,
+   "croissance_30j": 72.1,
+   "croissance_90j": 927.74,
+   "google_payant": 21.04,
+   "annonces_google": 78,
+   "prix_moyen": "35.07 EUR",
+   "creee": "2026-01"
+  },
+  {
+   "id": "galeriedutissu.com",
+   "visites": 6322,
+   "croissance_30j": 242.28,
+   "croissance_90j": 470.06,
+   "google_payant": 15.59,
+   "annonces_google": 34,
+   "prix_moyen": null,
+   "creee": "2026-02"
+  },
+  {
+   "id": "beaumiroir.fr",
+   "visites": 13475,
+   "croissance_30j": 32.39,
+   "croissance_90j": 438.35,
+   "google_payant": 57.46,
+   "annonces_google": 16,
+   "prix_moyen": "236.78 EUR",
+   "creee": "2025-11"
+  },
+  {
+   "id": "lampadaire-haus.com",
+   "visites": 13385,
+   "croissance_30j": 16.96,
+   "croissance_90j": 410.29,
+   "google_payant": 16.98,
+   "annonces_google": 19,
+   "prix_moyen": "205.13 EUR",
+   "creee": "2026-05"
+  },
+  {
+   "id": "trivashop.com",
+   "visites": 28158,
+   "croissance_30j": 1127.46,
+   "croissance_90j": 298.56,
+   "google_payant": 55.96,
+   "annonces_google": 100,
+   "prix_moyen": null,
+   "creee": "2025-03"
+  },
+  {
+   "id": "plafonnier-univers.fr",
+   "visites": 5876,
+   "croissance_30j": -54.99,
+   "croissance_90j": 244.84,
+   "google_payant": 17.37,
+   "annonces_google": 11,
+   "prix_moyen": "153.57 EUR",
+   "creee": "2026-03"
+  },
+  {
+   "id": "letslighting.fr",
+   "visites": 8958,
+   "croissance_30j": 288.46,
+   "croissance_90j": 164.33,
+   "google_payant": 47.51,
+   "annonces_google": 300,
+   "prix_moyen": "600.87 EUR",
+   "creee": "2025-05"
+  },
+  {
+   "id": "madouceveilleuse.com",
+   "visites": 50653,
+   "croissance_30j": 91.9,
+   "croissance_90j": 150.24,
+   "google_payant": 30.45,
+   "annonces_google": 49,
+   "prix_moyen": "41.81 EUR",
+   "creee": "2025-03"
+  },
+  {
+   "id": "volero.fr",
+   "visites": 43557,
+   "croissance_30j": 17.8,
+   "croissance_90j": 142.72,
+   "google_payant": 34.45,
+   "annonces_google": 100,
+   "prix_moyen": "147.79 EUR",
+   "creee": "2025-03"
+  },
+  {
+   "id": "hugy.co",
+   "visites": 17740,
+   "croissance_30j": 96.67,
+   "croissance_90j": 134.56,
+   "google_payant": 40.45,
+   "annonces_google": 87,
+   "prix_moyen": "20.77 EUR",
+   "creee": "2025-05"
+  },
+  {
+   "id": "oktesmaison.com",
+   "visites": 8928,
+   "croissance_30j": -34.95,
+   "croissance_90j": 100,
+   "google_payant": 47.26,
+   "annonces_google": 11,
+   "prix_moyen": "76.59 EUR",
+   "creee": "2026-09"
+  },
+  {
+   "id": "maison-verrier.com",
+   "visites": 12780,
+   "croissance_30j": 491.67,
+   "croissance_90j": 100,
+   "google_payant": 53.27,
+   "annonces_google": 47,
+   "prix_moyen": "115.26 EUR",
+   "creee": "2026-09"
+  }
+ ],
+ "ecartees": {
+  "auvieuxcampeur-cp.com": "nom proche d'une enseigne connue, à éviter"
+ },
+ "produits_horloges_meta": [
+  [
+   "SILO Clock",
+   "beyond-object.com",
+   "219 USD",
+   54,
+   105
+  ],
+  [
+   "Dot Cuckoo Clock",
+   "cloudnola.com",
+   "130 USD",
+   41,
+   38
+  ],
+  [
+   "Tide Clock",
+   "tabic.co.uk",
+   "79.95 GBP",
+   29,
+   72
+  ]
+ ],
+ "produits_colonnes": [
+  "titre",
+  "boutique",
+  "prix",
+  "pubs actives",
+  "pubs lancées 30 j"
+ ],
+ "meilleures_ventes_thegearsclock_USD": [
+  [
+   "ronde 24 pouces brun vintage",
+   280.99
+  ],
+  [
+   "ronde 36 pouces gris carbone",
+   545.49
+  ],
+  [
+   "à poser ou murale 10 pouces noir vintage",
+   115.99
+  ],
+  [
+   "ronde 27 pouces argent antique",
+   495.99
+  ],
+  [
+   "à poser 13 pouces argent antique",
+   189.99
+  ],
+  [
+   "ronde 24 pouces bronze foncé",
+   330.49
+  ],
+  [
+   "ronde 32 pouces bronze antique",
+   594.99
+  ],
+  [
+   "carrée 32 pouces bronze antique",
+   759.99
+  ],
+  [
+   "ronde 36 pouces noire",
+   545.49
+  ],
+  [
+   "ronde 24 pouces argent gris",
+   379.99
+  ]
+ ]
+}
