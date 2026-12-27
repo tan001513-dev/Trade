@@ -1448,3 +1448,12 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 ## D-148 — Une seule veille, tous les jours à 9 h 34 (27/12/2026)
 - Demande de David : la veille « ce qui scale » passe de hebdomadaire à quotidienne, en même temps que les concurrents. Les deux sont fusionnées en un message ; la tâche du jeudi est supprimée. Remplace les rythmes de D-145, D-146 et D-147.
 - Budget : 100 crédits Brandsearch par jour au plus, 130 le lundi, soit environ 3 100 par mois sur 5 000.
+
+## D-149 — Boutiques lancées il y a un an (créées entre le 01/12/2025 et le 31/01/2026, Brandsearch, 27/12/2026)
+- Filtre : premier pays de trafic France, site en français. Dates de création estimées à la semaine ; la liste contient aussi des sites de grandes entreprises et des tests jamais lancés.
+- 24 597 boutiques trouvées ; 14 955 inactives aujourd'hui (61 %) ; 125 actives au-dessus de 5 000 visites/mois (environ 1 sur 200) ; 35 au-dessus de 20 000 (environ 1 sur 700).
+- Portées surtout par Google : mode (armandetfils.fr 263 601 visites, norielle.fr 40 743, cleonoire.fr 40 500, faimanse.com 32 680), jouets (tiny-thinkers.fr 27 808), déco (rideauxparis.com 21 011, maison-stickers-muraux.com 9 486).
+- Portées surtout par les réseaux : santé et beauté.
+- Modèle le plus proche du nôtre : rideauxparis.com, dropshipping, une seule famille de produits, 634 produits, 74,27 € de prix moyen, 39 % de Google payant, 26 % de Google naturel.
+- Trafic passé recalculé depuis les taux de croissance : la montée arrive surtout après 6 mois. Rentabilité inconnue.
+- Conséquence : le test à 150 € dit si les horloges se vendent, il ne prédit pas une explosion. Ne pas juger le SEO avant 6 mois.
