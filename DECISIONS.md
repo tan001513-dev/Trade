@@ -1468,3 +1468,11 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Demande de David. Les concurrents horloges restent suivis quel que soit leur nombre de produits.
 - Premier passage : 22 boutiques françaises portées par Google. Relevé dans `data/veille-scale/max30-2026-12-28.json`, à ne pas signaler de nouveau.
 - Constat : un petit catalogue peut attirer 6 000 à 28 000 visites/mois. Grande Aiguille, avec 22 horloges, entre dans ce format. Rentabilité inconnue.
+
+## D-152 — Étude de marché horloges murales France (28/12/2026)
+- Document : `ETUDE-MARCHE-HORLOGES.pdf`. Relevé : `data/veille/meilleures-ventes-9-boutiques-2026-12-28.json`.
+- 20 boutiques spécialisées, environ 69 000 visites/mois au total, 10 créées en 2026. La plus grosse uniquement horloges : 9 063 visites. Verdict : marché ouvert mais petit, complément de revenu plutôt qu'explosion.
+- 74 horloges murales en meilleures ventes de 9 boutiques : médiane 60 €, 27 à 80 € ou plus. Métal design : 7 modèles, 5 boutiques, médiane 139 €. Rouages : 2 modèles, 1 boutique.
+- Conséquence : priorité de lancement au grand métal design (L'Orbite, Le Grand Douze, La Palme, Le Croissant), puis bois grand format ; un seul modèle à rouages, si mouvement confirmé. Remplace la piste « rouages d'abord » de D-146.
+- Correction de D-144 : les parts de trafic Brandsearch des petites boutiques suivent des profils types presque identiques ; ne plus conclure dessus.
+- Alerte nom : maisonaiguille.fr, « Maison Aiguille », horloges murales, créée vers octobre 2026. À vérifier avec l'INPI.
