@@ -4,3 +4,4 @@
 - 27/12/2026 : jouets éducatifs en petit catalogue (tiny-thinkers.fr, 23 produits, 49,95 €). Normes jouets strictes, chiffres gonflés par Noël.
 - 27/12/2026 : transport et voyage pour chien (dog-trotter.fr, 43 produits, 55,84 € de prix moyen, 9 406 visites/mois). Piste déjà étudiée par David.
 - 28/12/2026, 30 produits max : vaisselle en céramique (thecathuant.com, 20 produits, 53 €) ; casse à prévoir, contact alimentaire. Affûtage de tronçonneuse (zaneor.com, 10 produits, 67 €). Caméras de chasse (bramecam.com, 13 produits) ; électronique, SAV.
+- 28/12/2026, Facebook, 30 produits max : miroir LED de maillot personnalisé (lumifoot.com, 5 produits, 41 $). Risque : logos et maillots de clubs protégés. Vendu par Facebook, pas par Google.
