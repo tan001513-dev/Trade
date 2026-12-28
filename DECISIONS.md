@@ -1463,3 +1463,8 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Boutiques créées il y a un an, hors mode, santé et beauté, au moins 12 % de Google payant, plus de 4 000 visites et en hausse : 17 trouvées. Relevé dans `data/veille-scale/2026-12-27.json`.
 - Les plus petites et spécialisées : Rideaux Paris, Tiny Thinkers, Mon Petit Curieux, Maison Stickers Muraux, Dog Trotter. Point commun : une seule famille de produits.
 - Ajout de David : nourriture, compléments et cosmétiques exclus aussi de la veille.
+
+## D-151 — Veille limitée aux boutiques de 30 produits au plus (28/12/2026)
+- Demande de David. Les concurrents horloges restent suivis quel que soit leur nombre de produits.
+- Premier passage : 22 boutiques françaises portées par Google. Relevé dans `data/veille-scale/max30-2026-12-28.json`, à ne pas signaler de nouveau.
+- Constat : un petit catalogue peut attirer 6 000 à 28 000 visites/mois. Grande Aiguille, avec 22 horloges, entre dans ce format. Rentabilité inconnue.
