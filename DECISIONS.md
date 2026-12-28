@@ -1476,3 +1476,12 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Conséquence : priorité de lancement au grand métal design (L'Orbite, Le Grand Douze, La Palme, Le Croissant), puis bois grand format ; un seul modèle à rouages, si mouvement confirmé. Remplace la piste « rouages d'abord » de D-146.
 - Correction de D-144 : les parts de trafic Brandsearch des petites boutiques suivent des profils types presque identiques ; ne plus conclure dessus.
 - Alerte nom : maisonaiguille.fr, « Maison Aiguille », horloges murales, créée vers octobre 2026. À vérifier avec l'INPI.
+
+## D-153 — Étude refaite sur les grandes horloges, 60 cm et plus (demande David, 28/12/2026)
+- `ETUDE-MARCHE-HORLOGES.pdf` version 2. Remplace D-152 pour les prix et le choix de lancement ; le constat « marché petit » reste.
+- Spécialistes, 9 modèles de 60 cm ou plus à taille confirmée : médiane 159,99 € (94,50 à 229,99) ; 6 sur 9 chez Atelier Cadence. Enseignes : 70-80 cm entre 69,99 et 109,99 €, Leroy Merlin rouages mobiles 80 cm 179 €.
+- Correction de D-152 : les rouages sont bien prouvés en grand format (avis Maisons du Monde et Leroy Merlin, D-118).
+- Lancement : 7 horloges de 58 cm ou plus = 3 métal design, 2 rouages si mouvement confirmé, 1 bois et métal, 1 chiffres romains.
+- Prix visés : 60 cm 99,90-129,90 € ; 80 cm 129,90-169,90 €. Achat livré 36 €, clic 0,25 € : il faut 1,5 % de conversion à 79,90 €, 0,5 % à 129,90 €. La Marguerite et La Manufacture à revoir avec les devis. Aucun prix changé dans la boutique.
+- Boutique : 3 horloges sur 22 ont 58 cm ou plus selon le fournisseur, 3 non confirmées, 2 en 45 cm, 14 inconnues.
+- Requêtes « grande » : environ 3 000/mois, insuffisant seul pour 15 €/jour. Mots à exclure : petite, cuisine, enfant, réveil, digitale, coucou, pas cher.
