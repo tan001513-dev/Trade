@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-29",
+ "google_2000_4000_visites": {
+  "trouvees": 2,
+  "ecartees": {
+   "systemejudo.fr": "jeu de marque, tres specialise",
+   "maisondusillon.fr": "activite non identifiee, 301.83 EUR de moyenne"
+  }
+ },
+ "facebook_page_2": {
+  "steameo.co": "nettoyeur vapeur, 8454 visites, 178 pubs, 16.40 EUR de moyenne, 15 produits",
+  "courtx.store": "activite non identifiee, 5568 visites, 134 pubs, 3 produits"
+ },
+ "produits_page_2": {
+  "signale": [
+   "flovewer.com presse a fleurs, 49 USD, 3 vendeurs, 179 pubs actives, 189 lancees en 30 j, mediane 45.91, minimum 2.15 USD"
+  ],
+  "vus": [
+   "waveqube.com lampe vague 52 USD",
+   "cowgadboxing.com kit de boxe 89 USD, mediane du marche 25",
+   "kiddlio.com imprimante enfant 79 USD"
+  ],
+  "ecartes": "bijoux, mode, complements, livre religieux, velo electrique"
+ }
+}
