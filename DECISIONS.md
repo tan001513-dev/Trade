@@ -1494,3 +1494,7 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - 3. Book nook : volume et clic inconnus. Nookette 39,90 à 129,80 € ; enseignes environ 49 €. Usine 7,07 $ + 12 $ de port estimé, correspondance faible. À 79,90 € et clic 0,25 : coût livré max 23 €. Risque : licences (Harry Potter), saison cadeaux.
 - Horloge murale : 14 800 recherches, clic 0,18, coût livré max 52,6 € à 129,90 €. Reste au niveau des trois pistes, boutique déjà faite. Décision inchangée : test horloges d'abord.
 - Limite : trafic et sourcing sont des estimations ; aucune rentabilité observée.
+
+## D-155 — Veille des niches le vendredi (30/12/2026)
+- Demande de David : la veille des niches et produits, avec les critères de D-154, passe à une fois par semaine, le vendredi pour 8 h (départ à 7 h 51). Budget 200 crédits.
+- La veille quotidienne de 9 h 34 ne garde que les concurrents horloges. Remplace D-148 et la partie « veille » de D-154.
