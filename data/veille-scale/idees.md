@@ -7,3 +7,4 @@
 - 28/12/2026, Facebook, 30 produits max : miroir LED de maillot personnalisé (lumifoot.com, 5 produits, 41 $). Risque : logos et maillots de clubs protégés. Vendu par Facebook, pas par Google.
 - 29/12/2026, Facebook : presse à fleurs (flovewer.com, 49 $, 3 vendeurs, 179 pubs actives). Demande Google inconnue ; un modèle proche est affiché à 2,15 $. Nettoyeur vapeur (steameo.co) : prix bas, électrique, peu de marge.
 - 30/12/2026 : perche élagueuse (korvatek.com, 69,99 $, 7 vendeurs dont 3 nouveaux en 30 jours). Recherche utilitaire, à vérifier sur Google (volume, clic). Risques : outil coupant, colis long, saison printemps. Livres d'enquête (lecoupablenestpaslea.com, 39,66 €) : contenu original, impossible à revendre tel quel.
+- 30/12/2026 : nouvelles pistes notées par ordre, voir D-154 (luminaires design, rideaux thermiques grand format, book nook).

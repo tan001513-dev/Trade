@@ -1485,3 +1485,12 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Prix visés : 60 cm 99,90-129,90 € ; 80 cm 129,90-169,90 €. Achat livré 36 €, clic 0,25 € : il faut 1,5 % de conversion à 79,90 €, 0,5 % à 129,90 €. La Marguerite et La Manufacture à revoir avec les devis. Aucun prix changé dans la boutique.
 - Boutique : 3 horloges sur 22 ont 58 cm ou plus selon le fournisseur, 3 non confirmées, 2 en 45 cm, 14 inconnues.
 - Requêtes « grande » : environ 3 000/mois, insuffisant seul pour 15 €/jour. Mots à exclure : petite, cuisine, enfant, réveil, digitale, coucou, pas cher.
+
+## D-154 — Niches : demande Google, clic et marge (30/12/2026)
+- Demande de David : seulement des produits vendables par Google, forte demande, bonne marge. La veille quotidienne est resserrée sur ces trois critères (recherche Facebook retirée).
+- Sources : relevés Semrush de décembre (`data/semrush/`), Brandsearch du 30/12 (100 boutiques trouvées portées par Google, 50 lues, puis 25 boutiques de vente en ligne), prix d'enseignes par recherche web. Règle de marge D-34 à 1 % de conversion.
+- 1. Luminaires design : lampe champignon 12 100 recherches, clic 0,35 ; lampe de lecture 8 100, 0,21 ; applique sans fil 2 900, 0,14. Maison Verrier vend 49 à 239 €. À 89 € : coût livré max 30 € (clic 0,22) ou 19 € (clic 0,35). Usine d'une applique en verre proche : 8,40 $ + 5,10 $ de port estimé, correspondance faible. Applique sans fil basique écartée (Action 5,95 €, D-85). Risques : normes électriques, casse.
+- 2. Rideaux thermiques : 33 100 recherches, clic 0,23. Enseignes 34,90 à 52,40 € en 140 x 260 ; Kurtens affiche 114 € ; Rideaux Paris vend 26 à 65 €. À 114 € : coût livré max 43 €. Taille standard écartée ; seuls grand format ou sur mesure à étudier. Coût usine inconnu.
+- 3. Book nook : volume et clic inconnus. Nookette 39,90 à 129,80 € ; enseignes environ 49 €. Usine 7,07 $ + 12 $ de port estimé, correspondance faible. À 79,90 € et clic 0,25 : coût livré max 23 €. Risque : licences (Harry Potter), saison cadeaux.
+- Horloge murale : 14 800 recherches, clic 0,18, coût livré max 52,6 € à 129,90 €. Reste au niveau des trois pistes, boutique déjà faite. Décision inchangée : test horloges d'abord.
+- Limite : trafic et sourcing sont des estimations ; aucune rentabilité observée.
