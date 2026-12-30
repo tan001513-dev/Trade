@@ -1,21 +1,22 @@
-niche;mot1;mot2;mot3;prix;pour;contre;avis;choix
-Luminaires déco;lampe champignon;lampe de lecture;applique murale sans fil;50 à 240 €;Panier élevé, boutiques françaises en hausse sur Google;Normes électriques, casse;1 - Très bon;
-Rideaux et stores;rideau thermique;rideau anti mouche;brise vue balcon;40 à 115 €;La plus forte demande de la déco, pas de marque dominante;Enseignes à 35 à 52 €, colis lourd ;2 - Bon;
-Arts créatifs et puzzles;table puzzle;broderie diamant;tapis de puzzle;40 à 130 €;Clic très bon marché, colis léger, acheteurs passionnés;Demande moyenne, licences à éviter;2 - Bon;
-Musique bien-être;handpan;tongue drum;bol tibétain;inconnu;Panier élevé, produit qu'on comprend en vidéo;Colis lourd et fragile, génériques déjà présents;2 - Bon;
-Camping et couchage;sac de couchage;lit de camp;matelas gonflable;inconnu;Demande forte, clic bon marché;Decathlon, saison d'été;3 - Moyen;
-Déco et ombrage de jardin;voile d'ombrage;fontaine de jardin;housse salon de jardin;inconnu;Forte demande au printemps;Saisonnier, Leroy Merlin et Castorama;3 - Moyen;
-Accessoires chat et chien;arbre à chat;cage chien;litière automatique;inconnu;Demande forte toute l'année;Colis volumineux, prix cassés, piste déjà étudiée;3 - Moyen;
-Aquarium et terrarium;aquarium;terrarium;;inconnu;Très forte demande, clic bon marché;Verre lourd et fragile : il faudrait vendre les accessoires;3 - Moyen;
-Accessoires voiture;pare soleil voiture;booster batterie voiture;cric hydraulique;inconnu;Demande forte et régulière;Prix bas, compatibilité par modèle, sécurité;3 - Moyen;
-Accessoires vélo et moto;sacoche vélo;support téléphone moto;support vélo mural;60 € pour une sacoche;Clic parmi les moins chers;Decathlon, demande moyenne;3 - Moyen;
-Bureau et télétravail;organisateur de bureau;support ordinateur portable;repose pied bureau;inconnu;Colis simple, peu de retours;Prix bas chez Amazon et Ikea;3 - Moyen;
-Cuisine sans électricité;aiguiseur couteau;cafetière piston;théière en fonte;inconnu;Clic bon marché, idée cadeau;Panier bas, contact alimentaire;3 - Moyen;
-Outils et atelier;niveau laser;ponceuse;mini tronçonneuse;inconnu;Acheteurs décidés, forte demande;Bosch et Parkside, garantie, sécurité;4 - Faible;
-Jeux de plein air;panier de basket;table de ping pong;but de foot;inconnu;Demande forte;Colis très lourd, Decathlon;4 - Faible;
-Sport à la maison;sac de frappe;banc de musculation;rameur;inconnu;Demande forte;Lourd, Decathlon et Domyos;4 - Faible;
-Observation nature;jumelles;longue vue;télescope;inconnu;Panier élevé;Concurrence forte, marge tendue (déjà étudié);4 - Faible;
-Interphone et sécurité maison;visiophone;interphone sans fil;caméra de chasse;inconnu;Demande stable toute l'année;Électronique, pannes et retours;4 - Faible;
-Son et platines;platine vinyle;table de mixage;micro cravate;inconnu;Forte demande;Marques connues, électronique;4 - Faible;
-Bébé et enfant;draisienne;lit parapluie;babyphone;inconnu;Très forte demande;Normes de sécurité strictes, responsabilité;4 - Faible;
-Petit électroménager;extracteur de jus;machine à café grain;mini four;inconnu;Très forte demande;Marques connues, pannes, prix cassés (déjà étudié);5 - À éviter;
+niche;mot1;mot2;mot3;prix;pour;contre;avis;choix;grande_niche
+Horloges murales;horloge murale;;;50 à 230 €;Clic bon marché, boutique déjà prête;Marché assez petit;1 - Très bon;;Maison et déco
+Luminaires déco;lampe champignon;lampe de lecture;applique murale sans fil;50 à 240 €;Panier élevé, boutiques françaises en hausse sur Google;Normes électriques, casse;1 - Très bon;;Maison et déco
+Rideaux et stores;rideau thermique;rideau anti mouche;brise vue balcon;40 à 115 €;La plus forte demande de la déco, pas de marque dominante;Enseignes à 35 à 52 €, colis lourd ;2 - Bon;;Maison et déco
+Arts créatifs et puzzles;table puzzle;broderie diamant;tapis de puzzle;40 à 130 €;Clic très bon marché, colis léger, acheteurs passionnés;Demande moyenne, licences à éviter;2 - Bon;;Loisirs créatifs et musique
+Musique bien-être;handpan;tongue drum;bol tibétain;inconnu;Panier élevé, produit qu'on comprend en vidéo;Colis lourd et fragile, génériques déjà présents;2 - Bon;;Loisirs créatifs et musique
+Camping et couchage;sac de couchage;lit de camp;matelas gonflable;inconnu;Demande forte, clic bon marché;Decathlon, saison d'été;3 - Moyen;;Sport et plein air
+Déco et ombrage de jardin;voile d'ombrage;fontaine de jardin;housse salon de jardin;inconnu;Forte demande au printemps;Saisonnier, Leroy Merlin et Castorama;3 - Moyen;;Jardin
+Accessoires chat et chien;arbre à chat;cage chien;litière automatique;inconnu;Demande forte toute l'année;Colis volumineux, prix cassés, piste déjà étudiée;3 - Moyen;;Animaux
+Aquarium et terrarium;aquarium;terrarium;;inconnu;Très forte demande, clic bon marché;Verre lourd et fragile : il faudrait vendre les accessoires;3 - Moyen;;Animaux
+Accessoires voiture;pare soleil voiture;booster batterie voiture;cric hydraulique;inconnu;Demande forte et régulière;Prix bas, compatibilité par modèle, sécurité;3 - Moyen;;Auto, moto, vélo
+Accessoires vélo et moto;sacoche vélo;support téléphone moto;support vélo mural;60 € pour une sacoche;Clic parmi les moins chers;Decathlon, demande moyenne;3 - Moyen;;Auto, moto, vélo
+Bureau et télétravail;organisateur de bureau;support ordinateur portable;repose pied bureau;inconnu;Colis simple, peu de retours;Prix bas chez Amazon et Ikea;3 - Moyen;;Maison et déco
+Cuisine sans électricité;aiguiseur couteau;cafetière piston;théière en fonte;inconnu;Clic bon marché, idée cadeau;Panier bas, contact alimentaire;3 - Moyen;;Cuisine
+Outils et atelier;niveau laser;ponceuse;mini tronçonneuse;inconnu;Acheteurs décidés, forte demande;Bosch et Parkside, garantie, sécurité;4 - Faible;;Bricolage
+Jeux de plein air;panier de basket;table de ping pong;but de foot;inconnu;Demande forte;Colis très lourd, Decathlon;4 - Faible;;Sport et plein air
+Sport à la maison;sac de frappe;banc de musculation;rameur;inconnu;Demande forte;Lourd, Decathlon et Domyos;4 - Faible;;Sport et plein air
+Observation nature;jumelles;longue vue;télescope;inconnu;Panier élevé;Concurrence forte, marge tendue (déjà étudié);4 - Faible;;Sport et plein air
+Interphone et sécurité maison;visiophone;interphone sans fil;caméra de chasse;inconnu;Demande stable toute l'année;Électronique, pannes et retours;4 - Faible;;High-tech
+Son et platines;platine vinyle;table de mixage;micro cravate;inconnu;Forte demande;Marques connues, électronique;4 - Faible;;High-tech
+Bébé et enfant;draisienne;lit parapluie;babyphone;inconnu;Très forte demande;Normes de sécurité strictes, responsabilité;4 - Faible;;Bébé et enfant
+Petit électroménager;extracteur de jus;machine à café grain;mini four;inconnu;Très forte demande;Marques connues, pannes, prix cassés (déjà étudié);5 - À éviter;;Cuisine

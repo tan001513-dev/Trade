@@ -139,15 +139,25 @@ def classeur():
     releves = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(f'{R}/data/veille/20*.json'))]
     derniere = max([r['derniere_vue'] for r in B] + [r['date'] for r in releves])
 
+    # Grandes niches
+    rows = [[i-4, r['niche'], r['avis'], f"=SUMIF('Choix de niches'!$M$5:$M$500,B{i},'Choix de niches'!$G$5:$G$500)",
+             f"=IF(D{i}=0,\"\",SUMPRODUCT(('Choix de niches'!$M$5:$M$500=B{i})*1,'Choix de niches'!$G$5:$G$500,'Choix de niches'!$H$5:$H$500)/D{i})",
+             ', '.join(x['niche'] for x in lire('choix_niches') if x['grande_niche'] == r['niche']), r['pour'], r['contre'], r['choix'] or None] for i, r in enumerate(lire('grandes_niches'), 5)]
+    ws, f = feuille(wb, 'Grandes niches', 'Les grandes niches', 'Recherches : somme des mots mesurés sur Semrush, pas le total de la niche. Compare avec prudence. L\'avis est mon jugement.',
+        [('N°',6),('Grande niche',28),('Avis',14),('Recherches par mois mesurées',14),('Clic moyen (€)',10),('Sous-niches',50),('Pour',42),('Contre',42),('Ton choix',14)], rows, {4:'#,##0',5:'0.00'})
+    couleur(ws, f'C5:C{f}', 'C5', [('1', VERT), ('2', VERT), ('3', ORANGE), ('4', ROUGE), ('5', ROUGE)])
+    dv = DataValidation(type='list', formula1='"Garder,Écarter"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'I5:I{f}')
+    for i in range(5, f+1): ws.cell(i, 9).fill = PatternFill('solid', fgColor=JAUNE)
+
     # Choix de niches
     C = lire('choix_niches'); X = "'Recherches Google'!"; rows = []
     for i, r in enumerate(C, 5):
         v = [f"SUMIF({X}$A$5:$A$5000,{c}{i},{X}$B$5:$B$5000)" for c in 'DEF']
         k = [f"SUMIF({X}$A$5:$A$5000,{c}{i},{X}$E$5:$E$5000)" for c in 'DEF']
-        rows.append([i-4, r['niche'], r['avis'], r['mot1'], r['mot2'], r['mot3'] or None, '=' + '+'.join(v),
-                     f'=IF(G{i}=0,"",(' + '+'.join(a+'*'+b for a, b in zip(v, k)) + f')/G{i})', r['prix'], r['pour'].strip(), r['contre'].strip(), r['choix'] or None])
-    ws, f = feuille(wb, 'Choix de niches', 'Les grandes niches : garde ou écarte', 'Recherches et clics : Semrush, 3 mots par niche seulement, donc la vraie demande est plus large. L\'avis est mon jugement, pas une mesure.',
-        [('N°',6),('Niche',28),('Avis',14),('Mot 1',22),('Mot 2',22),('Mot 3',22),('Recherches par mois, 3 mots',14),('Clic moyen (€)',10),('Prix de vente vus',20),('Pour',42),('Contre',42),('Ton choix',14)],
+        rows.append([i-4, r['niche'], r['avis'], r['mot1'], r['mot2'] or None, r['mot3'] or None, '=' + '+'.join(v),
+                     f'=IF(G{i}=0,"",(' + '+'.join(a+'*'+b for a, b in zip(v, k)) + f')/G{i})', r['prix'], r['pour'].strip(), r['contre'].strip(), r['choix'] or None, r['grande_niche']])
+    ws, f = feuille(wb, 'Choix de niches', 'Les sous-niches, classées par grande niche', 'Recherches et clics : Semrush, 3 mots par niche seulement, donc la vraie demande est plus large. L\'avis est mon jugement, pas une mesure.',
+        [('N°',6),('Niche',28),('Avis',14),('Mot 1',22),('Mot 2',22),('Mot 3',22),('Recherches par mois, 3 mots',14),('Clic moyen (€)',10),('Prix de vente vus',20),('Pour',42),('Contre',42),('Ton choix',14),('Grande niche',26)],
         rows, {7:'#,##0',8:'0.00'})
     couleur(ws, f'C5:C{f}', 'C5', [('1', VERT), ('2', VERT), ('3', ORANGE), ('4', ROUGE), ('5', ROUGE)])
     dv = DataValidation(type='list', formula1='"Garder,Écarter"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'L5:L{f}')
@@ -235,17 +245,17 @@ def classeur():
         a.cell(l, 2, t).font = F(); c = a.cell(l, 3, v); c.font = F(color='0000FF'); c.fill = PatternFill('solid', fgColor=JAUNE); c.number_format = fm
         a.cell(l, 4, e).font = F(color='6A4531')
     bande(16, 'Contenu', 'Lignes', 'Ce que tu y trouves')
-    for l, (t, col, e) in enumerate([('Choix de niches','A','20 grandes niches à garder ou à écarter.'),('Niches','A','Les niches étudiées, avec le calcul de marge et le verdict.'),('Produits','A','Les produits repérés, leur prix et leurs publicités.'),
+    for l, (t, col, e) in enumerate([('Grandes niches','A','Les grandes niches à garder ou à écarter.'),('Choix de niches','A','Les sous-niches de chaque grande niche.'),('Niches','A','Les niches étudiées, avec le calcul de marge et le verdict.'),('Produits','A','Les produits repérés, leur prix et leurs publicités.'),
         ('Boutiques','A','Les boutiques vues, ce qu\'elles vendent et leur trafic.'),('Recherches Google','A','Les mots cherchés en France et le prix du clic.'),
         ('Concurrents horloges','A','Le suivi quotidien de tes concurrents.'),('Meilleures ventes horloges','A','Leurs 10 meilleures ventes, jour par jour.')], 17):
         c = a.cell(l, 2, t); c.hyperlink = f"#'{t}'!A1"; c.font = F(color='0563C1', underline='single')
         c = a.cell(l, 3, f"=COUNTA('{t}'!{col}5:{col}5000)"); c.font = F(); c.number_format = '#,##0'; a.cell(l, 4, e).font = F()
-    bande(26, 'Statuts', '', '')
+    bande(27, 'Statuts', '', '')
     for l, (t, e, fd) in enumerate([('À suivre','Intéressant pour Google, à creuser.',VERT),('Concurrent','Vend des horloges murales.','DDEBF7'),('Vu','Noté pour mémoire, pas de suite prévue.',None),
-        ('Écartée ou Écarté','Ne convient pas : la raison est dans « Remarque ».',GRIS),('À classer','Ajouté automatiquement, pas encore étudié.',ORANGE)], 27):
+        ('Écartée ou Écarté','Ne convient pas : la raison est dans « Remarque ».',GRIS),('À classer','Ajouté automatiquement, pas encore étudié.',ORANGE)], 28):
         c = a.cell(l, 2, t); c.font = F(); a.cell(l, 4, e).font = F()
         if fd: c.fill = PatternFill('solid', fgColor=fd)
-    a['B34'] = 'Ce fichier est reconstruit à chaque veille : garde tes notes ailleurs, ou envoie-les à Claude pour qu\'elles y soient ajoutées.'; a['B34'].font = F(italic=True, color='6A4531')
+    a['B35'] = 'Ce fichier est reconstruit à chaque veille : garde tes notes ailleurs, ou envoie-les à Claude pour qu\'elles y soient ajoutées.'; a['B35'].font = F(italic=True, color='6A4531')
     a.page_setup.orientation = 'landscape'; a.page_setup.fitToHeight = 1; a.sheet_properties.pageSetUpPr.fitToPage = True
     wb.save(f'{R}/VEILLE-PRODUITS.xlsx')
     print({w.title: w.max_row - 4 for w in wb.worksheets[1:]}, '| à classer :', sum(r['statut'] == 'À classer' for r in B + P))
