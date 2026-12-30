@@ -1498,3 +1498,7 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 ## D-155 — Veille des niches le vendredi (30/12/2026)
 - Demande de David : la veille des niches et produits, avec les critères de D-154, passe à une fois par semaine, le vendredi pour 8 h (départ à 7 h 51). Budget 200 crédits.
 - La veille quotidienne de 9 h 34 ne garde que les concurrents horloges. Remplace D-148 et la partie « veille » de D-154.
+
+## D-156 — Excel de veille et rythme lundi + vendredi (30/12/2026)
+- Demande de David : la veille des niches et produits passe au lundi et au vendredi, prête pour 8 h. Remplace le rythme de D-155.
+- `VEILLE-PRODUITS.xlsx`, reconstruit par `scripts/suivi_veille.py` depuis `data/suivi/`, `data/semrush/` et `data/veille/`. 20 grandes niches à garder ou à écarter : choix de David attendu, à noter dans `data/suivi/choix_niches.csv`.
