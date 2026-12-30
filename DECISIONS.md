@@ -1503,3 +1503,7 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Demande de David : la veille des niches et produits passe au lundi et au vendredi, prête pour 8 h. Remplace le rythme de D-155.
 - `VEILLE-PRODUITS.xlsx`, reconstruit par `scripts/suivi_veille.py` depuis `data/suivi/`, `data/semrush/` et `data/veille/`. 20 grandes niches à garder ou à écarter : choix de David attendu, à noter dans `data/suivi/choix_niches.csv`.
 - Précision de David : il raisonne en grandes niches. Feuille « Grandes niches » ajoutée ; choix à noter dans `data/suivi/grandes_niches.csv`. Avis : maison et déco en tête.
+
+## D-157 — Classement des produits et des boutiques à chaque veille (30/12/2026)
+- Demande de David. Notes sur 10, règles écrites dans les feuilles « Top produits » et « Top boutiques » de l'Excel. Historique dans `data/suivi/classements/`.
+- Premier classement : grande horloge murale, puis rideau occultant thermique. Une donnée inconnue vaut 0 : lampadaires, plafonniers et book nook sont bas faute de volume de recherche.
