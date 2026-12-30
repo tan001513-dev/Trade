@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-30",
+ "source": "Brandsearch",
+ "boutiques": {
+  "ma-petite-horlogerie.com": {
+   "visites": 9063,
+   "croissance_30j": 41.45,
+   "croissance_90j": 308.61,
+   "google_payant": 14.72,
+   "google_naturel": 31.65,
+   "annonces_google": 2,
+   "pubs_meta": 0,
+   "maj": "2026-12-23"
+  },
+  "murs-du-temps.com": {
+   "visites": 8915,
+   "croissance_30j": 63.52,
+   "croissance_90j": 92.92,
+   "google_payant": 15.24,
+   "google_naturel": 40.83,
+   "annonces_google": 78,
+   "pubs_meta": 0,
+   "maj": "2026-12-25"
+  },
+  "cotehorloge.com": {
+   "visites": 4917,
+   "croissance_30j": 14.3,
+   "croissance_90j": 100,
+   "google_payant": 2.67,
+   "google_naturel": 27.75,
+   "annonces_google": 11,
+   "pubs_meta": 0,
+   "maj": "2026-12-23"
+  },
+  "horlogedesign.fr": {
+   "visites": 4508,
+   "croissance_30j": 18.88,
+   "croissance_90j": -59.48,
+   "google_payant": 30.53,
+   "google_naturel": 16.48,
+   "annonces_google": 100,
+   "pubs_meta": 0,
+   "maj": "2026-12-27"
+  },
+  "votre-horloge-murale.com": {
+   "visites": 3929,
+   "croissance_30j": -28.07,
+   "croissance_90j": -41.9,
+   "google_payant": 7.93,
+   "google_naturel": 45.91,
+   "annonces_google": 0,
+   "pubs_meta": 0,
+   "maj": "2026-12-26"
+  },
+  "horlogeavenue.com": {
+   "visites": 1304,
+   "croissance_30j": -55.77,
+   "croissance_90j": -56.92,
+   "google_payant": 1.69,
+   "google_naturel": 25.03,
+   "annonces_google": 0,
+   "pubs_meta": 0,
+   "maj": "2026-12-16"
+  }
+ },
+ "meilleures_ventes": {
+  "murs-du-temps.com": [
+   {
+    "rang": 1,
+    "titre": "Réveil LED Carré",
+    "prix": 39.99
+   },
+   {
+    "rang": 2,
+    "titre": "Réveil RGB avec Chargeur Sans Fil",
+    "prix": 49.9
+   },
+   {
+    "rang": 3,
+    "titre": "Horloge Coucou Moderne",
+    "prix": 109.9
+   },
+   {
+    "rang": 4,
+    "titre": "Horloge Bois Design",
+    "prix": 79.9
+   },
+   {
+    "rang": 5,
+    "titre": "Horloge Murale Cercle Prestige",
+    "prix": 139.0
+   },
+   {
+    "rang": 6,
+    "titre": "Horloge Murale Cuisine",
+    "prix": 59.0
+   },
+   {
+    "rang": 7,
+    "titre": "Horloge Murale Anneaux Luxe",
+    "prix": 159.0
+   },
+   {
+    "rang": 8,
+    "titre": "Grande Horloge Chiffre Romain",
+    "prix": 199.0
+   },
+   {
+    "rang": 9,
+    "titre": "Horloge Murale Nordique en Bois Massif",
+    "prix": 129.0
+   },
+   {
+    "rang": 10,
+    "titre": "Horloge Murale Arbre de Vie",
+    "prix": 139.0
+   }
+  ],
+  "horlogedesign.fr": [
+   {
+    "rang": 1,
+    "titre": "Horloge Murale Carrée Bois",
+    "prix": 64.9
+   },
+   {
+    "rang": 2,
+    "titre": "Horloge Murale Bois Minimal",
+    "prix": 69.9
+   },
+   {
+    "rang": 3,
+    "titre": "Horloge Murale Cuisine Silencieuse",
+    "prix": 44.9
+   },
+   {
+    "rang": 4,
+    "titre": "Horloge Murale Engrenages Métalliques",
+    "prix": 119.9
+   },
+   {
+    "rang": 5,
+    "titre": "Horloge Murale Chiffres Romains",
+    "prix": 84.9
+   },
+   {
+    "rang": 6,
+    "titre": "Horloge Murale Romains Vintage",
+    "prix": 49.9
+   },
+   {
+    "rang": 7,
+    "titre": "Horloge Murale Engrenage Vintage",
+    "prix": 74.9
+   },
+   {
+    "rang": 8,
+    "titre": "Horloge à Poser Surréaliste Dali",
+    "prix": 29.9
+   },
+   {
+    "rang": 9,
+    "titre": "Horloge Murale Cuisine Vintage",
+    "prix": 54.9
+   },
+   {
+    "rang": 10,
+    "titre": "Horloge Murale Minimaliste Numérique",
+    "prix": 49.9
+   }
+  ],
+  "cotehorloge.com": [
+   {
+    "rang": 1,
+    "titre": "Parisienne, vintage carrée",
+    "prix": 49.9
+   },
+   {
+    "rang": 2,
+    "titre": "Kanso, japandi",
+    "prix": 54.9
+   },
+   {
+    "rang": 3,
+    "titre": "Provence, vintage",
+    "prix": 34.9
+   },
+   {
+    "rang": 4,
+    "titre": "Dune, bois marqueté",
+    "prix": 34.9
+   },
+   {
+    "rang": 5,
+    "titre": "Minette, chats",
+    "prix": 34.9
+   },
+   {
+    "rang": 6,
+    "titre": "Batignolles, vintage bois",
+    "prix": 34.9
+   },
+   {
+    "rang": 7,
+    "titre": "Chêne, grain de bois",
+    "prix": 34.9
+   },
+   {
+    "rang": 8,
+    "titre": "Sakura, aquarelle",
+    "prix": 34.9
+   },
+   {
+    "rang": 9,
+    "titre": "Littoral, bois patiné bleu",
+    "prix": 34.9
+   },
+   {
+    "rang": 10,
+    "titre": "Pavé, réveil bois",
+    "prix": 39.9
+   }
+  ]
+ },
+ "derniers_ajouts": {
+  "murs-du-temps.com": "2026-03-07",
+  "horlogedesign.fr": "2025-09-15",
+  "cotehorloge.com": "2026-11-15, 10 horloges enfant de 34.90 a 39.90"
+ },
+ "changements": [
+  "aucun ; dates de mise a jour Brandsearch identiques au 29/12"
+ ]
+}
