@@ -1630,3 +1630,10 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 
 ## D-177 — Prix 1688 par type pour les lampes A à J (31/12/2026)
 Extraits de recherche web sur 1688.com et D-176, annonces du même type, modèle non vérifié, hors transport : A et C 150-170 ¥ ; B 58-138 ¥ ; D 80-145 ¥ (prix de petites suspensions) ; E et F 98-158 ¥ ; G 273-543 ¥ ; H et I 130-208 ¥ ; J 138-273 ¥.
+
+## D-178 — David recentre sur les appliques murales en travertin (31/12/2026)
+- Collection resserrée à 8 modèles (`scripts/planche_appliques.py`) : tube, tête orientable, tube orientable, liseuse suspendue, ronde à cœur bois, disque, demi-lune, barre. Rotin et suspensions mis en attente.
+- Ventes AliExpress : tubes travertin et bois 832 + 635 + 247 + 171 sur 4 annonces ; tête orientable 850.
+- Prix France vus : LumenXL 54,96 à 65,95 €, Le Lumineux 79 €, Westwing 99 €, Votre Lampe de Chevet 129,90 €, Neutralighting 165 et 236 €, Korven 89 à 290 €. Critère D-165 rempli par Neutralighting (120 411 visites, 66 % payant), qui vend toutefois tout type de luminaire.
+- Volume Google de « applique travertin » et « applique murale » : inconnu, à lire dans Keyword Planner. Seul volume en stock : « applique murale sans fil » 2 900 (Semrush, 23/12/2026).
+- Max livré (CPC 0,35 € supposé, CR 1 %) : 99 € → 24,8 ; 129 € → 41,3 ; 149 € → 52,2 ; 169 € → 63,2.
