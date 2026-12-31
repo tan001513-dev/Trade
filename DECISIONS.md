@@ -1581,3 +1581,11 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - 8 boutiques de plus lues (fafras, silexgallery, decortay, narsago, soncine, maia-casa, galatee, carpetavenue) : aucune retenue.
 - 72 boutiques au-dessus des seuils n'ont pas eu leurs meilleures ventes lues : absentes de l'Excel, gardées dans les CSV.
 - Coût de 12,50 € retiré de la ligne luminaires : il venait d'une applique, pas d'une lampe champignon.
+
+## D-169 — Idée « maison fraîche » (Freshome) : non retenue comme première boutique (31/12/2026)
+- Idée de David : tapis rafraîchissants pour animaux, ventilateurs de plafond, clim. Déjà proche de D-41.
+- Saison : climatiseur mobile 550 000 en moyenne, 86 % des recherches de l'année en juillet-août (courbe Semrush). Rafraîchisseur d'air : même forme.
+- Concurrents : 20 premières boutiques sur 86 (Brandsearch, France, 3 000 visites et plus). Aucune ne passe 10 000 visites et 40 % de Google payant.
+- Tapis : Action 3,99 €. À 29,90 €, la pub seule coûte environ 25 € par vente (clic 0,27 $, 1 %).
+- Nom Freshome : déjà utilisé par plusieurs boutiques (AU, NL, ES, AE). INPI non vérifié.
+- À revoir en février comme boutique d'été, seulement avec un devis de ventilateur qui passe.
