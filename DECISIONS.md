@@ -1657,3 +1657,6 @@ Sur 60 annonces AliExpress : 9 sans vente affichée, 14 avec une seule, 37 gard�
 - Vues chez de vraies boutiques, ventes inconnues : 1 double tube (Lumeo, publicité vue le 30/12), 19 disque et spot (proche : Felix de Neutralighting), 45 horloge (LumenXL, 3 modèles proches).
 - Aucune preuve de vente trouvée : 5, 6, 11, 21, 24, 34, 38, 47, 49, 54. Absence de preuve seulement.
 - 20 des 23 annonces ont un identifiant en 1005013…, donc probablement récentes (déduction) : peu de ventes ne veut pas dire invendable. Remis en réserve : 1 et 19.
+
+## D-183 — 11 appliques proposées au chiffrage (31/12/2026)
+Base : tube, tête orientable, tube orientable, liseuse suspendue, disque lumineux, ronde à cœur bois, cône. Paris : réglette, bandeau bois. Réserve : double tube, disque avec spot. En attente du oui de David.
