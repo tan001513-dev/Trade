@@ -1698,3 +1698,11 @@ Verdict : marché ouvert mais étroit et déjà attaqué par le bas ; test limit
 - Risque normes : DGCCRF 2015, 38 appliques analysées, 9 dangereuses, 21 non conformes (échantillon ciblé, extrait). Le vendeur qui importe est probablement traité comme importateur (source : avocats, pas de texte officiel lu). Condition ajoutée : déclaration UE de conformité et rapports de test du modèle exact, sinon pas de vente.
 - Saison : aucune donnée fiable ; hypothèse automne-hiver. Tendance 2026 confirmée surtout par des vendeurs, rien sur 2027.
 - Portes : volume total ≥ 10 000 avec CPC ≤ 0,25 € ; ≤ 35 € livré ; documents CE.
+
+## D-191 — Collection au style propre, hors Leroy Merlin (31/12/2026, demande de David)
+- Relevé Leroy Merlin par extraits de recherche (14 appliques en travertin, 32 à 85,99 €, vendeurs tiers, liste non complète). Site bloqué par captcha, non contourné : pas de photos.
+- Retirés : liseuse suspendue (travertin et noyer vers 38 €), disque (rond LED 25 cm 62,25 €), double tube (double cylindre vers 72 €), tube fixe (Davise de Sklum), disque avec spot (double emploi).
+- Gardés, nouveaux numéros 1 à 8 : ronde à cœur bois (Gionne de Neutralighting 180 €), éclipse (Jay de Drawer), bandeau bois, réglette orientable, parchemin, pierre brute et globe (Nidus de Korven), tête orientable (Lio de Maison Almea 117,99 €), tube orientable. Non trouvés chez Leroy Merlin, ce qui ne prouve pas l'absence.
+- Contrepartie : 1 à 6 ont peu de preuves de vente (209, inconnu, 2, 14, inconnu, inconnu). Modèles de catalogue, pas d'exclusivité.
+- La planche agents passe à 8 lampes et le message aussi. L'offre paire de tubes à 149 € tombe.
+- PDF : `scripts/etude_appliques_pdf.py`.
