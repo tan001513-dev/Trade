@@ -1650,3 +1650,10 @@ Six recherches web sur 1688.com : aucun modèle exact. Même type seulement : ap
 
 ## D-181 — Appliques en travertin avec plus d'une vente (31/12/2026)
 Sur 60 annonces AliExpress : 9 sans vente affichée, 14 avec une seule, 37 gardées (`scripts/planche_ventes.py`, nouveaux numéros 1 à 37). Le tube revient dans 9 annonces (n° 2, 3, 6, 10, 11, 13, 15, 26, 36) : 1 989 ventes au total. Disque rétroéclairé : 3 annonces (n° 8, 12, 25), 244 ventes.
+
+## D-182 — Contrôle des 23 appliques retirées (31/12/2026, anciens numéros 0 à 59)
+- Doublons de modèles qui se vendent : 22, 35, 52 (tube), 57 (tête orientable, 850 ventes ailleurs).
+- Variantes d'un modèle gardé, peu vendu : 13, 23, 28, 30, 31, 33.
+- Vues chez de vraies boutiques, ventes inconnues : 1 double tube (Lumeo, publicité vue le 30/12), 19 disque et spot (proche : Felix de Neutralighting), 45 horloge (LumenXL, 3 modèles proches).
+- Aucune preuve de vente trouvée : 5, 6, 11, 21, 24, 34, 38, 47, 49, 54. Absence de preuve seulement.
+- 20 des 23 annonces ont un identifiant en 1005013…, donc probablement récentes (déduction) : peu de ventes ne veut pas dire invendable. Remis en réserve : 1 et 19.
