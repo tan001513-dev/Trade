@@ -1523,3 +1523,11 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Déjà exclus et maintenus : nourriture, boissons, compléments, cosmétiques, santé, y compris pour animaux.
 - Ajoutés par déduction de « trop de règlement, je ne veux pas de problème » : bébé, enfant et jouets ; insecticides, désherbants et produits chimiques ; dispositifs médicaux ; cannabis ; armes ; produits sous licence ou copies de marque.
 - Luminaires gardés : produit électrique, donc marquage CE et documents du fournisseur obligatoires avant toute vente.
+
+## D-161 — Marché des grandes horloges, revu avec les vrais devis (31/12/2026)
+- Complète D-153 : les prix d'achat estimés sont remplacés par les devis D-158 (environ 51 € livré pour une 58 cm, 37 € pour L'Orbite, taille inconnue).
+- Demande inchangée (Semrush 23/12) : environ 3 000 recherches « grande » par mois. Test possible, plafond bas.
+- Boutiques (Brandsearch 31/12) : 8 des 10 plus visitées montent sur 90 jours, Noël compris. Atelier Cadence, créée en mars 2026, prix moyen 140 €, +332 %, 5 355 visites, 2 annonces Google. Horloge Design, 100 annonces, -59 %.
+- Prix relevés par recherche web le 31/12 : 60 cm métal 62,99 € (Conforama, expédié d'Allemagne), 99,90 € (Histoires Singulières), dès 189,90 € (Maison du Cadran) ; 80 cm 34,90 à 93,95 € (Leroy Merlin et ses vendeurs), 129 € (1001 Pendules), 143,60 € (DecorationsEnMetal), 269 € (Murs du Temps).
+- Équilibre à 0,25 € le clic avec 51 € livré : 1,7 % de ventes à 99,90 €, 0,7 % à 129,90 €, 0,5 % à 149,90 €. À 79,90 €, La Manufacture (50,83 €) ne peut pas payer de publicité.
+- Conclusion : viser 129,90 € et plus en 60 cm, dessin introuvable en enseigne, colis plat. Aucun prix changé.
