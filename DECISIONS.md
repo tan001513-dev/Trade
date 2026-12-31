@@ -1724,3 +1724,9 @@ Trafic et classements : Brandsearch (estimations ; rang de meilleures ventes tel
 - Maison Almea 6 977, créé 07/2026, 3 % payant ; n° 1 applique travertin 130,90 €, n° 2 tube orientable travertin + noyer 116,90 € (même type que notre n° 8).
 - maisondorev 0 visite mesurée : son prix de 59,99 € n'est pas une menace prouvée.
 - Lecture : test justifié, 7/10 (6 avant). Demande Google et taux de conversion toujours inconnus. Prix de test : ronde 99 €, tube orientable 99 €.
+
+## D-195 — Éviter les mauvais avis des concurrents (31/12/2026)
+- Trustpilot non lisible d'ici (hôte bloqué). Lu par extraits de recherche : retards (Korven 15 jours au lieu de 4 à 8), pièces abîmées, produit différent des photos, remboursement remplacé par une réduction, retenue sur retour, silence du SAV. Une partie des avis Neutralighting vient de son site britannique.
+- Règles : délai affiché = pire délai constaté sur les commandes test ; photo de l'agent avant chaque envoi ; mousse ; remplacement gratuit écrit ; adresse de retour en France ou UE ; remboursement sous 48 h après preuve de renvoi ; réponse sous 24 h ; pas plus de 5 commandes en cours tant que les 5 premières ne sont pas livrées.
+- Coût d'une rétractation à 99 € (35 € livré, 18 € de pub) : environ 56 €, soit 2 ventes (bénéfice 31 €). Corrige le « 3 ou 4 ventes » dit avant. 10 commandes dont 1 rétractation : 9 × 31 − 56 = 223 €.
+- Manque : fonction de rétractation en ligne « renoncer au contrat ici », obligatoire depuis le 19/06/2026 (economie.gouv.fr, extrait), absente du thème et des menus. À faire avant ouverture, avec accusé de réception envoyé au client. Page `retours` : adresse, e-mail et montant encore entre crochets.
