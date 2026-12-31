@@ -1677,3 +1677,6 @@ La règle D-34 contient déjà 15 % de bénéfice et 20 % de sécurité. Sans ce
 - Oubli corrigé : cotisations de 12,3 % du chiffre d'affaires, absentes de D-34. Hors impôt sur le revenu.
 - Nouvelle règle : coût livré max, toutes taxes d'importation comprises = (P × 0,7007 − 0,25 − pub par vente) / 1,2. Avec 18 € de pub : 79 € → 31 ; 129 € → 60 ; 149 € → 72. Avec 35 € : 129 € → 46 ; 149 € → 58.
 - Le CPC manuel limite le prix du clic, pas la pub par vente : 18 € par vente = 100 clics à 0,18 €, ou 51 clics à 0,35 €.
+
+## D-187 — Hypothèse de David : 30 € livré maximum par lampe (31/12/2026)
+Si 30 € comprend douane, frais et TVA d'importation, avec 18 € de pub : il reste 19 € à 79 €, 61 € à 129 €, 48 € pour deux à 149 € (60 € livré). Les trois passent la règle D-186. Pas encore un devis : à 18,50 € l'usine, il ne resterait que 2 € de port ; il faut une lampe à 7–12 € (port possible 13 à 8 €).
