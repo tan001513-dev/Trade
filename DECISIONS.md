@@ -1600,3 +1600,7 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Piste : boutique « air de la maison », ventilateurs de plafond l'été et déshumidificateurs l'hiver. De'lair le fait déjà : 15 747 visites, 45 % de Google payant, 5 déshumidificateurs et 4 ventilateurs dans ses 10 meilleures ventes.
 - Déshumidificateur : 27 100 recherches, clic 0,21 $. Estimation par la courbe Semrush : environ 52 000 en décembre, 13 000 en mai. Coût livré maximum : 52 € à 124,90 €. Leroy Merlin 12 L à 116,10 € en promotion, Brico Dépôt 149 et 159 €. Coût usine inconnu.
 - Creux : mars à mai, et octobre pour les ventilateurs.
+
+## D-172 — Une seule trame par boutique (31/12/2026)
+- Remarque de David : ventilateurs + déshumidificateurs + lampes ne forment pas une boutique cohérente. Exact.
+- Trame proposée : luminaires toute l'année, plus ventilateurs de plafond AVEC lumière pour l'été. Déshumidificateurs retirés de cette boutique. À valider par David et par les devis.
