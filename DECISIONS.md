@@ -1687,3 +1687,14 @@ Prix proposés : orientable 109 €, tube 89 € (149 € les deux), ronde et di
 
 ## D-189 — Demande de devis des appliques (31/12/2026)
 Planche de 10 lampes (cône retiré), nouveaux numéros 1 à 10 : tube, tête orientable, tube orientable, liseuse, disque, ronde, réglette, bandeau, double tube, disque avec spot. Message : `MESSAGE-AGENTS-APPLIQUES.txt`. Objectif annoncé aux agents 30 € livré ; limite interne 35 € (70 € la paire). À envoyer par David.
+
+## D-190 — Étude de marché des appliques en travertin (31/12/2026)
+Verdict : marché ouvert mais étroit et déjà attaqué par le bas ; test limité justifié, 6/10. Trafic et parts : estimations Brandsearch ; prix : extraits de recherche web, pages non ouvertes.
+- Demande Google : inconnue (« applique murale », « applique travertin »). Seul volume : « applique murale sans fil » 2 900, CPC 0,14 (Semrush, 23/12/2026).
+- Concurrents : Neutralighting 120 411 visites, 66 % payant, +6 % sur 90 j. Korven Studio 41 728, 47 % payant, +214 % sur 90 j, créé 10/2025 (nouveau, remplit D-165, collection travertin). Lumeo 147 016, 19 % payant, 29 % réseaux sociaux payants. Luminaires Tendance 43 012, 23 %. Cielum 12 375, 78 %, -62 % sur 90 j. Trafic nul mesuré ou presque : Vaudrun, Ambiance Éclat, Helidro, Virelli, Le Lumineux (1 239, -85 %).
+- Prix bas : Leroy Merlin (vendeurs tiers) 32 à 66 €, LumenXL 52 à 66, maisondorev 60 (tête orientable), Castorama Oré 78. Milieu : Neutralighting 100 à 130 (Jovan 99,99, Felix 128), Korven 99 à 155.
+- Pub Meta : 4 produits seulement pour « applique travertin » dans Brandsearch (10, 2, 1 et 1 publicités au total) ; canal peu utilisé, ne prouve ni demande ni absence de demande. Applique bois à 119 € (Luminaire Signature) : 15 publicités actives.
+- Seuil de rentabilité à 35 € livré, avant 15 % de bénéfice (clics possibles par vente à 0,18 / 0,25 / 0,35 €) : 89 € → 225 / 162 / 116 ; 109 € → 319 / 230 / 164 ; paire 149 € → 314 / 226 / 161.
+- Risque normes : DGCCRF 2015, 38 appliques analysées, 9 dangereuses, 21 non conformes (échantillon ciblé, extrait). Le vendeur qui importe est probablement traité comme importateur (source : avocats, pas de texte officiel lu). Condition ajoutée : déclaration UE de conformité et rapports de test du modèle exact, sinon pas de vente.
+- Saison : aucune donnée fiable ; hypothèse automne-hiver. Tendance 2026 confirmée surtout par des vendeurs, rien sur 2027.
+- Portes : volume total ≥ 10 000 avec CPC ≤ 0,25 € ; ≤ 35 € livré ; documents CE.

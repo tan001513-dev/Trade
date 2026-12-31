@@ -13,7 +13,7 @@ My target is 30 EUR per lamp delivered, everything included: lamp, shipping, cus
 
 Three questions:
 - Is import VAT included in your price, and on which value is it declared?
-- Does each lamp have a CE certificate with a test report?
+- Can the factory send the EU Declaration of Conformity and the test reports (LVD, EMC, RoHS) for the exact model? I can only sell lamps that have them.
 - If a lamp arrives broken, do you replace it for free?
 
 If a lamp cannot be found, just write "not found".
