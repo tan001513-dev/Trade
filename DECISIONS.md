@@ -1706,3 +1706,7 @@ Verdict : marché ouvert mais étroit et déjà attaqué par le bas ; test limit
 - Contrepartie : 1 à 6 ont peu de preuves de vente (209, inconnu, 2, 14, inconnu, inconnu). Modèles de catalogue, pas d'exclusivité.
 - La planche agents passe à 8 lampes et le message aussi. L'offre paire de tubes à 149 € tombe.
 - PDF : `scripts/etude_appliques_pdf.py`.
+
+## D-192 — Prix usine des 8 lampes (fiches Made-in-China relues le 31/12/2026, hors transport et taxes, 1 € = 1,08 $)
+1 ronde 21,30 € dès 1 (ZY-BD002, 25 cm, 2 kg, colis 36×36×20 ; échantillon 50 $) ; 2 éclipse 18,50 € dès 2 (ZY-BD015, 2,9 kg, 44×31×19) ; 3 bandeau introuvable (AliExpress 116,69 €) ; 4 réglette 21,30 € dès 1 (ZY-BD009, 20 cm, 1,3 kg ; échantillon 25 $) ; 5 parchemin et 6 pierre brute 19–47 € dès 5 (Ocean, 1,84 kg affiché partout, donc peu fiable) ; 7 tête orientable 19–47 € dès 5 (Ocean) ; 8 tube orientable 18,50 € dès 2 (ZY-BD014, socle rond, 1,3 kg) ou 26,50 € dès 1 avec interrupteur (Reacheight, proche).
+Port maximal pour 35 € livré, (lampe + port + 3) × 1,2 + 2 : 3,20 € à 21,30 ; 6 € à 18,50. Donc 35 € peu probable à ces prix : il faut un prix 1688 plus bas ou une vente vers 129 € (60 € livré max avec 18 € de pub).
