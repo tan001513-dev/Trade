@@ -1,0 +1,51 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Jost;font-weight:500;src:url(node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:400;src:url(node_modules/@fontsource/figtree/files/figtree-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#4B3225;color:#F6EDE4;font-family:Jost;font-weight:500}
+.s{position:absolute;inset:0;overflow:hidden}
+#cam{position:absolute;inset:0;transform-origin:540px 760px}
+#mur{position:absolute;width:1080px;height:1935px;left:0;top:-10px}
+.h{position:absolute;aspect-ratio:1}
+.h img{position:absolute;inset:0;width:100%;height:100%}
+.h .v{position:absolute;inset:0;border-radius:50%;clip-path:circle(47.5%);overflow:hidden}
+.h .v img{width:126.3%;height:126.3%;inset:auto}
+#ombre{filter:drop-shadow(12px 18px 14px rgb(8 12 16/.55)) brightness(.88) saturate(.92)}
+#ligne{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 0 1px rgb(20 12 8/.25)}
+#ligne i{position:absolute;left:50%;top:1330px;width:112px;height:112px;margin:-56px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 20px rgb(20 12 8/.4)}
+.t{position:absolute;left:84px;right:84px;font-size:104px;line-height:1.04;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 2px 30px rgb(10 14 18/.45)}
+#fin{background:#4B3225}
+#fin .n{position:absolute;left:84px;top:1180px;font-size:132px;line-height:1;letter-spacing:-.02em}
+#fin .d{position:absolute;left:84px;top:1332px;font:400 44px/1.35 Figtree;color:#DCCABB}
+#fin .p{position:absolute;left:84px;top:1440px;font-size:84px}
+#fin .l{position:absolute;left:84px;top:1558px;font:400 40px Figtree;color:#DCCABB}
+#fin .logo{position:absolute;right:84px;top:1455px;height:70px}
+</style>
+<div class=s id=scene><div id=cam><img id=mur src=mur.jpg><div class=s id=avec><div class=h id=ombre style="left:345px;top:565px;width:390px"><img src=c.webp><div class=v><img class=gv></div></div></div></div></div>
+<div class=t id=t1 style="top:250px">Ce mur attend quelque chose.</div>
+<div class=t id=t2 style="top:250px">Voilà.</div>
+<div class=t id=t3 style="top:150px;font-size:80px;white-space:nowrap">Ses engrenages tournent.</div>
+<div class=s id=fin><div class=h id=hf style="left:120px;top:210px;width:840px;filter:drop-shadow(22px 34px 30px rgb(15 8 4/.6))"><img src=c.webp><div class=v><img class=gv></div></div>
+<div class=n>La Machine</div><div class=d>Horloge murale à rouages, 45 cm</div><div class=p>99,90 €</div><div class=l>Livraison offerte en France</div><img class=logo src=logo.svg></div>
+<div id=ligne><i><svg viewBox="0 0 24 24" width=54 fill=none stroke=#2A1A12 stroke-width=2 stroke-linecap=round stroke-linejoin=round><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></i></div>
+<script>
+const $=s=>document.querySelector(s),c=(x)=>Math.min(1,Math.max(0,x)),io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,p=(t,a,b)=>c((t-a)/(b-a)),out=x=>1-Math.pow(1-x,3);
+const G=window.GEO;
+window.go=async t=>{
+ const n=Math.max(0,Math.floor((t-3)*30)), k=n<204?n:Math.max(0,407-n); // aller-retour : aucune saccade à la reprise
+ const src='g/'+String(k+1).padStart(3,'0')+'.jpg';
+ await Promise.all([...document.querySelectorAll('.gv')].map(async i=>{if(!i.src.endsWith(src)){i.src=src;await i.decode()}
+  const w=100/(G.w);i.style.cssText=`width:${w}%;height:${w}%;left:${-G.x*w}%;top:${-G.y*w}%`}));
+ // passage 1 : la ligne va de droite à gauche
+ const a=io(p(t,2.3,3.9)),z=io(p(t,5.3,7.3)),w2=io(p(t,9.6,10.9));
+ const zoom=1+.035*p(t,0,5.3)+z*2.25;
+ $('#cam').style.transform=`translateY(${z*150}px) scale(${zoom})`;
+ let x=1080*(1-a)+(a==0?20:0);
+ // le masque suit la ligne dans le repère de la caméra
+ const xc=540+(x-540)/zoom; $('#avec').style.clipPath=`inset(-200% -200% -200% ${xc}px)`;
+ if(t>=9.4)x=1080*(1-w2)+(w2==0?20:0);
+ $('#ligne').style.left=x+'px';$('#ligne').style.display=(a>0&&a<1)||(w2>0&&w2<1)?'block':'none';
+ $('#fin').style.clipPath=`inset(0 0 0 ${w2>0?x:1080}px)`;
+ const vis=(id,i,o)=>{$(id).style.opacity=out(p(t,i,i+.45))*(1-p(t,o,o+.3))};
+ vis("#t1",-1,2.3);vis('#t2',4.0,5.3);vis('#t3',7.2,9.7);
+ $('#hf').style.transform=`scale(${1+.03*p(t,10,13.5)})`;
+}</script>

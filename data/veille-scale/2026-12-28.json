@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-28",
+ "google": "voir max30-2026-12-28.json (meme recherche, faite le matin)",
+ "facebook_30_produits_max": {
+  "trouvees": 19,
+  "lues": 15,
+  "colonnes": [
+   "id",
+   "vend",
+   "visites",
+   "croissance 90 j",
+   "pubs Meta",
+   "prix moyen",
+   "produits",
+   "creee"
+  ],
+  "signalees": [
+   [
+    "lumifoot.com",
+    "miroir LED maillot personnalisé",
+    18538,
+    null,
+    101,
+    "41.40 USD",
+    5,
+    "2025-10"
+   ],
+   [
+    "monloulou.net",
+    "jeux éducatifs 0-6 ans",
+    24437,
+    954.68,
+    118,
+    "22.41 EUR",
+    18,
+    "2026-07"
+   ]
+  ],
+  "activite_non_identifiee": [
+   "maisonpulvino.com",
+   "casoriahome.com",
+   "storix-shop.com",
+   "lamaisondubonheur-store.fr"
+  ],
+  "ecartees": {
+   "arvelline.com": "bijoux",
+   "mesrecettesgourmandes.com": "livre de recettes",
+   "onevalet.fr": "service",
+   "canilia.fr": "complement animal",
+   "nanofilter.shop": "promesses de sante",
+   "formationmagnetisme.fr": "formation",
+   "discelo.com": "chanson personnalisee, service",
+   "maison-simple.com": "coiffure",
+   "hammer-fitness.fr": "marque"
+  }
+ },
+ "produits_scaling": {
+  "total": 62,
+  "lus": 15,
+  "nouveaux_retenus": 0,
+  "vus": [
+   "toddla.co",
+   "upairy.com",
+   "toolsons.com",
+   "deryan.com"
+  ]
+ }
+}

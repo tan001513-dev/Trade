@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-31",
+ "produits": [
+  [
+   "Ventilateur de plafond en bois avec lumière et télécommande",
+   9
+  ],
+  [
+   "Set de 5 couteaux japonais",
+   6
+  ],
+  [
+   "Lampe Tiffany libellule",
+   3
+  ],
+  [
+   "Lampe de table design scandinave",
+   3
+  ]
+ ],
+ "boutiques": [
+  [
+   "kaitsuko.fr",
+   8
+  ],
+  [
+   "easyplants-artificielles.fr",
+   8
+  ],
+  [
+   "teppana.fr",
+   7
+  ],
+  [
+   "bigberthaoriginal.fr",
+   7
+  ],
+  [
+   "beaumont-concept.com",
+   7
+  ],
+  [
+   "beaumiroir.fr",
+   7
+  ],
+  [
+   "de-lair.com",
+   7
+  ],
+  [
+   "maison-verrier.com",
+   7
+  ],
+  [
+   "nookette.fr",
+   6
+  ],
+  [
+   "neutralighting.fr",
+   5
+  ],
+  [
+   "cielum.fr",
+   3
+  ]
+ ]
+}

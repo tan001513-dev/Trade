@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-28",
+ "critere": "30 produits max, Google payant >= 15 %, +4000 visites, creees depuis 2025-06",
+ "trouvees": 22,
+ "colonnes": [
+  "id",
+  "vend",
+  "visites",
+  "croissance 90 j",
+  "google payant %",
+  "annonces Google",
+  "prix moyen EUR",
+  "produits",
+  "creee"
+ ],
+ "deja_signalees": [
+  [
+   "tiny-thinkers.fr",
+   "jouets éducatifs",
+   27808,
+   572.83,
+   58.88,
+   81,
+   49.95,
+   23,
+   "2026-01"
+  ],
+  [
+   "monpetitcurieux.fr",
+   "coloriage enfant",
+   26574,
+   45.3,
+   24.69,
+   5,
+   34.29,
+   3,
+   "2025-12"
+  ],
+  [
+   "zaneor.com",
+   "affûtage tronçonneuse",
+   12777,
+   null,
+   16.65,
+   20,
+   66.74,
+   10,
+   "2026-02"
+  ],
+  [
+   "thecathuant.com",
+   "vaisselle céramique",
+   12679,
+   4140.47,
+   16.63,
+   1,
+   53.2,
+   20,
+   "2026-06"
+  ],
+  [
+   "gelanticafard.fr",
+   "gel anti-cafard",
+   10710,
+   931.79,
+   66.17,
+   12,
+   57.53,
+   11,
+   "2025-06"
+  ],
+  [
+   "bramecam.com",
+   "caméras de chasse",
+   8477,
+   620.22,
+   19.91,
+   16,
+   null,
+   13,
+   "2026-06"
+  ],
+  [
+   "rclab-car.com",
+   "voitures télécommandées",
+   7033,
+   null,
+   42.14,
+   3,
+   151.49,
+   21,
+   "2026-07"
+  ],
+  [
+   "laptitelune.com",
+   "cocon sensoriel enfant",
+   6960,
+   113.56,
+   20.25,
+   4,
+   42.94,
+   5,
+   "2025-12"
+  ],
+  [
+   "optic-nature.com",
+   "optique nature",
+   6075,
+   331.46,
+   21.61,
+   3,
+   null,
+   26,
+   "2026-06"
+  ],
+  [
+   "cooknchoc.fr",
+   "matériel de pâtisserie",
+   6005,
+   38.43,
+   22.4,
+   13,
+   null,
+   24,
+   "2026-06"
+  ]
+ ],
+ "mises_de_cote": {
+  "marques": [
+   "fr.lymow.com",
+   "fr.gooloo.com",
+   "joroto.fr",
+   "hammer-fitness.fr"
+  ],
+  "meubles et bois, lourd ou trop recent": [
+   "lesfauteuilsdana.com",
+   "scierie-des-feuillus.com",
+   "combaytifrance.com",
+   "ecodumeuble.com",
+   "fauteuils-everline.com",
+   "meublesdumondes.com"
+  ],
+  "abonnement TV": [
+   "king365fr.com"
+  ],
+  "non verifiee": [
+   "jardisens.com"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-31",
+ "type": "essai",
+ "passent_test_concurrent": {
+  "ventilateurs de plafond": "beaumont-concept.com",
+  "couteaux japonais": "kaitsuko.fr",
+  "poufs geants": "bigberthaoriginal.fr"
+ },
+ "refusees": [
+  "panneaux muraux",
+  "chariots de courses",
+  "boites aux lettres",
+  "housses de voiture",
+  "randonnee"
+ ]
+}
