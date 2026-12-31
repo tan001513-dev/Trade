@@ -1715,3 +1715,12 @@ Port maximal pour 35 € livré, (lampe + port + 3) × 1,2 + 2 : 3,20 € à 21,
 1 ronde : 84 CNY = 10,40 € (offre 833358166852). 2 éclipse, 4 réglette, 7 tête, 8 tube avec interrupteur : même offre 888294746937 (Zhongshan Shutu), à partir de 43 CNY = 5,30 €, prix de la variante la moins chère, prix par modèle inconnu. Autres repères : tube socle rond 60 CNY = 7,40 € ; tête réglable socle rond 68 CNY = 8,40 €. 3 bandeau, 5 parchemin, 6 pierre brute : non trouvés (forme proche du 3 sans pierre apparente 66,21 CNY ; proche du 6, barre + globe, 229,10 CNY = 28,30 €).
 Fiches détaillées bloquées par vérification anti-robot, non contournée : taille, prix par variante, pierre réelle, CE inconnus.
 Port maximal pour 35 € livré sur la ronde : (35 − 2) / 1,2 − 3 − 10,37 = 14,10 €. Rend D-192 (« 35 € peu probable ») caduc pour la ronde si le port tient.
+
+## D-194 — Analyse des concurrents appliques (31/12/2026)
+Trafic et classements : Brandsearch (estimations ; rang de meilleures ventes tel qu'affiché par la boutique, volumes de vente inconnus). Avis : extraits de recherche Trustpilot.
+- Neutralighting 120 411 visites, 66 % recherche payante, -4 % sur 30 j ; Trustpilot 1,9/5 (47 avis) ; travertin : suspension Perra 99,99 € n° 3 des ventes ; Gionne 180 € (sphère en bois au centre, comme notre n° 1).
+- Korven 41 728, 47 % payant, -17 % sur 30 j, +214 % sur 90 j ; 3,8/5 (81 avis) ; 10 des 24 produits classés sont des appliques, la n° 1 est en verre (Evoa 99 €) ; travertin : Gali 199 € n° 4, Taika 149 € n° 16, Nemi 99 € n° 19, Zelia 199 € n° 20.
+- Lumeo 147 016, 19 % payant, +73 % sur 30 j ; ses 10 meilleures ventes sont en verre ou accessoires, aucune en travertin.
+- Maison Almea 6 977, créé 07/2026, 3 % payant ; n° 1 applique travertin 130,90 €, n° 2 tube orientable travertin + noyer 116,90 € (même type que notre n° 8).
+- maisondorev 0 visite mesurée : son prix de 59,99 € n'est pas une menace prouvée.
+- Lecture : test justifié, 7/10 (6 avant). Demande Google et taux de conversion toujours inconnus. Prix de test : ronde 99 €, tube orientable 99 €.
