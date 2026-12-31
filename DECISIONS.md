@@ -1507,3 +1507,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 ## D-157 — Classement des produits et des boutiques à chaque veille (30/12/2026)
 - Demande de David. Notes sur 10, règles écrites dans les feuilles « Top produits » et « Top boutiques » de l'Excel. Historique dans `data/suivi/classements/`.
 - Premier classement : grande horloge murale, puis rideau occultant thermique. Une donnée inconnue vaut 0 : lampadaires, plafonniers et book nook sont bas faute de volume de recherche.
+
+## D-158 — Premiers devis d'agents (reçus les 24 et 25/12, lus le 31/12/2026)
+- Livré en France, 1 pièce : La Machine 50,50 et 51,07 € ; L'Horloger 38,02 et 39,29 € (35 cm chez un agent) ; Le Rouage blanc 51,91 € ; La Manufacture 50,83 € ; L'Orbite 36,60 €, taille inconnue. Le Grand Mécanisme 31,62 € sans livraison : à ne pas utiliser. Source : captures de David, `data/devis-recus-2026-12-31.csv`.
+- Aux prix actuels, aucune des 5 ne passe la règle D-34. La livraison pèse 25 à 40 € : le volume du colis coûte plus que l'horloge. L'estimation de 32 à 40 € pour 60 cm était trop optimiste pour les horloges à rouages.
+- Conséquence : chercher en priorité des horloges plates et légères de 60 cm et plus. Prix de la boutique inchangés tant que les tailles ne sont pas confirmées.
+- Délai : 6 à 10 ou 6 à 12 jours ouvrés, préparation non précisée. TVA d'import : à confirmer.
