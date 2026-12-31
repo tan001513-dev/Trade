@@ -212,7 +212,7 @@ def classeur():
     rows = [[k, v, c, d, f'=IF(C{i}="","",IF(D{i}="USD",C{i}/Accueil!$C$12,C{i}))', f'=IF(B{i}>=Accueil!$C$7,"Oui","Non")',
              f'=IF(E{i}="","",ROUND((Accueil!$C$10+E{i}/Accueil!$C$8)/(Accueil!$C$9-Accueil!$C$11*Accueil!$C$13),0))',
              'Concurrent sur Google à vérifier' if k not in ('couteau japonais', 'lampe champignon') else 'Concurrent trouvé', dt] for i, (k, v, c, d, dt) in enumerate(M, 5)]
-    ws, f = feuille(wb, 'Recherches Google', 'Mots cherchés qui restent à étudier', 'Source : Semrush France, décembre 2026. Au moins 10 000 recherches, clic à 0,80 maximum, ni lourd, ni saisonnier, ni trop réglementé.',
+    ws, f = feuille(wb, 'Recherches Google', 'Mots cherchés qui restent à étudier', 'Source : Semrush France, décembre 2026. Au moins 10 000 recherches, clic à 0,80 maximum, ni lourd, ni trop réglementé.',
         [('Mot cherché',36),('Recherches par mois',13),('Prix du clic relevé',11),('Devise',9),('Prix du clic (€)',11),('Assez de demande ?',12),('Prix de vente minimum conseillé (€)',16),('Test concurrent',32),('Relevé le',12)],
         rows, {2:'#,##0',3:'0.00',5:'0.00',7:'#,##0'})
     couleur(ws, f'F5:F{f}', 'F5', [('Oui', VERT)])
@@ -243,7 +243,7 @@ def classeur():
         c = a.cell(l, 3, f"=COUNTA('{t}'!{col}5:{col}5000)"); c.font = F(); c.number_format = '#,##0'; a.cell(l, 4, e).font = F()
     bande(24, 'Critères pour rester dans ce fichier', '', '')
     for l, (t, e) in enumerate([('Demande','10 000 recherches par mois ou plus. Inconnue : la ligne reste, notée à vérifier.'),('Clic','0,80 € maximum.'),('Concurrent','Au moins un spécialiste à 10 000 visites et 40 % de Google payant.'),
-        ('Produit','Ni saisonnier, ni trop réglementé, colis raisonnable.'),('Marge','Coût livré sous le maximum calculé.')], 25):
+        ('Produit','Pas trop réglementé, colis raisonnable. Une saison d\'été est acceptée.'),('Marge','Coût livré sous le maximum calculé.')], 25):
         a.cell(l, 2, t).font = F(); a.cell(l, 4, e).font = F()
     a['B32'] = 'Ce fichier est reconstruit à chaque veille : garde tes notes ailleurs, ou envoie-les à Claude pour qu\'elles y soient ajoutées.'; a['B32'].font = F(italic=True, color='6A4531')
     a.page_setup.orientation = 'landscape'; a.page_setup.fitToHeight = 1; a.sheet_properties.pageSetUpPr.fitToPage = True

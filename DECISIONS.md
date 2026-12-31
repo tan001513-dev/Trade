@@ -1589,3 +1589,8 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Tapis : Action 3,99 €. À 29,90 €, la pub seule coûte environ 25 € par vente (clic 0,27 $, 1 %).
 - Nom Freshome : déjà utilisé par plusieurs boutiques (AU, NL, ES, AE). INPI non vérifié.
 - À revoir en février comme boutique d'été, seulement avec un devis de ventilateur qui passe.
+
+## D-170 — Produits d'été acceptés ; clim mobile refusée sur la marge (31/12/2026)
+- David accepte une boutique qui ne tourne que pendant les périodes chaudes. Le critère « non saisonnier » n'est plus éliminatoire. Ventilateurs de plafond remis dans l'Excel.
+- Clim mobile 9000 BTU : usine 139,50 à 168 $ dès 50 pièces, 177 à 228 $ à l'unité (Alibaba), sans port. Vente en enseigne : 199 à 299 € (Brico Dépôt). Coût livré maximum : 99 € à 199 €, 154 € à 299 € (clic 0,12 $).
+- Coût livré estimé : 230 à 380 € depuis la Chine, confiance faible sur le port. Refusée, sauf devis d'un grossiste européen sous 154 € TTC livré.
