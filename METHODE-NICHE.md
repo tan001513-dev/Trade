@@ -28,8 +28,8 @@ Refusé : délai seulement dans les CGV (il reste sur la fiche) ; -50 % ou « 1 
 | Tapis lavables | inconnue | OUI, 1 : Teppana 59 552 visites, 50 %, tapis à 89 € | volume, port, marge (27 € livré max à 0,25 € le clic) |
 | Plantes artificielles | inconnue | OUI, 1 : Easyplants 51 083 visites, 42 % | volume, colis (best-sellers de 150 à 180 cm) |
 | Horloges murales | horloge murale 14 800, clic 0,18 | NON : horlogerie4you 10,5 % ; The Gears Clock et NeXtime environ 9-10 %, donnée peu sûre | Transparency avant abandon définitif |
-| Ventilateurs de plafond | ventilateur plafond 201 000, clic 0,19, presque rien l'hiver | OUI, 1 : Beaumont Concept 29 288 visites, 60 % | produit : saisonnier, 230 V, colis lourd ; devis (coût estimé 97 €, max 120 € à 249,90 €) |
-| Couteaux japonais | couteau japonais 22 200, clic 0,58 | OUI, 1 : Kaitsuko 110 700 visites, 41 % | marge : max 28 € livré pour un set à 139,99 € ; contact alimentaire |
+| Ventilateurs de plafond | ventilateur plafond 201 000, clic 0,19, presque rien l'hiver | OUI, 1 : Beaumont Concept 29 288 visites, 60 % | produit : saisonnier, 230 V, colis lourd ; devis (coût estimé 97 €, max 122 € à 249,90 €) |
+| Couteaux japonais | couteau japonais 22 200, clic 0,58 | OUI, 1 : Kaitsuko 110 700 visites, 41 % | marge : max 32 € livré pour un set à 139,99 € ; contact alimentaire |
 | Poufs géants | inconnue | OUI, 1 : Big Bertha Original 45 899 visites, 52 % | volume, colis volumineux |
 
 Refusées le 31/12 : panneaux muraux (240-250 cm), chariots de courses (34,5 %, modèles proches à 30-45 €), boîtes aux lettres (RENZ 8 621 visites, 4 %), housses de voiture (aucun spécialiste à 10 000 et 40 %), randonnée (surtout des vêtements).

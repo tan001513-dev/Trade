@@ -1571,6 +1571,6 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 
 ## D-167 — Essai de la veille toutes niches (31/12/2026)
 - 8 nouvelles niches testées. Trois ont un concurrent valable : ventilateurs de plafond, couteaux japonais, poufs géants. Aucune ne passe les six tests.
-- Ventilateurs : meilleure piste, à préparer entre février et avril si les devis passent sous 120 € livré pour un prix de vente de 249,90 €.
+- Ventilateurs : meilleure piste, à préparer entre février et avril si les devis passent sous 122 € livré pour un prix de vente de 249,90 €.
 - Lasora Lumière retirée des concurrents : 5 de ses 10 meilleures ventes sont des vêtements.
 - Limite du classement Excel : il ne note pas encore le test concurrent. Les horloges y restent premières mais sont marquées en pause.
