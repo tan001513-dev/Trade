@@ -1667,3 +1667,6 @@ Source : fiches Made-in-China, hors transport, 1 € = 1,08 $. Principal : Zhiyi
 - Taxes par colis : 3 € de droit de douane + 2 € de frais depuis le 01/11/2026.
 - Reste pour le transport (D-34, CPC 0,35 €, CR 1 %) : 15 à 18 € à 129 € de vente ; 10 à 16 € pour la paire de tubes à 149 €. Vente à 79 € impossible à ces prix.
 - Transport réel vers la France : inconnu, à chiffrer par les agents. Certificats CE affichés, non vérifiés.
+
+## D-185 — Marge des appliques : de « non » à « à confirmer » (31/12/2026)
+La règle D-34 contient déjà 15 % de bénéfice et 20 % de sécurité. Sans ces coussins, il reste avant livraison (pub 35 €, TVA 20 %, douane et frais 5 €) : 5 € sur un tube à 79 €, 43 € sur une lampe à 129 €, 43 € sur deux tubes à 149 €. Avec une pub à 70 € par vente (CR 0,5 %), tout tombe à 8 € ou moins. Le ❌ donné avant était trop sévère à 129 et 149 €. Inconnues : livraison, CPC, taux de conversion, prix accepté par les clients.
