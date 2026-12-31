@@ -1684,3 +1684,6 @@ Si 30 € comprend douane, frais et TVA d'importation, avec 18 € de pub : il r
 ## D-188 — Prix juste sous les concurrents (demande de David, 31/12/2026)
 129 € n'était pas un prix de marché vérifié. Prix vus en recherche web (extraits, pages non ouvertes) : tube Korven Boki 135, Neutralighting Ornoria 125 ; orientable Maison Almea 117,99, Applique Design 129,90 ; ronde Lumeo Éclipse 99 (indisponible), Helidro 129 ; Le Lumineux 79, LumenXL 52 à 66.
 Prix proposés : orientable 109 €, tube 89 € (149 € les deux), ronde et disque 89 €. Coût livré max avec 18 € de pub : 48, 37 (72 la paire), 37 €. À 35 € livré, tous passent ; 79 € ne passe pas (31 € max). Ne pas s'aligner sur LumenXL.
+
+## D-189 — Demande de devis des appliques (31/12/2026)
+Planche de 10 lampes (cône retiré), nouveaux numéros 1 à 10 : tube, tête orientable, tube orientable, liseuse, disque, ronde, réglette, bandeau, double tube, disque avec spot. Message : `MESSAGE-AGENTS-APPLIQUES.txt`. Objectif annoncé aux agents 30 € livré ; limite interne 35 € (70 € la paire). À envoyer par David.
