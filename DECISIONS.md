@@ -1565,3 +1565,6 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Beaumiroir (13 475 visites, 57 %) vend surtout des lampes : à compter dans les luminaires, pas dans les miroirs (corrige D-164).
 - Aucune niche n'a encore passé les six tests. Ordre d'étude : luminaires, book nook, tapis lavables, plantes artificielles.
 - Le Keyword Planner de Google, gratuit, remplace Semrush pour les volumes et les clics.
+
+## D-166 — La veille lundi/vendredi reste ouverte à toutes les niches (31/12/2026)
+- Demande de David. Au moins 3 nouvelles niches testées à chaque fois, dans 2 grandes niches ou plus. Règles dans METHODE-NICHE.md, partie D, lue par la tâche.

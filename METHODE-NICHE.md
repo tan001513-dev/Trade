@@ -28,3 +28,9 @@ Refusé : délai seulement dans les CGV (il reste sur la fiche) ; -50 % ou « 1 
 | Tapis lavables | inconnue | OUI, 1 : Teppana 59 552 visites, 50 %, tapis à 89 € | volume, port, marge (27 € livré max à 0,25 € le clic) |
 | Plantes artificielles | inconnue | OUI, 1 : Easyplants 51 083 visites, 42 % | volume, colis (best-sellers de 150 à 180 cm) |
 | Horloges murales | horloge murale 14 800, clic 0,18 | NON : horlogerie4you 10,5 % ; The Gears Clock et NeXtime environ 9-10 %, donnée peu sûre | Transparency avant abandon définitif |
+
+## D. Veille du lundi et du vendredi : toutes les niches (demande David, 31/12/2026)
+- La veille cherche partout, sauf les catégories interdites (D-160, mode, bijoux) et les niches marquées Écarter. Les luminaires n'ont aucune priorité.
+- À chaque veille : au moins 3 niches absentes du tableau C passées au test concurrent, prises dans au moins 2 grandes niches différentes (maison, jardin, animaux, sport, auto-moto, loisirs, bricolage, bureau...). Changer de grandes niches d'une veille à l'autre.
+- Le tableau C : une ligne seulement, et seulement si quelque chose a changé.
+- Si aucune nouvelle niche ne passe, le dire et donner le test qui a bloqué.
