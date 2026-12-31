@@ -1736,3 +1736,17 @@ Trafic et classements : Brandsearch (estimations ; rang de meilleures ventes tel
 - Notes argent (jugement) : ventilateurs de plafond en bois 6, appliques travertin 5, déshumidificateurs 4, couteaux 4. Tapis lavables, poufs, plantes, book nook : pas de note, volume ou coût inconnu.
 - Ventilateurs : 201 000 recherches, clic 0,19 $ (Semrush) ; Beaumont 249,90 à 349,90 €, 60 % payant. Modèles proches à 124,99 € (Leroy Merlin, vendeur tiers) et 125,99 € (BUT). Usine 71,65 $ dès 50 pièces (1stshine). Max livré à 249,90 € avec 18 € de pub : 131 €. Coût livré avec 80 $ de port estimé : environ 122 € si usine à 25,20 $, environ 174 € si 71,65 $. Tout dépend du devis. Remplace les 97 € estimés sans taxe d'import.
 - Ordre proposé : appliques maintenant, ventilateur bois avec lumière à chiffrer par les mêmes agents, lancement vers la mi-mai dans la même boutique (D-172).
+
+## D-197 — Sklum vend déjà des lampes proches à moitié prix (31/12/2026, extraits de recherche, prix à revérifier sur les pages)
+Ronde 25 cm travertin et boule en chêne Giuliano vers 50,95 € (proche du n° 1) ; orientable bois et travertin Davise vers 44,95 € (proche du n° 7) ; Davise 15 cm vers 40,95 €. S'aligner à 49 € demanderait 13,4 € livré : impossible. Les n° 1 et 7 restent en boutique mais sans pub. Aucun jumeau trouvé chez Sklum pour 2, 3, 4, 5, 6 et 8, ce qui ne prouve pas l'absence. Note argent : 4/10 (5 avant).
+
+## D-198 — Prix, juste sous les boutiques qui grandissent (demande de David)
+1 : 95 ; 2 : 95 ; 3 : 99 ; 4 : 85 ; 5 : 85 ; 6 : 95 ; 7 : 119 ; 8 : 109 €. Références et coûts livrés maximaux dans LANCEMENT-BRUNELUNE.md.
+
+## D-199 — Nom de travail : Brunelune
+Aucune marque ou boutique trouvée par recherche web ; brunelune.fr répondait « non enregistré » le 31/12/2026. INPI et EUIPO non vérifiés. Écartés : Pierreveil (proche de Pierrel, luminaires), Noctera (.fr pris), Lueur Brune (série existante).
+
+## D-200 — Projet Shopify Brunelune, séparé de la boutique horloges
+Copie de thème 206832402815, non publiée. Thème en ligne des horloges non modifié. Créés : 8 fiches en brouillon (stock suivi à 0), 3 rayons, 5 pages, 2 menus. Boutique protégée par mot de passe.
+Images : vues 3D Blender (`scripts/lampes_3d.py`, `media/appliques/`), gratuites, la clé Kie a expiré le 28/12/2026. À remplacer par de vraies photos après l'échantillon.
+Rétractation en ligne : page et lien créés dans le projet ; accusé de réception à envoyer à la main. Le thème horloges n'a pas ce lien.

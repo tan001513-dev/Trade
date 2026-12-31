@@ -2,6 +2,8 @@
 
 Dernière mise à jour : 2026-12-17 · Statut : **Étape 1 – Semrush fait (10 rapports, ~3 400 u). En attente : relevé Shopping + Trends (David)**
 
+**Projet actuel (31/12/2026) : appliques travertin et bois, « Brunelune ». Suite des tâches dans `LANCEMENT-BRUNELUNE.md`. Les étapes ci-dessous datent des projets précédents.**
+
 Légende : ☐ à faire · ◐ en cours · ☑ fait · 🔒 attend David · 💶 coûte des unités/argent
 
 ---
