@@ -1730,3 +1730,9 @@ Trafic et classements : Brandsearch (estimations ; rang de meilleures ventes tel
 - Règles : délai affiché = pire délai constaté sur les commandes test ; photo de l'agent avant chaque envoi ; mousse ; remplacement gratuit écrit ; adresse de retour en France ou UE ; remboursement sous 48 h après preuve de renvoi ; réponse sous 24 h ; pas plus de 5 commandes en cours tant que les 5 premières ne sont pas livrées.
 - Coût d'une rétractation à 99 € (35 € livré, 18 € de pub) : environ 56 €, soit 2 ventes (bénéfice 31 €). Corrige le « 3 ou 4 ventes » dit avant. 10 commandes dont 1 rétractation : 9 × 31 − 56 = 223 €.
 - Manque : fonction de rétractation en ligne « renoncer au contrat ici », obligatoire depuis le 19/06/2026 (economie.gouv.fr, extrait), absente du thème et des menus. À faire avant ouverture, avec accusé de réception envoyé au client. Page `retours` : adresse, e-mail et montant encore entre crochets.
+
+## D-196 — Existe-t-il une niche notée 7 ou 8 pour l'argent ? (31/12/2026)
+- Réponse : aucune, sur les données actuelles. 12 boutiques de plus ouvertes : 6 sans meilleures ventes dans Brandsearch, 6 refusées (raisons dans `boutiques.csv`).
+- Notes argent (jugement) : ventilateurs de plafond en bois 6, appliques travertin 5, déshumidificateurs 4, couteaux 4. Tapis lavables, poufs, plantes, book nook : pas de note, volume ou coût inconnu.
+- Ventilateurs : 201 000 recherches, clic 0,19 $ (Semrush) ; Beaumont 249,90 à 349,90 €, 60 % payant. Modèles proches à 124,99 € (Leroy Merlin, vendeur tiers) et 125,99 € (BUT). Usine 71,65 $ dès 50 pièces (1stshine). Max livré à 249,90 € avec 18 € de pub : 131 €. Coût livré avec 80 $ de port estimé : environ 122 € si usine à 25,20 $, environ 174 € si 71,65 $. Tout dépend du devis. Remplace les 97 € estimés sans taxe d'import.
+- Ordre proposé : appliques maintenant, ventilateur bois avec lumière à chiffrer par les mêmes agents, lancement vers la mi-mai dans la même boutique (D-172).
