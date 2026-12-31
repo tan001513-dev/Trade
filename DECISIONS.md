@@ -1670,3 +1670,10 @@ Source : fiches Made-in-China, hors transport, 1 € = 1,08 $. Principal : Zhiyi
 
 ## D-185 — Marge des appliques : de « non » à « à confirmer » (31/12/2026)
 La règle D-34 contient déjà 15 % de bénéfice et 20 % de sécurité. Sans ces coussins, il reste avant livraison (pub 35 €, TVA 20 %, douane et frais 5 €) : 5 € sur un tube à 79 €, 43 € sur une lampe à 129 €, 43 € sur deux tubes à 149 €. Avec une pub à 70 € par vente (CR 0,5 %), tout tombe à 8 € ou moins. Le ❌ donné avant était trop sévère à 129 et 149 €. Inconnues : livraison, CPC, taux de conversion, prix accepté par les clients.
+
+## D-186 — Marge en micro-entreprise (31/12/2026)
+- David : micro-entreprise en franchise de TVA, pub visée à 18 € maximum par vente (à confirmer : par vente ou par jour).
+- Franchise : pas de TVA sur ses ventes, mais la TVA à l'importation reste due (extrait BOFiP BOI-TVA-DECLA-40-10-20 vu en recherche, page non lue) et n'est pas récupérable. Base retenue : achat + port + douane ; à confirmer avec l'agent ou un comptable. IOSS en franchise : non tranché.
+- Oubli corrigé : cotisations de 12,3 % du chiffre d'affaires, absentes de D-34. Hors impôt sur le revenu.
+- Nouvelle règle : coût livré max, toutes taxes d'importation comprises = (P × 0,7007 − 0,25 − pub par vente) / 1,2. Avec 18 € de pub : 79 € → 31 ; 129 € → 60 ; 149 € → 72. Avec 35 € : 129 € → 46 ; 149 € → 58.
+- Le CPC manuel limite le prix du clic, pas la pub par vente : 18 € par vente = 100 clics à 0,18 €, ou 51 clics à 0,35 €.
