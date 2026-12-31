@@ -1750,3 +1750,6 @@ Aucune marque ou boutique trouvée par recherche web ; brunelune.fr répondait �
 Copie de thème 206832402815, non publiée. Thème en ligne des horloges non modifié. Créés : 8 fiches en brouillon (stock suivi à 0), 3 rayons, 5 pages, 2 menus. Boutique protégée par mot de passe.
 Images : vues 3D Blender (`scripts/lampes_3d.py`, `media/appliques/`), gratuites, la clé Kie a expiré le 28/12/2026. À remplacer par de vraies photos après l'échantillon.
 Rétractation en ligne : page et lien créés dans le projet ; accusé de réception à envoyer à la main. Le thème horloges n'a pas ce lien.
+
+## D-201 — Images Brunelune envoyées dans Shopify (31/12/2026)
+20 images : 4 pour l'accueil, 2 par fiche. Les lampes restent en brouillon, donc le vrai thème affiche l'accueil avec des cases vides : Shopify n'affiche pas les brouillons. Les activer les rendrait visibles aussi dans la boutique horloges, derrière le mot de passe ; à décider par David.
