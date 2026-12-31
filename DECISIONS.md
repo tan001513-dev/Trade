@@ -1518,3 +1518,8 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - David juge les animaux sous-estimés. Comptage Brandsearch, boutiques en français, France premier pays, 3 000 visites et plus. Montent avec Google (15 % du trafic payant et plus, +30 % sur 90 jours) : animaux 12 sur 292 (4,1 %), déco 93 sur 841 (11,1 %), maison et jardin 182 sur 2 043 (8,9 %), sport 57 sur 1 004 (5,7 %), auto 29 sur 609 (4,8 %), cuisine 4 sur 81.
 - Sur les 12 animaux, environ la moitié vend soins, compléments ou nourriture. Avec 15 % de pub sociale et plus : animaux 23 sur 292 (7,9 %), déco 72 sur 841 (8,6 %).
 - Demande animaux corrigée à la hausse dans l'avis (harnais chien 22 200, tapis rafraîchissant 14 800 en plus). Note « moyen » maintenue pour David. Limite : la hausse sur 90 jours inclut Noël, favorable à la déco.
+
+## D-160 — Rien de trop réglementé (demande David, 31/12/2026)
+- Déjà exclus et maintenus : nourriture, boissons, compléments, cosmétiques, santé, y compris pour animaux.
+- Ajoutés par déduction de « trop de règlement, je ne veux pas de problème » : bébé, enfant et jouets ; insecticides, désherbants et produits chimiques ; dispositifs médicaux ; cannabis ; armes ; produits sous licence ou copies de marque.
+- Luminaires gardés : produit électrique, donc marquage CE et documents du fournisseur obligatoires avant toute vente.
