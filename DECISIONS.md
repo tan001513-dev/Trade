@@ -1615,3 +1615,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Signal retenu : 3 suspensions travertin entrent (anneau bois ou bronze : ourslight.com 52 pubs actives et ateasehomelife.co.uk 8 ; manche bois : 20 ; disque). Pubs Facebook surtout hors France : aucune preuve de demande Google en France.
 - Sortent : bambou torsadé, suspension corde, applique corde.
 - Refusés : suspension Balinaise de luminairesignature.com (135 pubs) car proche de Secto Octo ; Rose et Aigle d'Atelier Loupiote, dessins propres à cette marque.
+
+## D-175 — Premiers prix fournisseurs des luminaires (31/12/2026)
+- 1 anneau bois : même modèle chez Zhiyi (made-in-china.com, ZY-HDS010), 34 $ dès 2 pièces, port non compris. 2 : très proche, HowBright, 11,62 $ dès 200. 3 : proche, yiwulighting, 29,99 à 59,99 $ dès 5. 4 : proche, AliExpress 1005013282247795, 129,99 €. 5 : même modèle, AliExpress 1005010728463713, 42,79 €, 850 vendues. 6 : proche, huikaihua, 7,28 $ dès 500, frange absente. 7 : proche, AliExpress 1005012594861169, 79,69 €. 8 : non trouvé.
+- Port à l'unité, poids, CE et matière : inconnus. Aux prix AliExpress, les n° 4, 5 et 7 ne passent pas la marge.
+- Accès : Alibaba (page retirée ou contrôle), 1688 et une partie d'AliExpress (contrôle anti-robot, non contourné), Taobao (page vide). Made-in-China lisible.
+- Planche : `scripts/planche_fournisseurs.py`.
