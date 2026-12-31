@@ -1644,3 +1644,6 @@ Extraits de recherche web sur 1688.com et D-176, annonces du même type, modèle
 - Écartés : horloge lumineuse en travertin (LumenXL, 51,63 à 56,63 €), suspension anneau bois (Amaya, Korven ; proche possible Iris chez BUT à 89,90 €).
 - Appliques travertin simples déjà en grande enseigne : Maisons du Monde Calix, Sklum Davise, Luminaire.fr Tavira 99,90 €.
 - Origine des dessins à vérifier avant vente (parchemin et soucoupe surtout).
+
+## D-180 — Prix 1688 des modèles originaux : non trouvés par mots (31/12/2026)
+Six recherches web sur 1688.com : aucun modèle exact. Même type seulement : appliques travertin 59 à 243 ¥, applique travertin et bois orientable 150 ¥ (1 529 ventes), petite suspension travertin 64,60 ¥, suspension travertin « soucoupe » 343,90 ¥. Photos séparées données à David pour la recherche par image dans l'appli.
