@@ -1609,3 +1609,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Bambou torsadé, rotin ovale, lin, corde, applique travertin double tube, applique corde, applique bois et travertin (par 2), tube en bois (par 2). Planches fabriquées par `scripts/planche_luminaires.py`, images de concurrents non versées dans le dépôt.
 - Coût livré maximum calculé avec un clic de 0,35 € supposé : aucun clic mesuré pour ces mots. Un luminaire vendu seul à 59 € ne laisse que 3 €.
 - Écartés pour ressemblance : lampe en papier à trois boules (Akari 25N, Noguchi/Vitra), applique en lattes de bois (Secto Design). La lampe en papier sort du message aux agents.
+
+## D-174 — Planche refaite autour du travertin et du bois (31/12/2026)
+- Recherche Brandsearch « scaling » : un seul luminaire naturel y est classé (disque travertin et bois, 2 boutiques néerlandaises, 4 pubs). Les autres modèles en scaling sont en métal ou en verre.
+- Signal retenu : 3 suspensions travertin entrent (anneau bois ou bronze : ourslight.com 52 pubs actives et ateasehomelife.co.uk 8 ; manche bois : 20 ; disque). Pubs Facebook surtout hors France : aucune preuve de demande Google en France.
+- Sortent : bambou torsadé, suspension corde, applique corde.
+- Refusés : suspension Balinaise de luminairesignature.com (135 pubs) car proche de Secto Octo ; Rose et Aigle d'Atelier Loupiote, dessins propres à cette marque.

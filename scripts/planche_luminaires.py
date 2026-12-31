@@ -2,13 +2,13 @@
 import sys
 from PIL import Image, ImageDraw, ImageFont
 D, OUT = sys.argv[1], sys.argv[2]
-P = [('1798711260481-vwbyva','Suspension bambou torsadée','Bamboo twisted pendant','Vue de 55 à 110 €','31 €, si vendue 110 €'),
- ('1798711270799-95jyqy','Suspension rotin ovale','Oval rattan pendant','Vue à 199 €','79 €'),
- ('1798711261343-8u6ucf','Suspension en lin','Linen pendant','Vue à 150 €','52 €'),
- ('1798711272163-899lqh','Suspension en corde','Jute rope pendant','Vue à 125 €','39 €'),
+P = [('1798711962493-an3op3','Suspension travertin et anneau bois','Travertine pendant with wood ring','Vue à 140 €','47 €'),
+ ('1798711962751-ej6agq','Suspension travertin et manche bois','Travertine pendant with wood stem','Vue à 139 €','47 €'),
+ ('1798711950826-an6gu4','Suspension disque travertin et bois','Travertine disc pendant with wood','Vue de 110 à 210 €','47 €, si vendue 139 €'),
  ('1798711271191-g2s034','Applique travertin double tube','Travertine double tube wall lamp','Vue à 179 €','68 €'),
- ('1798711271934-9vae80','Applique en corde','Rope wall lamp','Vue à 100 €','25 €'),
  ('1798711260220-5ux6vg','Applique bois et travertin','Wood and travertine wall lamp','Vue à 60 €, à vendre par 2','35 € les 2, à 119 €'),
+ ('1798711261343-8u6ucf','Suspension en lin','Linen pendant','Vue à 150 €','52 €'),
+ ('1798711270799-95jyqy','Suspension rotin ovale','Oval rattan pendant','Vue à 199 €','79 €'),
  ('1798711261778-s51imn','Suspension tube en bois','Walnut tube pendant','Vue à 59 €, à vendre par 2','35 € les 2, à 119 €')]
 f = lambda s, b=0: ImageFont.truetype(f"/usr/share/fonts/truetype/dejavu/DejaVuSans{'-Bold' if b else ''}.ttf", s)
 C, G, H = 560, 40, 560
