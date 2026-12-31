@@ -8,7 +8,7 @@ Sources : trois vidéos de Mimineecom, transcriptions lues en entier : [formatio
 | 1 | Demande | 10 000 recherches/mois ou plus, variantes comprises ; mot principal 3 000 à 5 000 en règle générale | Keyword Planner (gratuit) ou Semrush, mot au singulier et sans accent aussi |
 | 2 | Clic | sous 0,80 € ; notre marge demande plutôt 0,35 € ou moins vers 149 € | Keyword Planner : milieu entre enchère basse et haute |
 | 3 | Concurrent | au moins UN spécialiste du même produit, 10 000 visites, 40-50 % ou plus en Shopping ; 30 % ou moins = refusé. Généralistes exclus | Brandsearch, puis Google Ads Transparency pour le format |
-| 4 | Produit | petit, léger, non saisonnier, ni santé ni cosmétique, règles D-160 | fiche fournisseur |
+| 4 | Produit | petit, léger, ni santé ni cosmétique, règles D-160 | fiche fournisseur |
 | 5 | Marge | coût livré sous le maximum D-34 au prix du marché | devis d'agent |
 | 6 | Tendance | courbe stable ou en hausse sur 5 ans | Google Trends |
 
@@ -45,4 +45,4 @@ Refusées le 31/12 : panneaux muraux (240-250 cm), chariots de courses (34,5 %, 
 - Le script affiche seulement le statut « À suivre » (boutiques, produits, niches, classement_produits). Pour les boutiques il exige aussi 10 000 visites et 40 % de Google payant. Donner « À suivre » à une boutique seulement après lecture de ses meilleures ventes.
 - Remplir la colonne `statut` de `classement_produits.csv` à chaque ajout. Dès qu'un test échoue : `Écarté`.
 - `mots_a_tester.csv` : mots à 10 000 recherches et 0,80 au clic dont le concurrent reste à vérifier. En étudier 2 ou 3 par veille. Échec : retirer le mot. Succès : ajouter la niche dans `niches.csv`.
-- Saison : David accepte une vente concentrée sur les périodes chaudes (D-170). La saison ne suffit donc plus à refuser un produit : la signaler, avec le mois où lancer.
+- Saison (D-171) : priorité à une boutique qui vend toute l'année, mais ne jamais écarter un produit parce qu'il est de saison. Remplir la colonne `saison` de `niches.csv` (période, mois de lancement). Chercher aussi les paires qui se complètent, été + hiver, pour une même boutique.

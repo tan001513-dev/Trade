@@ -1594,3 +1594,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - David accepte une boutique qui ne tourne que pendant les périodes chaudes. Le critère « non saisonnier » n'est plus éliminatoire. Ventilateurs de plafond remis dans l'Excel.
 - Clim mobile 9000 BTU : usine 139,50 à 168 $ dès 50 pièces, 177 à 228 $ à l'unité (Alibaba), sans port. Vente en enseigne : 199 à 299 € (Brico Dépôt). Coût livré maximum : 99 € à 199 €, 154 € à 299 € (clic 0,12 $).
 - Coût livré estimé : 230 à 380 € depuis la Chine, confiance faible sur le port. Refusée, sauf devis d'un grossiste européen sous 154 € TTC livré.
+
+## D-171 — Priorité à l'année entière, sans écarter les produits de saison (31/12/2026)
+- Demande de David. Colonne « Quand ça se vend » ajoutée à la feuille Niches.
+- Piste : boutique « air de la maison », ventilateurs de plafond l'été et déshumidificateurs l'hiver. De'lair le fait déjà : 15 747 visites, 45 % de Google payant, 5 déshumidificateurs et 4 ventilateurs dans ses 10 meilleures ventes.
+- Déshumidificateur : 27 100 recherches, clic 0,21 $. Estimation par la courbe Semrush : environ 52 000 en décembre, 13 000 en mai. Coût livré maximum : 52 € à 124,90 €. Leroy Merlin 12 L à 116,10 € en promotion, Brico Dépôt 149 et 159 €. Coût usine inconnu.
+- Creux : mars à mai, et octobre pour les ventilateurs.

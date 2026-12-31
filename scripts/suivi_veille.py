@@ -189,10 +189,10 @@ def classeur():
             f'=IF(OR(D{i}="",E{i}=""),"",ROUND((E{i}*Accueil!$C$9-Accueil!$C$10-D{i}/Accueil!$C$8)/Accueil!$C$11,1))',
             f'=IF(OR(D{i}="",E{i}="",F{i}=""),"",ROUND(E{i}*Accueil!$C$9-Accueil!$C$10-F{i}-D{i}/Accueil!$C$8,1))',
             f'=IF(AND(LEFT(L{i},5)="Écart",OR(E{i}="",F{i}="")),"Non : voir le risque",IF(OR(C{i}="",D{i}=""),"À vérifier : demande inconnue",IF(C{i}<Accueil!$C$7,"Non : demande trop faible",IF(E{i}="","À vérifier : prix inconnu",IF(F{i}="","À vérifier : coût inconnu",IF(F{i}<=G{i},"Oui, sur le papier","Non : marge trop faible"))))))',
-            r['risque'], r['confiance'], r['statut'], r['source'], r['date']])
+            r['risque'], r['confiance'], r['statut'], r['source'], r['date'], r.get('saison') or None])
     ws, f = feuille(wb, 'Niches', 'Niches : demande, clic et marge', 'Une ligne par niche étudiée. Coût livré maximum et verdict se calculent avec les réglages de la feuille Accueil.',
         [('Niche',27),('Mot cherché sur Google',24),('Recherches par mois',12),('Prix du clic (€)',10),('Prix de vente visé (€)',12),('Coût livré estimé (€)',12),
-         ('Coût livré maximum (€)',12),('Reste par vente après pub (€)',14),('Passe tes critères ?',30),('Risque principal',42),('Confiance',12),('Statut',22),('D\'où viennent les chiffres',52),('Date',12)],
+         ('Coût livré maximum (€)',12),('Reste par vente après pub (€)',14),('Passe tes critères ?',30),('Risque principal',42),('Confiance',12),('Statut',22),('D\'où viennent les chiffres',52),('Date',12),('Quand ça se vend',34)],
         rows, {3:'#,##0',4:'0.00',5:'0.00',6:'0.00',7:'0.00',8:'0.00'})
     couleur(ws, f'I5:I{f}', 'I5', [('Oui', VERT), ('Non', ROUGE), ('À vérifier', ORANGE)])
 
@@ -243,7 +243,7 @@ def classeur():
         c = a.cell(l, 3, f"=COUNTA('{t}'!{col}5:{col}5000)"); c.font = F(); c.number_format = '#,##0'; a.cell(l, 4, e).font = F()
     bande(24, 'Critères pour rester dans ce fichier', '', '')
     for l, (t, e) in enumerate([('Demande','10 000 recherches par mois ou plus. Inconnue : la ligne reste, notée à vérifier.'),('Clic','0,80 € maximum.'),('Concurrent','Au moins un spécialiste à 10 000 visites et 40 % de Google payant.'),
-        ('Produit','Pas trop réglementé, colis raisonnable. Une saison d\'été est acceptée.'),('Marge','Coût livré sous le maximum calculé.')], 25):
+        ('Produit','Pas trop réglementé, colis raisonnable. Un produit de saison reste, avec sa période.'),('Marge','Coût livré sous le maximum calculé.')], 25):
         a.cell(l, 2, t).font = F(); a.cell(l, 4, e).font = F()
     a['B32'] = 'Ce fichier est reconstruit à chaque veille : garde tes notes ailleurs, ou envoie-les à Claude pour qu\'elles y soient ajoutées.'; a['B32'].font = F(italic=True, color='6A4531')
     a.page_setup.orientation = 'landscape'; a.page_setup.fitToHeight = 1; a.sheet_properties.pageSetUpPr.fitToPage = True
