@@ -1621,3 +1621,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Port à l'unité, poids, CE et matière : inconnus. Aux prix AliExpress, les n° 4, 5 et 7 ne passent pas la marge.
 - Accès : Alibaba (page retirée ou contrôle), 1688 et une partie d'AliExpress (contrôle anti-robot, non contourné), Taobao (page vide). Made-in-China lisible.
 - Planche : `scripts/planche_fournisseurs.py`.
+
+## D-176 — Deux familles, une seule trame, et prix 1688 par Brandsearch (31/12/2026)
+- David valide la trame : travertin et bois + rotin. Sélection de 10 modèles A à J (`scripts/planche_selection.py`), choisie sur le style et les ventes AliExpress. Écartés : lustre à pales (ressemble à un modèle de Market Set, à confirmer), applique cône (matière douteuse).
+- Prix 1688 lus dans Brandsearch (get_product_sourcing), hors transport, 1 € = 1,08 $ : applique travertin 8,12 $ (offer 966584687784) ; lampe de table en pierre 13,72 $ (1043095712193) ; suspension bois 22,12 $ (1032751003086) ; lampe de table bois 26,18 $ (1032512765272) ; suspensions rotin 5,88 à 16,66 $ (1083573789338, 745867289201). Correspondance faite par image, à vérifier. Port estimé par Brandsearch non retenu.
+- Aucun fournisseur Brandsearch pour les 8 lampes de D-174.
+- 1688 et Taobao en direct : il faut une session sur l'ordinateur de David, connecté avec son compte.
