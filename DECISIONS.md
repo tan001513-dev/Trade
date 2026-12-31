@@ -1547,3 +1547,14 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Prix observés des suspensions : 80 à 350 € (Suspensia, Maison Valois). Coût livré max D-34 : 149 € de vente = 52 € au clic à 0,35 €, 40 € au clic à 0,50 €. Clic et volume de « suspension » inconnus.
 - Risque : 230 V, marquage CE, documentation technique, éco-organisme et identifiant unique si importateur. Page DGCCRF non lisible d'ici.
 - Avant de valider : relevé Semrush, 5 devis avec documents CE, contrôle des prix d'enseignes. Un seul échec = pas de lancement.
+
+## D-164 — Critère Shopping : 40 à 50 % du trafic en Google payant (31/12/2026)
+- David : un concurrent doit tourner à 40-50 % au moins en Shopping. S'ajoute au seuil de 10 000 visites (D-162).
+- Limite : Brandsearch donne le « search paid » (Shopping + annonces texte), sans isoler Shopping. Vérification : page Shopping de Google ou Semrush.
+- Recherche sans produit imposé (boutique en français, France premier pays, 10 000 visites et plus, 40 % et plus, hors mode, santé, beauté, alimentation, bijoux, bébé, jouets) : 164 boutiques, toutes lues.
+- Luminaires à 40 % et plus : 3 vrais spécialistes déco, Neutralighting (120 411 visites, 66 %), Cielum (12 375, 78 %), Maison Verrier (12 780, 53 %). Lasora Lumière (116 567, 53 %) vend surtout autre chose. Entre 30 et 40 % : Maison Lumeya 37 %, Inoleds 33 %, Éclairage Design 31 %.
+- Plantes artificielles : 1 (Easyplants, 51 083, 42 %). Tapis lavables : 1 (Teppana, 59 552, 50 %). Miroirs : 1 (Beaumiroir, 13 475, 57 %). Horloges : 0.
+- Meubles et jardin : plus nombreux, mais lourds, donc hors expédition directe depuis la Chine ; beaucoup de boutiques créées depuis juillet 2026 avec 1 à 5 annonces, fiabilité non vérifiée.
+- « Déco maison » : trompeur. Lunellda, Uodteam, Maison Nuance, Moment Cocooning vendent surtout des vêtements ou de tout.
+- Conclusion : aucune niche testée n'a 10 concurrents à 40 % et plus. Règle proposée à David, non validée : 10 concurrents à 10 000 visites, dont 3 à 40 % et plus. Les luminaires la passent, de justesse.
+- Corrige D-163 : « critère rempli » y vaut pour le trafic seul.
