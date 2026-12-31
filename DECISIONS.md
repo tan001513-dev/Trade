@@ -1604,3 +1604,8 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 ## D-172 — Une seule trame par boutique (31/12/2026)
 - Remarque de David : ventilateurs + déshumidificateurs + lampes ne forment pas une boutique cohérente. Exact.
 - Trame proposée : luminaires toute l'année, plus ventilateurs de plafond AVEC lumière pour l'été. Déshumidificateurs retirés de cette boutique. À valider par David et par les devis.
+
+## D-173 — 8 luminaires candidats au devis (31/12/2026)
+- Bambou torsadé, rotin ovale, lin, corde, applique travertin double tube, applique corde, applique bois et travertin (par 2), tube en bois (par 2). Planches fabriquées par `scripts/planche_luminaires.py`, images de concurrents non versées dans le dépôt.
+- Coût livré maximum calculé avec un clic de 0,35 € supposé : aucun clic mesuré pour ces mots. Un luminaire vendu seul à 59 € ne laisse que 3 €.
+- Écartés pour ressemblance : lampe en papier à trois boules (Akari 25N, Noguchi/Vitra), applique en lattes de bois (Secto Design). La lampe en papier sort du message aux agents.
