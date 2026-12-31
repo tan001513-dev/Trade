@@ -1531,3 +1531,9 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Prix relevés par recherche web le 31/12 : 60 cm métal 62,99 € (Conforama, expédié d'Allemagne), 99,90 € (Histoires Singulières), dès 189,90 € (Maison du Cadran) ; 80 cm 34,90 à 93,95 € (Leroy Merlin et ses vendeurs), 129 € (1001 Pendules), 143,60 € (DecorationsEnMetal), 269 € (Murs du Temps).
 - Équilibre à 0,25 € le clic avec 51 € livré : 1,7 % de ventes à 99,90 €, 0,7 % à 129,90 €, 0,5 % à 149,90 €. À 79,90 €, La Manufacture (50,83 €) ne peut pas payer de publicité.
 - Conclusion : viser 129,90 € et plus en 60 cm, dessin introuvable en enseigne, colis plat. Aucun prix changé.
+
+## D-162 — Un concurrent compte à partir de 10 000 visites par mois (demande David, 31/12/2026)
+- Appliqué à la veille quotidienne. Suivis : horlogerie4you.fr, thegearsclock.com, nextime.eu. Juste sous le seuil : ma-petite-horlogerie.com (9 063), murs-du-temps.com (8 915).
+- Brandsearch, France premier pays, boutique en français, 10 000 visites et plus : 67 résultats sur « horloge murale », 30 premiers lus ; un seul vend vraiment des horloges murales, horlogerie4you.fr (14 843 visites, aussi des montres).
+- NeXtime (Pays-Bas, France premier pays) : 15 415 visites, 9 meilleures ventes sur 10 à moins de 50 cm, 70 cm à 36,50 €. The Gears Clock (Canada) : 30 495 visites, 61 cm à rouages 280,99 $, surtout hors France.
+- Constat : aucun spécialiste français des grandes horloges n'atteint 10 000 visites. Le critère D-39 (10 concurrents qui marchent) n'est pas rempli à ce seuil. Les vrais gros concurrents sont les enseignes, absentes de ce comptage.
