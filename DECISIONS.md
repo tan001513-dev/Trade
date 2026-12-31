@@ -1537,3 +1537,13 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Brandsearch, France premier pays, boutique en français, 10 000 visites et plus : 67 résultats sur « horloge murale », 30 premiers lus ; un seul vend vraiment des horloges murales, horlogerie4you.fr (14 843 visites, aussi des montres).
 - NeXtime (Pays-Bas, France premier pays) : 15 415 visites, 9 meilleures ventes sur 10 à moins de 50 cm, 70 cm à 36,50 €. The Gears Clock (Canada) : 30 495 visites, 61 cm à rouages 280,99 $, surtout hors France.
 - Constat : aucun spécialiste français des grandes horloges n'atteint 10 000 visites. Le critère D-39 (10 concurrents qui marchent) n'est pas rempli à ce seuil. Les vrais gros concurrents sont les enseignes, absentes de ce comptage.
+
+## D-163 — Horloges en pause, luminaires en tête sous conditions (31/12/2026)
+- David : si les horloges ne respectent pas le critère (10 concurrents à 10 000 visites et plus), on change. Horloges en pause : aucune publicité. Boutique conservée, rien supprimé.
+- Même recherche pour chaque niche (Brandsearch, boutique en français, France premier pays, 10 000 visites et plus, 10 annonces Google et plus) :
+  - Luminaires : 43 résultats, 25 lus, 18 vrais spécialistes, 12 en hausse sur 90 jours. 6 créés depuis janvier 2025 : Suspensia, Lumixia, Maison Lumeya, Cielum, Maison Valois, Maison Verrier. Critère rempli.
+  - Déco murale imprimée (papier peint, affiches, toiles) : 37 résultats, 20 lus, environ 14 spécialistes. Critère rempli, mais meilleures ventes à 12-20 € chez Artesta et Toute la Déco : pas de marge pour la publicité. Papier peint sur mesure : coût inconnu.
+  - Rideaux : 2 dans la recherche, 4 avec Rideaux Paris et Kurtens. Miroirs : environ 5. Tapis : 0 vrai. Housse de canapé : 1. Jardin : surtout plantes, abris et motoculture. Critère non rempli.
+- Prix observés des suspensions : 80 à 350 € (Suspensia, Maison Valois). Coût livré max D-34 : 149 € de vente = 52 € au clic à 0,35 €, 40 € au clic à 0,50 €. Clic et volume de « suspension » inconnus.
+- Risque : 230 V, marquage CE, documentation technique, éco-organisme et identifiant unique si importateur. Page DGCCRF non lisible d'ici.
+- Avant de valider : relevé Semrush, 5 devis avec documents CE, contrôle des prix d'enseignes. Un seul échec = pas de lancement.
