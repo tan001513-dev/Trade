@@ -1637,3 +1637,10 @@ Extraits de recherche web sur 1688.com et D-176, annonces du même type, modèle
 - Prix France vus : LumenXL 54,96 à 65,95 €, Le Lumineux 79 €, Westwing 99 €, Votre Lampe de Chevet 129,90 €, Neutralighting 165 et 236 €, Korven 89 à 290 €. Critère D-165 rempli par Neutralighting (120 411 visites, 66 % payant), qui vend toutefois tout type de luminaire.
 - Volume Google de « applique travertin » et « applique murale » : inconnu, à lire dans Keyword Planner. Seul volume en stock : « applique murale sans fil » 2 900 (Semrush, 23/12/2026).
 - Max livré (CPC 0,35 € supposé, CR 1 %) : 99 € → 24,8 ; 129 € → 41,3 ; 149 € → 52,2 ; 169 € → 63,2.
+
+## D-179 — Modèles originaux, peu ou pas vus en France (31/12/2026)
+- Demande de David : de beaux produits qu'aucune grande enseigne ne vend. Contrôle par recherche web sur 12 enseignes et sur le web français ; une recherche par mots ne prouve pas l'absence.
+- Gardés : 1 parchemin, 2 bandeau bois, 3 réglette orientable, 4 suspension soucoupe (aucun modèle identique trouvé) ; 5 pierre brute et globe (proche : Nidus de Korven Studio) ; 6 éclipse (proche : Jay chez Drawer).
+- Écartés : horloge lumineuse en travertin (LumenXL, 51,63 à 56,63 €), suspension anneau bois (Amaya, Korven ; proche possible Iris chez BUT à 89,90 €).
+- Appliques travertin simples déjà en grande enseigne : Maisons du Monde Calix, Sklum Davise, Luminaire.fr Tavira 99,90 €.
+- Origine des dessins à vérifier avant vente (parchemin et soucoupe surtout).
