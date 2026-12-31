@@ -1574,3 +1574,10 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Ventilateurs : meilleure piste, à préparer entre février et avril si les devis passent sous 122 € livré pour un prix de vente de 249,90 €.
 - Lasora Lumière retirée des concurrents : 5 de ses 10 meilleures ventes sont des vêtements.
 - Limite du classement Excel : il ne note pas encore le test concurrent. Les horloges y restent premières mais sont marquées en pause.
+
+## D-168 — L'Excel ne garde que ce qui respecte les critères (31/12/2026)
+- Demande de David. Boutiques : 467 lignes, 9 affichées. Niches : 24 lignes, 6 affichées. Produits repérés : 5. Classement produits : 4. Mots cherchés : 10. Feuilles horloges, grandes niches et sous-niches retirées.
+- Ventilateurs de plafond sortis : très saisonniers, gros colis (échec du test 4). Remplace « meilleure piste » de D-167 ; à reprendre entre février et avril.
+- 8 boutiques de plus lues (fafras, silexgallery, decortay, narsago, soncine, maia-casa, galatee, carpetavenue) : aucune retenue.
+- 72 boutiques au-dessus des seuils n'ont pas eu leurs meilleures ventes lues : absentes de l'Excel, gardées dans les CSV.
+- Coût de 12,50 € retiré de la ligne luminaires : il venait d'une applique, pas d'une lampe champignon.

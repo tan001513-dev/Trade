@@ -39,3 +39,10 @@ Refusées le 31/12 : panneaux muraux (240-250 cm), chariots de courses (34,5 %, 
 - À chaque veille : au moins 3 niches absentes du tableau C passées au test concurrent, prises dans au moins 2 grandes niches différentes (maison, jardin, animaux, sport, auto-moto, loisirs, bricolage, bureau...). Changer de grandes niches d'une veille à l'autre.
 - Le tableau C : une ligne seulement, et seulement si quelque chose a changé.
 - Si aucune nouvelle niche ne passe, le dire et donner le test qui a bloqué.
+
+## E. Ce que montre l'Excel (demande David, 31/12/2026, D-168)
+- `VEILLE-PRODUITS.xlsx` ne montre que ce qui passe les critères ou reste à vérifier. Ce qui est refusé en sort. Les CSV de `data/suivi/` gardent tout, pour ne pas ré-étudier une boutique déjà refusée.
+- Le script affiche seulement le statut « À suivre » (boutiques, produits, niches, classement_produits). Pour les boutiques il exige aussi 10 000 visites et 40 % de Google payant. Donner « À suivre » à une boutique seulement après lecture de ses meilleures ventes.
+- Remplir la colonne `statut` de `classement_produits.csv` à chaque ajout. Dès qu'un test échoue : `Écarté`.
+- `mots_a_tester.csv` : mots à 10 000 recherches et 0,80 au clic dont le concurrent reste à vérifier. En étudier 2 ou 3 par veille. Échec : retirer le mot. Succès : ajouter la niche dans `niches.csv`.
+- Produit très saisonnier : hors Excel, même si le reste passe (ventilateurs, déshumidificateurs). À reprendre avant la saison.

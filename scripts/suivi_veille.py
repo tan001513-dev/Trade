@@ -136,8 +136,14 @@ def mots():
 def classeur():
     wb = Workbook(); a = wb.active; a.title = 'Accueil'; a.sheet_view.showGridLines = False
     B, P, N = lire('boutiques'), lire('produits'), lire('niches'); K = mots()
+    reste = sum(r['statut'] == 'À classer' for r in B + P)
     releves = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(f'{R}/data/veille/20*.json'))]
     derniere = max([r['derniere_vue'] for r in B] + [r['date'] for r in releves])
+
+    # D-168 : le classeur ne montre que ce qui passe les critères ; les CSV gardent la mémoire de ce qui est refusé
+    suivi = lambda rows: [r for r in rows if r['statut'] == 'À suivre']
+    B = [r for r in suivi(B) if (n(r['visites']) or 0) >= 10000 and (n(r['google_payant']) or 0) >= 40]
+    P, N = suivi(P), suivi(N)
 
     # Classements : points écrits noir sur blanc dans la note de chaque feuille
     def palier(v, *s): return 0 if v is None else sum(v >= x for x in s)
@@ -148,12 +154,12 @@ def classeur():
                 0 if px is None or r['devise'] not in ('EUR', '') else 2 if 60 <= px <= 250 else 1 if 40 <= px <= 600 else 0, 0 if not nb else 2 if nb <= 30 else 1 if nb <= 150 else 0]
     top = sorted((r for r in B if r['statut'] in ('À suivre', 'Concurrent') and google(r) and not r['boutique'].endswith('.de')), key=lambda r: (-sum(points(r)), -google(r)))[:20]
     rows = [[f'=RANK(L{i},L$5:L${len(top)+4})', r['boutique'], r['famille'], n(r['visites']), n(r['google_payant'])/100, f'=ROUND(D{i}*E{i},0)', n(r['prix_moyen']), *points(r), f'=SUM(H{i}:K{i})', r['remarque'], r['derniere_vue']] for i, r in enumerate(top, 5)]
-    ws, f = feuille(wb, 'Top boutiques', 'Classement des 20 meilleures boutiques', 'Sur 10. Visites Google payantes : 1 à 4 points (dès 1 000, 2 000, 5 000, 10 000). Hausse 90 jours : 2 dès 150 %, sinon 1. Prix moyen 60 à 250 € : 2. 30 produits ou moins : 2, 150 ou moins : 1.',
+    ws, f = feuille(wb, 'Top boutiques', 'Boutiques qui passent les critères', 'Au moins 10 000 visites et 40 % de Google payant, spécialiste vérifié. Sur 10. Visites Google payantes : 1 à 4 points (dès 1 000, 2 000, 5 000, 10 000). Hausse 90 jours : 2 dès 150 %, sinon 1. Prix moyen 60 à 250 € : 2. 30 produits ou moins : 2, 150 ou moins : 1.',
         [('Rang',7),('Boutique',28),('Ce qu\'elle vend',30),('Visites par mois',11),('Part Google payant',11),('Visites Google payantes',12),('Prix moyen',10),('Points visites',10),('Points hausse',10),('Points prix',10),('Points taille',10),('Note sur 10',10),('Remarque',50),('Dernière mesure',12)],
         rows, {4:'#,##0',5:'0%',6:'#,##0',7:'#,##0.00'})
     for i, r in enumerate(top, 5): ws.cell(i, 2).hyperlink = r['lien']; ws.cell(i, 2).font = F(color='0563C1', underline='single')
 
-    Q = lire('classement_produits'); V = {k: (v, c/1.08 if c and d == 'USD' else c) for k, v, c, d, _ in K}; liens = {r['boutique']: r['lien'] for r in B}
+    Q = suivi(lire('classement_produits')); V = {k: (v, c/1.08 if c and d == 'USD' else c) for k, v, c, d, _ in K}; liens = {r['boutique']: r['lien'] for r in B}
     def pp(r):
         v, c = V.get(r['mot_cle'], (None, None)); px, co = n(r['prix_eur']), n(r['cout_livre_eur'])
         mx = None if c is None else round((px*.657 - .25 - c/.01) / 1.2, 1)
@@ -175,30 +181,6 @@ def classeur():
     CLASSEMENT = [('PRODUITS', [(sum(pp(r)[3]), r['produit'], r['boutique'], r['prix_eur'], *pp(r)[:3]) for r in Q]), ('BOUTIQUES', [(sum(points(r)), r['boutique'], r['famille'], round(google(r)), r['croissance_90j'], r['prix_moyen'], r['produits'], r['lien']) for r in top])]
     json.dump({'date': derniere, 'produits': [[r['produit'], sum(pp(r)[3])] for r in Q], 'boutiques': [[r['boutique'], sum(points(r))] for r in top]},
               open(f'{S}/classements/{derniere}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-
-    # Grandes niches
-    rows = [[i-4, r['niche'], r['avis'], f"=SUMIF('Choix de niches'!$M$5:$M$500,B{i},'Choix de niches'!$G$5:$G$500)",
-             f"=IF(D{i}=0,\"\",SUMPRODUCT(('Choix de niches'!$M$5:$M$500=B{i})*1,'Choix de niches'!$G$5:$G$500,'Choix de niches'!$H$5:$H$500)/D{i})",
-             ', '.join(x['niche'] for x in lire('choix_niches') if x['grande_niche'] == r['niche']), r['pour'], r['contre'], r['choix'] or None, n(r['montent']), n(r['boutiques_fr']), f'=IF(K{i}="","",J{i}/K{i})'] for i, r in enumerate(lire('grandes_niches'), 5)]
-    ws, f = feuille(wb, 'Grandes niches', 'Les grandes niches', 'Recherches : somme des mots mesurés sur Semrush, pas le total de la niche. Compare avec prudence. L\'avis est mon jugement.',
-        [('N°',6),('Grande niche',28),('Avis',14),('Recherches par mois mesurées',14),('Clic moyen (€)',10),('Sous-niches',50),('Pour',42),('Contre',42),('Ton choix',14),('Boutiques qui montent avec Google',14),('Boutiques françaises vues',13),('Part qui monte',10)], rows, {4:'#,##0',5:'0.00',11:'#,##0',12:'0.0%'})
-    couleur(ws, f'C5:C{f}', 'C5', [('1', VERT), ('2', VERT), ('3', ORANGE), ('4', ROUGE), ('5', ROUGE)])
-    dv = DataValidation(type='list', formula1='"Garder,Écarter"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'I5:I{f}')
-    for i in range(5, f+1): ws.cell(i, 9).fill = PatternFill('solid', fgColor=JAUNE)
-
-    # Choix de niches
-    C = lire('choix_niches'); X = "'Recherches Google'!"; rows = []
-    for i, r in enumerate(C, 5):
-        v = [f"SUMIF({X}$A$5:$A$5000,{c}{i},{X}$B$5:$B$5000)" for c in 'DEF']
-        k = [f"SUMIF({X}$A$5:$A$5000,{c}{i},{X}$E$5:$E$5000)" for c in 'DEF']
-        rows.append([i-4, r['niche'], r['avis'], r['mot1'], r['mot2'] or None, r['mot3'] or None, '=' + '+'.join(v),
-                     f'=IF(G{i}=0,"",(' + '+'.join(a+'*'+b for a, b in zip(v, k)) + f')/G{i})', r['prix'], r['pour'].strip(), r['contre'].strip(), r['choix'] or None, r['grande_niche']])
-    ws, f = feuille(wb, 'Choix de niches', 'Les sous-niches, classées par grande niche', 'Recherches et clics : Semrush, 3 mots par niche seulement, donc la vraie demande est plus large. L\'avis est mon jugement, pas une mesure.',
-        [('N°',6),('Niche',28),('Avis',14),('Mot 1',22),('Mot 2',22),('Mot 3',22),('Recherches par mois, 3 mots',14),('Clic moyen (€)',10),('Prix de vente vus',20),('Pour',42),('Contre',42),('Ton choix',14),('Grande niche',26)],
-        rows, {7:'#,##0',8:'0.00'})
-    couleur(ws, f'C5:C{f}', 'C5', [('1', VERT), ('2', VERT), ('3', ORANGE), ('4', ROUGE), ('5', ROUGE)])
-    dv = DataValidation(type='list', formula1='"Garder,Écarter"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'L5:L{f}')
-    for i in range(5, f+1): ws.cell(i, 12).fill = PatternFill('solid', fgColor=JAUNE)
 
     # Niches
     rows = []
@@ -225,42 +207,15 @@ def classeur():
          ('Pubs lancées en 30 jours',12),('Marché',13),('Remarque',50),('Vu la 1re fois',12),('Dernière mesure',12)], rows, {4:'#,##0.00',5:'#,##0.00',6:'#,##0.00',7:'0',8:'#,##0',9:'#,##0'}, [r['lien'] for r in P])
     couleur(ws, f'C5:C{f}', 'C5', STATUTS)
 
-    # Boutiques
-    ordre = {'À classer':0,'À suivre':1,'Concurrent':2,'Vu':3}
-    B.sort(key=lambda r: (ordre.get(r['statut'], 4), -(n(r['visites']) or 0)))
-    rows = [[r['boutique'], r['famille'], r['statut'], n(r['visites']), n(r['visites_1re']), f'=IF(OR(E{i}="",E{i}=0),"",D{i}/E{i}-1)',
-             None if r['croissance_90j'] in ('', '100', '100.0') else n(r['croissance_90j'])/100, None if r['google_payant'] == '' else n(r['google_payant'])/100,
-             n(r['annonces_google']), n(r['pubs_meta']), n(r['prix_moyen']), r['devise'] or None, n(r['produits']), r['creee'] or None, r['remarque'], r['premiere_vue'], r['derniere_vue']] for i, r in enumerate(B, 5)]
-    ws, f = feuille(wb, 'Boutiques', 'Boutiques repérées', 'Visites estimées par Brandsearch. Case vide = inconnu. Hausse sur 90 jours vide = boutique trop récente ou donnée absente.',
-        [('Boutique',28),('Ce qu\'elle vend',30),('Statut',13),('Visites par mois',11),('Visites, 1re mesure',11),('Évolution depuis la 1re mesure',13),('Hausse sur 90 jours',11),('Part Google payant',11),
-         ('Annonces Google',11),('Pubs Facebook',11),('Prix moyen',10),('Devise',8),('Nombre de produits',11),('Créée vers',11),('Remarque',50),('Vue la 1re fois',12),('Dernière mesure',12)],
-        rows, {4:'#,##0',5:'#,##0',6:'0%',7:'#,##0%',8:'0%',9:'#,##0',10:'#,##0',11:'#,##0.00',13:'#,##0'}, [r['lien'] for r in B])
-    couleur(ws, f'C5:C{f}', 'C5', STATUTS)
-
     # Mots-clés
-    hors = re.compile(r"couverture chauffante|gants chauffants|veste chauff|chaussettes chauff|sacoche bandou|bonnet satin|massage|masseur|acupression|coccyx|épil|lisseur|brosse soufflante|sèche cheveux|barbe|ongles|hydropulseur|pressoth|infrarouge|luminoth|gilet lesté|bijoux", re.I)
+    T = {r['mot'] for r in lire('mots_a_tester')}; M = [x for x in K if x[0] in T and x[1] >= 10000 and x[2] and x[2] <= .8]
     rows = [[k, v, c, d, f'=IF(C{i}="","",IF(D{i}="USD",C{i}/Accueil!$C$12,C{i}))', f'=IF(B{i}>=Accueil!$C$7,"Oui","Non")',
              f'=IF(E{i}="","",ROUND((Accueil!$C$10+E{i}/Accueil!$C$8)/(Accueil!$C$9-Accueil!$C$11*Accueil!$C$13),0))',
-             'Écarté : mode, beauté ou santé' if hors.search(k) else None, dt] for i, (k, v, c, d, dt) in enumerate(K, 5)]
-    ws, f = feuille(wb, 'Recherches Google', 'Ce que les Français cherchent sur Google', 'Source : Semrush France, relevés de décembre 2026. Un mot très cherché peut rester un mauvais produit : marques connues, prix cassés, colis lourd.',
-        [('Mot cherché',36),('Recherches par mois',13),('Prix du clic relevé',11),('Devise',9),('Prix du clic (€)',11),('Assez de demande ?',12),('Prix de vente minimum conseillé (€)',16),('Règle',32),('Relevé le',12)],
+             'Concurrent sur Google à vérifier' if k not in ('couteau japonais', 'lampe champignon') else 'Concurrent trouvé', dt] for i, (k, v, c, d, dt) in enumerate(M, 5)]
+    ws, f = feuille(wb, 'Recherches Google', 'Mots cherchés qui restent à étudier', 'Source : Semrush France, décembre 2026. Au moins 10 000 recherches, clic à 0,80 maximum, ni lourd, ni saisonnier, ni trop réglementé.',
+        [('Mot cherché',36),('Recherches par mois',13),('Prix du clic relevé',11),('Devise',9),('Prix du clic (€)',11),('Assez de demande ?',12),('Prix de vente minimum conseillé (€)',16),('Test concurrent',32),('Relevé le',12)],
         rows, {2:'#,##0',3:'0.00',5:'0.00',7:'#,##0'})
     couleur(ws, f'F5:F{f}', 'F5', [('Oui', VERT)])
-
-    # Concurrents
-    rows = []
-    for r in releves:
-        for b, d in sorted((r.get('boutiques') or {}).items(), key=lambda z: -z[1]['visites']):
-            rows.append([b, r['date'], d['visites'], d.get('croissance_30j', 0)/100, None if d.get('croissance_90j') in (None, 100) else d['croissance_90j']/100, d.get('annonces_google'), d.get('pubs_meta'), d.get('maj')])
-    rows.sort(key=lambda r: r[1], reverse=True)
-    feuille(wb, 'Concurrents horloges', 'Concurrents horloges, jour par jour', 'Même date de mise à jour = Brandsearch n\'a pas rafraîchi la donnée : cela ne prouve pas que la boutique est stable.',
-        [('Boutique',28),('Date du relevé',13),('Visites par mois',12),('Hausse sur 30 jours',12),('Hausse sur 90 jours',12),('Annonces Google',11),('Pubs Facebook',11),('Donnée mise à jour le',14)], rows, {3:'#,##0',4:'0%',5:'0%'})
-    rows = []
-    for r in reversed(releves):
-        for b, l in (r.get('meilleures_ventes') or {}).items():
-            if isinstance(l, list): rows += [[b, r['date'], x['rang'], x['titre'], x['prix']] for x in l if isinstance(x, dict) and 'rang' in x]
-    feuille(wb, 'Meilleures ventes horloges', 'Meilleures ventes des concurrents, jour par jour', 'Classement affiché par la boutique : il donne un ordre, pas un nombre de ventes.',
-        [('Boutique',26),('Date du relevé',13),('Rang',8),('Horloge',48),('Prix (€)',11)], rows, {5:'0.00'})
 
     # Accueil
     a.column_dimensions['A'].width = 2; a.column_dimensions['B'].width = 46; a.column_dimensions['C'].width = 16; a.column_dimensions['D'].width = 78
@@ -282,20 +237,19 @@ def classeur():
         a.cell(l, 2, t).font = F(); c = a.cell(l, 3, v); c.font = F(color='0000FF'); c.fill = PatternFill('solid', fgColor=JAUNE); c.number_format = fm
         a.cell(l, 4, e).font = F(color='6A4531')
     bande(16, 'Contenu', 'Lignes', 'Ce que tu y trouves')
-    for l, (t, col, e) in enumerate([('Top produits','A','Les produits classés du meilleur au moins bon, avec une note sur 10.'),('Top boutiques','A','Les 20 meilleures boutiques, avec une note sur 10.'),('Grandes niches','A','Les grandes niches à garder ou à écarter.'),('Choix de niches','A','Les sous-niches de chaque grande niche.'),('Niches','A','Les niches étudiées, avec le calcul de marge et le verdict.'),('Produits','A','Les produits repérés, leur prix et leurs publicités.'),
-        ('Boutiques','A','Les boutiques vues, ce qu\'elles vendent et leur trafic.'),('Recherches Google','A','Les mots cherchés en France et le prix du clic.'),
-        ('Concurrents horloges','A','Le suivi quotidien de tes concurrents.'),('Meilleures ventes horloges','A','Leurs 10 meilleures ventes, jour par jour.')], 17):
+    for l, (t, col, e) in enumerate([('Niches','A','Les niches encore en course, avec le calcul de marge.'),('Top boutiques','A','Les concurrents qui passent les critères.'),('Top produits','A','Les produits encore en course, avec une note sur 10.'),
+        ('Produits','A','Leurs prix et leurs publicités chez les autres boutiques.'),('Recherches Google','A','Les mots qui restent à étudier.')], 17):
         c = a.cell(l, 2, t); c.hyperlink = f"#'{t}'!A1"; c.font = F(color='0563C1', underline='single')
         c = a.cell(l, 3, f"=COUNTA('{t}'!{col}5:{col}5000)"); c.font = F(); c.number_format = '#,##0'; a.cell(l, 4, e).font = F()
-    bande(29, 'Statuts', '', '')
-    for l, (t, e, fd) in enumerate([('À suivre','Intéressant pour Google, à creuser.',VERT),('Concurrent','Vend des horloges murales.','DDEBF7'),('Vu','Noté pour mémoire, pas de suite prévue.',None),
-        ('Écartée ou Écarté','Ne convient pas : la raison est dans « Remarque ».',GRIS),('À classer','Ajouté automatiquement, pas encore étudié.',ORANGE)], 30):
-        c = a.cell(l, 2, t); c.font = F(); a.cell(l, 4, e).font = F()
-        if fd: c.fill = PatternFill('solid', fgColor=fd)
-    a['B37'] = 'Ce fichier est reconstruit à chaque veille : garde tes notes ailleurs, ou envoie-les à Claude pour qu\'elles y soient ajoutées.'; a['B37'].font = F(italic=True, color='6A4531')
+    bande(24, 'Critères pour rester dans ce fichier', '', '')
+    for l, (t, e) in enumerate([('Demande','10 000 recherches par mois ou plus. Inconnue : la ligne reste, notée à vérifier.'),('Clic','0,80 € maximum.'),('Concurrent','Au moins un spécialiste à 10 000 visites et 40 % de Google payant.'),
+        ('Produit','Ni saisonnier, ni trop réglementé, colis raisonnable.'),('Marge','Coût livré sous le maximum calculé.')], 25):
+        a.cell(l, 2, t).font = F(); a.cell(l, 4, e).font = F()
+    a['B32'] = 'Ce fichier est reconstruit à chaque veille : garde tes notes ailleurs, ou envoie-les à Claude pour qu\'elles y soient ajoutées.'; a['B32'].font = F(italic=True, color='6A4531')
     a.page_setup.orientation = 'landscape'; a.page_setup.fitToHeight = 1; a.sheet_properties.pageSetUpPr.fitToPage = True
+    wb._sheets = [wb[t] for t in ('Accueil', 'Niches', 'Top boutiques', 'Top produits', 'Produits', 'Recherches Google')]
     wb.save(f'{R}/VEILLE-PRODUITS.xlsx')
-    print({w.title: w.max_row - 4 for w in wb.worksheets[1:]}, '| à classer :', sum(r['statut'] == 'À classer' for r in B + P))
+    print({w.title: w.max_row - 4 for w in wb.worksheets[1:]}, '| à classer :', reste)
 
 if __name__ == '__main__':
     fusion(); classeur()
