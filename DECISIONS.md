@@ -1558,3 +1558,10 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - « Déco maison » : trompeur. Lunellda, Uodteam, Maison Nuance, Moment Cocooning vendent surtout des vêtements ou de tout.
 - Conclusion : aucune niche testée n'a 10 concurrents à 40 % et plus. Règle proposée à David, non validée : 10 concurrents à 10 000 visites, dont 3 à 40 % et plus. Les luminaires la passent, de justesse.
 - Corrige D-163 : « critère rempli » y vaut pour le trafic seul.
+
+## D-165 — Méthode de niche tirée des vidéos envoyées par David (31/12/2026)
+- Détail : METHODE-NICHE.md. Remplace le comptage strict de D-164 : il faut au moins UN concurrent spécialisé à 10 000 visites et 40-50 % en Shopping, pas dix. La règle « 10 dont 3 » proposée à David est abandonnée.
+- Avec cette règle : luminaires (4 concurrents), book nook, tapis lavables et plantes artificielles (1 chacun) passent le test concurrent. Horloges : non.
+- Beaumiroir (13 475 visites, 57 %) vend surtout des lampes : à compter dans les luminaires, pas dans les miroirs (corrige D-164).
+- Aucune niche n'a encore passé les six tests. Ordre d'étude : luminaires, book nook, tapis lavables, plantes artificielles.
+- Le Keyword Planner de Google, gratuit, remplace Semrush pour les volumes et les clics.

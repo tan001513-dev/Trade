@@ -1,0 +1,30 @@
+# Méthode de choix d'une niche (31/12/2026)
+
+Sources : trois vidéos de Mimineecom, transcriptions lues en entier : [formation 2027](https://youtu.be/AwUAEqxkzb8), [boutique banale](https://youtu.be/nEL8X075pzE), [Claude Code](https://youtu.be/PDjo63Lzw64). Ses chiffres d'affaires ne sont pas vérifiables et il vend une formation : on garde la méthode, pas la promesse.
+
+## A. Tests, dans l'ordre. Un échec = niche suivante
+| # | Test | Passe si | Outil |
+|---|---|---|---|
+| 1 | Demande | 10 000 recherches/mois ou plus, variantes comprises ; mot principal 3 000 à 5 000 en règle générale | Keyword Planner (gratuit) ou Semrush, mot au singulier et sans accent aussi |
+| 2 | Clic | sous 0,80 € ; notre marge demande plutôt 0,35 € ou moins vers 149 € | Keyword Planner : milieu entre enchère basse et haute |
+| 3 | Concurrent | au moins UN spécialiste du même produit, 10 000 visites, 40-50 % ou plus en Shopping ; 30 % ou moins = refusé. Généralistes exclus | Brandsearch, puis Google Ads Transparency pour le format |
+| 4 | Produit | petit, léger, non saisonnier, ni santé ni cosmétique, règles D-160 | fiche fournisseur |
+| 5 | Marge | coût livré sous le maximum D-34 au prix du marché | devis d'agent |
+| 6 | Tendance | courbe stable ou en hausse sur 5 ans | Google Trends |
+
+Limites : Brandsearch « search paid » = Shopping + texte. Sous environ 10 000 visites, et parfois au-dessus, sa répartition semble être un modèle standard (environ 9 % partout) : ne pas conclure dessus.
+Un jeune concurrent sous 10 000 visites qui paie du Shopping depuis des semaines se surveille.
+
+## B. Boutique et lancement
+Repris : spécialiste d'une niche avec plusieurs collections ; best-sellers des concurrents, avec nos propres images ; étudier leur version de début (Wayback Machine) ; client type tiré des avis Amazon négatifs et de Reddit ; réponses aux objections dans les photos ; prix et bouton visibles sans défiler sur mobile ; aucune promo au lancement ; fiches identiques au Merchant Center ; CPC manuel environ 25 % au-dessus du clic moyen si la marge le permet ; 2 ou 3 produits proches par groupe ; départ à minuit ; suivi des ventes contrôlé par deux outils ; environ 14 jours d'apprentissage, sans dépasser l'arrêt à 150 €.
+
+Refusé : délai seulement dans les CGV (il reste sur la fiche) ; -50 % ou « 1 acheté 1 offert » sur un prix gonflé ; certification ou avis inventés ; textes ou images copiés ; garantie dans le titre si elle n'existe pas.
+
+## C. État des niches (Brandsearch 31/12)
+| Niche | Demande | Concurrent à 40 % et plus | Reste à vérifier |
+|---|---|---|---|
+| Luminaires déco | lampe champignon 12 100, clic 0,35 | OUI, 4 : Neutralighting 66 %, Cielum 78 %, Beaumiroir 57 % (vend surtout des lampes), Maison Verrier 53 % | CE, éco-organisme, devis, tendance |
+| Book nook | inconnue | OUI, 1 : Nookette 23 934 visites, 49 % ; book-nook.fr 60 003 visites mais 23 % | volume, licences, saison cadeaux |
+| Tapis lavables | inconnue | OUI, 1 : Teppana 59 552 visites, 50 %, tapis à 89 € | volume, port, marge (27 € livré max à 0,25 € le clic) |
+| Plantes artificielles | inconnue | OUI, 1 : Easyplants 51 083 visites, 42 % | volume, colis (best-sellers de 150 à 180 cm) |
+| Horloges murales | horloge murale 14 800, clic 0,18 | NON : horlogerie4you 10,5 % ; The Gears Clock et NeXtime environ 9-10 %, donnée peu sûre | Transparency avant abandon définitif |
