@@ -1660,3 +1660,10 @@ Sur 60 annonces AliExpress : 9 sans vente affichée, 14 avec une seule, 37 gard�
 
 ## D-183 — 11 appliques proposées au chiffrage (31/12/2026)
 Base : tube, tête orientable, tube orientable, liseuse suspendue, disque lumineux, ronde à cœur bois, cône. Paris : réglette, bandeau bois. Réserve : double tube, disque avec spot. En attente du oui de David.
+
+## D-184 — Prix usine et solidité des 11 appliques (31/12/2026)
+Source : fiches Made-in-China, hors transport, 1 € = 1,08 $. Principal : Zhiyi Lighting (audité BV, membre depuis 2024, garantie 2 ans, dès 1 ou 2 pièces).
+- 1 Tube : 15,60–18,50 € dès 2 (ZY-BD041, 1,19 kg) ; 9,70–14,50 € dès 200 (How Bright). 2 Tête orientable : 19–47 € dès 5 (Ocean Lighting, 1,84 kg). 3 Tube orientable : 18,50 € dès 2 (ZY-BD014, socle rond, 1,3 kg). 4 Liseuse : 18,50–21,30 € dès 2 (ZY-BD017, 1,1 kg). 5 Disque : 21–28 € dès 2 en 15 cm (ZY-BD001) ; 25–38 € dès 50 en 30 cm (Kava, 3,5 kg). 6 Ronde : 21,30 € dès 1 (ZY-BD002, 2 kg, carton 36×36×20). 7 Cône : 15–18,50 € dès 50 (Wellsun, dont le métier est le jeu d'échecs). 8 Réglette : 21,30 € dès 1 (ZY-BD009, 1,3 kg). 9 et 10 : introuvables. 11 : 17–24 € dès 2 (ZY-BD021, proche).
+- Taxes par colis : 3 € de droit de douane + 2 € de frais depuis le 01/11/2026.
+- Reste pour le transport (D-34, CPC 0,35 €, CR 1 %) : 15 à 18 € à 129 € de vente ; 10 à 16 € pour la paire de tubes à 149 €. Vente à 79 € impossible à ces prix.
+- Transport réel vers la France : inconnu, à chiffrer par les agents. Certificats CE affichés, non vérifiés.
