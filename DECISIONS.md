@@ -1680,3 +1680,7 @@ La règle D-34 contient déjà 15 % de bénéfice et 20 % de sécurité. Sans ce
 
 ## D-187 — Hypothèse de David : 30 € livré maximum par lampe (31/12/2026)
 Si 30 € comprend douane, frais et TVA d'importation, avec 18 € de pub : il reste 19 € à 79 €, 61 € à 129 €, 48 € pour deux à 149 € (60 € livré). Les trois passent la règle D-186. Pas encore un devis : à 18,50 € l'usine, il ne resterait que 2 € de port ; il faut une lampe à 7–12 € (port possible 13 à 8 €).
+
+## D-188 — Prix juste sous les concurrents (demande de David, 31/12/2026)
+129 € n'était pas un prix de marché vérifié. Prix vus en recherche web (extraits, pages non ouvertes) : tube Korven Boki 135, Neutralighting Ornoria 125 ; orientable Maison Almea 117,99, Applique Design 129,90 ; ronde Lumeo Éclipse 99 (indisponible), Helidro 129 ; Le Lumineux 79, LumenXL 52 à 66.
+Prix proposés : orientable 109 €, tube 89 € (149 € les deux), ronde et disque 89 €. Coût livré max avec 18 € de pub : 48, 37 (72 la paire), 37 €. À 35 € livré, tous passent ; 79 € ne passe pas (31 € max). Ne pas s'aligner sur LumenXL.
