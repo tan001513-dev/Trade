@@ -179,9 +179,9 @@ def classeur():
     # Grandes niches
     rows = [[i-4, r['niche'], r['avis'], f"=SUMIF('Choix de niches'!$M$5:$M$500,B{i},'Choix de niches'!$G$5:$G$500)",
              f"=IF(D{i}=0,\"\",SUMPRODUCT(('Choix de niches'!$M$5:$M$500=B{i})*1,'Choix de niches'!$G$5:$G$500,'Choix de niches'!$H$5:$H$500)/D{i})",
-             ', '.join(x['niche'] for x in lire('choix_niches') if x['grande_niche'] == r['niche']), r['pour'], r['contre'], r['choix'] or None] for i, r in enumerate(lire('grandes_niches'), 5)]
+             ', '.join(x['niche'] for x in lire('choix_niches') if x['grande_niche'] == r['niche']), r['pour'], r['contre'], r['choix'] or None, n(r['montent']), n(r['boutiques_fr']), f'=IF(K{i}="","",J{i}/K{i})'] for i, r in enumerate(lire('grandes_niches'), 5)]
     ws, f = feuille(wb, 'Grandes niches', 'Les grandes niches', 'Recherches : somme des mots mesurés sur Semrush, pas le total de la niche. Compare avec prudence. L\'avis est mon jugement.',
-        [('N°',6),('Grande niche',28),('Avis',14),('Recherches par mois mesurées',14),('Clic moyen (€)',10),('Sous-niches',50),('Pour',42),('Contre',42),('Ton choix',14)], rows, {4:'#,##0',5:'0.00'})
+        [('N°',6),('Grande niche',28),('Avis',14),('Recherches par mois mesurées',14),('Clic moyen (€)',10),('Sous-niches',50),('Pour',42),('Contre',42),('Ton choix',14),('Boutiques qui montent avec Google',14),('Boutiques françaises vues',13),('Part qui monte',10)], rows, {4:'#,##0',5:'0.00',11:'#,##0',12:'0.0%'})
     couleur(ws, f'C5:C{f}', 'C5', [('1', VERT), ('2', VERT), ('3', ORANGE), ('4', ROUGE), ('5', ROUGE)])
     dv = DataValidation(type='list', formula1='"Garder,Écarter"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'I5:I{f}')
     for i in range(5, f+1): ws.cell(i, 9).fill = PatternFill('solid', fgColor=JAUNE)
