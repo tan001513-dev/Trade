@@ -1627,3 +1627,6 @@ Estimations Brandsearch ; revenus sans doute surestimés (D-107). horlogemercier
 - Prix 1688 lus dans Brandsearch (get_product_sourcing), hors transport, 1 € = 1,08 $ : applique travertin 8,12 $ (offer 966584687784) ; lampe de table en pierre 13,72 $ (1043095712193) ; suspension bois 22,12 $ (1032751003086) ; lampe de table bois 26,18 $ (1032512765272) ; suspensions rotin 5,88 à 16,66 $ (1083573789338, 745867289201). Correspondance faite par image, à vérifier. Port estimé par Brandsearch non retenu.
 - Aucun fournisseur Brandsearch pour les 8 lampes de D-174.
 - 1688 et Taobao en direct : il faut une session sur l'ordinateur de David, connecté avec son compte.
+
+## D-177 — Prix 1688 par type pour les lampes A à J (31/12/2026)
+Extraits de recherche web sur 1688.com et D-176, annonces du même type, modèle non vérifié, hors transport : A et C 150-170 ¥ ; B 58-138 ¥ ; D 80-145 ¥ (prix de petites suspensions) ; E et F 98-158 ¥ ; G 273-543 ¥ ; H et I 130-208 ¥ ; J 138-273 ¥.
