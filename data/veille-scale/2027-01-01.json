@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-01",
+ "source": "Brandsearch (estimations), Semrush local",
+ "boutiques": [
+  {
+   "boutique": "kaitsuko.fr",
+   "visites": "110700",
+   "google_payant": "40.6",
+   "croissance_90j": "644.7",
+   "prix_moyen": "58.82",
+   "lien": "https://app.brandsearch.co/brand-analysis/kaitsuko.fr"
+  },
+  {
+   "boutique": "easyplants-artificielles.fr",
+   "visites": "51083",
+   "google_payant": "42.34",
+   "croissance_90j": "804.28",
+   "prix_moyen": "75.84",
+   "lien": "https://app.brandsearch.co/brand-analysis/easyplants-artificielles.fr"
+  },
+  {
+   "boutique": "teppana.fr",
+   "visites": "59552",
+   "google_payant": "50.19",
+   "croissance_90j": "228.18",
+   "prix_moyen": "312.74",
+   "lien": "https://app.brandsearch.co/brand-analysis/teppana.fr"
+  },
+  {
+   "boutique": "bigberthaoriginal.fr",
+   "visites": "45899",
+   "google_payant": "51.69",
+   "croissance_90j": "38.61",
+   "prix_moyen": "176.94",
+   "lien": "https://app.brandsearch.co/brand-analysis/bigberthaoriginal.fr"
+  },
+  {
+   "boutique": "beaumont-concept.com",
+   "visites": "29288",
+   "google_payant": "59.64",
+   "croissance_90j": "378.8",
+   "prix_moyen": "361.64",
+   "lien": "https://app.brandsearch.co/brand-analysis/beaumont-concept.com"
+  },
+  {
+   "boutique": "beaumiroir.fr",
+   "visites": "13475",
+   "google_payant": "57.46",
+   "croissance_90j": "438.35",
+   "prix_moyen": "236.78",
+   "lien": "https://app.brandsearch.co/brand-analysis/beaumiroir.fr"
+  },
+  {
+   "boutique": "de-lair.com",
+   "visites": "15747",
+   "google_payant": "45.08",
+   "croissance_90j": "63.95",
+   "prix_moyen": "162.15",
+   "lien": "https://app.brandsearch.co/brand-analysis/de-lair.com"
+  },
+  {
+   "boutique": "maison-verrier.com",
+   "visites": "12780",
+   "google_payant": "53.27",
+   "croissance_90j": "100.0",
+   "prix_moyen": "115.26",
+   "lien": "https://app.brandsearch.co/brand-analysis/maison-verrier.com"
+  },
+  {
+   "boutique": "nookette.fr",
+   "visites": "23934",
+   "google_payant": "49.2",
+   "croissance_90j": "143.68",
+   "prix_moyen": "56.34",
+   "lien": "https://app.brandsearch.co/brand-analysis/nookette.fr"
+  },
+  {
+   "boutique": "neutralighting.fr",
+   "visites": "120411",
+   "google_payant": "66.06",
+   "croissance_90j": "6.22",
+   "prix_moyen": "601.95",
+   "lien": "https://app.brandsearch.co/brand-analysis/neutralighting.fr"
+  },
+  {
+   "boutique": "cielum.fr",
+   "visites": "12375",
+   "google_payant": "77.7",
+   "croissance_90j": "-61.54",
+   "prix_moyen": "1037.63",
+   "lien": "https://app.brandsearch.co/brand-analysis/cielum.fr"
+  },
+  {
+   "boutique": "dododog.fr",
+   "visites": "15167",
+   "google_payant": "48.74",
+   "croissance_90j": "702.49",
+   "prix_moyen": "68.65",
+   "lien": "https://app.brandsearch.co/brand-analysis/dododog.fr"
+  },
+  {
+   "boutique": "fr.homefitnesscode.com",
+   "visites": "105875",
+   "google_payant": "49.17",
+   "croissance_90j": "15.0",
+   "prix_moyen": "146.77",
+   "lien": "https://app.brandsearch.co/brand-analysis/fr.homefitnesscode.com"
+  },
+  {
+   "boutique": "broderiediamantclub.com",
+   "visites": "59452",
+   "google_payant": "32.45",
+   "croissance_90j": "271.11",
+   "prix_moyen": "46.48",
+   "lien": "https://app.brandsearch.co/brand-analysis/broderiediamantclub.com"
+  }
+ ],
+ "petites_boutiques_nouvelles": {
+  "resultats": 5,
+  "retenues": 0,
+  "raison": "sport de marque et meubles lourds"
+ },
+ "niches_testees": {
+  "station météo": "test concurrent : aucun résultat",
+  "lampe frontale": "test concurrent : aucun spécialiste",
+  "aiguiseur couteau": "test concurrent : seul Kaitsuko, spécialiste du couteau",
+  "arbre à chat": "test concurrent : aucun spécialiste",
+  "voile d'ombrage": "test concurrent : aucun résultat",
+  "handpan": "test concurrent : aucun spécialiste",
+  "couchage orthopédique chien": "concurrent oui (dododog.fr 48,74 %), marge non : coût livré max 11 à 13 €",
+  "tapis de marche": "concurrent oui (fr.homefitnesscode.com 49,17 %), refusé : colis lourd",
+  "broderie diamant": "32,45 % et 4 400 recherches : refusé"
+ },
+ "comptage_D159": {
+  "Jardin (mot jardin dans Home & Garden)": [
+   3,
+   62
+  ],
+  "Arts & Crafts": [
+   12,
+   444
+  ],
+  "Music & Instruments": [
+   6,
+   124
+  ]
+ }
+}

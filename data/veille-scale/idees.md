@@ -8,3 +8,5 @@
 - 29/12/2026, Facebook : presse à fleurs (flovewer.com, 49 $, 3 vendeurs, 179 pubs actives). Demande Google inconnue ; un modèle proche est affiché à 2,15 $. Nettoyeur vapeur (steameo.co) : prix bas, électrique, peu de marge.
 - 30/12/2026 : perche élagueuse (korvatek.com, 69,99 $, 7 vendeurs dont 3 nouveaux en 30 jours). Recherche utilitaire, à vérifier sur Google (volume, clic). Risques : outil coupant, colis long, saison printemps. Livres d'enquête (lecoupablenestpaslea.com, 39,66 €) : contenu original, impossible à revendre tel quel.
 - 30/12/2026 : nouvelles pistes notées par ordre, voir D-154 (luminaires design, rideaux thermiques grand format, book nook).
+
+- 01/01/2027 : 9 niches testées, aucune retenue. Six n'ont aucun spécialiste à 10 000 visites et 40 % (station météo, lampe frontale, aiguiseur, arbre à chat, voile d'ombrage, handpan). Couchage pour chien : DodoDog passe (15 167 visites, 49 %), mais coût livré maximum de 11 à 13 € à 69,90 €. Tapis de marche : HomeFitnessCode passe (105 875 visites, 49 %), colis trop lourd. Broderie diamant : 32 % et 4 400 recherches.

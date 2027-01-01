@@ -1753,3 +1753,8 @@ Rétractation en ligne : page et lien créés dans le projet ; accusé de récep
 
 ## D-201 — Images Brunelune envoyées dans Shopify (31/12/2026)
 20 images : 4 pour l'accueil, 2 par fiche. Les lampes restent en brouillon, donc le vrai thème affiche l'accueil avec des cases vides : Shopify n'affiche pas les brouillons. Les activer les rendrait visibles aussi dans la boutique horloges, derrière le mot de passe ; à décider par David.
+
+## D-202 — Veille du 01/01/2027 : deux grandes niches rétrogradées, ventilateur à 5/10
+- Comptage D-159 refait : Loisirs créatifs et musique 18 boutiques qui montent sur 568 (3,2 %) ; Jardin 3 sur 62 (4,8 %, mot « jardin » dans la catégorie maison et jardin, échantillon étroit donc confiance faible). Les deux passent de « Bon » à « Moyen ».
+- Ventilateur de plafond : 9 → 5 au classement. La boutique n'a pas changé, c'est notre coût qui passe de 97 à 148 € (milieu de 122 à 174 €, D-196) pour un maximum de 122 €.
+- Aucune des 9 niches testées n'est retenue (détail dans data/veille-scale/2027-01-01.json).
