@@ -1,0 +1,153 @@
+{
+ "date": "2027-01-02",
+ "source": "Brandsearch",
+ "boutiques": {
+  "horlogerie4you.fr": {
+   "visites": 14843,
+   "croissance_30j": -20.85,
+   "croissance_90j": 52.08,
+   "annonces_google": 200,
+   "pubs_meta": 0,
+   "maj": "2027-01-01"
+  },
+  "thegearsclock.com": {
+   "visites": 30495,
+   "croissance_30j": 38.58,
+   "croissance_90j": 53.64,
+   "annonces_google": 100,
+   "pubs_meta": 12,
+   "maj": "2027-01-01"
+  },
+  "nextime.eu": {
+   "visites": 15415,
+   "croissance_30j": 2.46,
+   "croissance_90j": -3.88,
+   "annonces_google": 30,
+   "pubs_meta": 0,
+   "maj": "2026-12-31"
+  },
+  "ma-petite-horlogerie.com": {
+   "visites": 9063,
+   "croissance_30j": 41.45,
+   "croissance_90j": 308.61,
+   "annonces_google": 4,
+   "pubs_meta": 0,
+   "maj": "2026-12-23"
+  },
+  "murs-du-temps.com": {
+   "visites": 8915,
+   "croissance_30j": 63.52,
+   "croissance_90j": 92.92,
+   "annonces_google": 77,
+   "pubs_meta": 0,
+   "maj": "2027-01-01"
+  }
+ },
+ "meilleures_ventes_horloges": {
+  "horlogerie4you.fr": [
+   [
+    "AMS F5874",
+    79
+   ],
+   [
+    "AMS 5966 double face",
+    116.1
+   ],
+   [
+    "Karlsson Esmerado",
+    94.5
+   ],
+   [
+    "AMS W7512 coucou",
+    71.1
+   ]
+  ],
+  "thegearsclock.com (USD)": [
+   [
+    "America 24 pouces",
+    280.99
+   ],
+   [
+    "America 36 pouces",
+    545.49
+   ],
+   [
+    "Canada 10 pouces",
+    115.99
+   ],
+   [
+    "Kirchberg 27",
+    495.99
+   ],
+   [
+    "Troisvierges 13",
+    189.99
+   ],
+   [
+    "Waterford 24",
+    330.49
+   ],
+   [
+    "Dublin 32",
+    594.99
+   ],
+   [
+    "Birkelt 32",
+    759.99
+   ],
+   [
+    "Switzerland 36",
+    545.49
+   ],
+   [
+    "Rammeldange 24",
+    379.99
+   ]
+  ],
+  "nextime.eu": [
+   [
+    "Peter 26 cm",
+    17.5
+   ],
+   [
+    "Easy Small 20 cm",
+    15.5
+   ],
+   [
+    "Small Hands 48 cm",
+    31.5
+   ],
+   [
+    "Mouvement silencieux",
+    17.5
+   ],
+   [
+    "Basic Dome 35 cm",
+    36.5
+   ],
+   [
+    "Flip Clock",
+    41
+   ],
+   [
+    "Station météo 25 cm",
+    37.5
+   ],
+   [
+    "New 40 cm",
+    41
+   ],
+   [
+    "Station Stripe",
+    41
+   ],
+   [
+    "Hands 70 cm",
+    36.5
+   ]
+  ]
+ },
+ "changements": [
+  "aucun ; horlogerie4you.fr et thegearsclock.com rafraîchies le 01/01, chiffres et top 10 identiques ; nextime.eu et ma-petite-horlogerie.com non rafraîchies"
+ ]
+}
